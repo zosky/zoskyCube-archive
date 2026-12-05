@@ -1,0 +1,5101 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-05T02:00:18.716Z",
+  "timezone": "America/New_York",
+  "coverage": {
+    "fromMonth": "2025-11",
+    "throughMonth": "2026-12"
+  },
+  "circulation": {
+    "balanceTotal": 21901343,
+    "users": 247,
+    "source": "zc_balances",
+    "asOf": "2026-12-05T02:00:18.716Z"
+  },
+  "participation": {
+    "windowDays": 28,
+    "asOf": "2026-12-05T02:00:18.716Z",
+    "windowStart": "2026-11-07T02:00:18.716Z",
+    "eligibilitySource": "overlayWhitelist",
+    "eligibilityAsOf": "2026-12-05T01:59:49.667Z",
+    "eligibleUsers": 107,
+    "activeUsers": 57,
+    "dormantUsers": 50,
+    "activityRate": 0.5327102803738317
+  },
+  "audience": {
+    "asOf": "2026-12-05T02:00:18.716Z",
+    "currentViewers": 19,
+    "currentViewersStatus": "live",
+    "currentViewersSource": "twitch.helix.streams",
+    "currentViewersObservedAt": "2026-12-05T02:00:18.716Z",
+    "followers": null,
+    "followersStatus": "scope_required",
+    "followersRequiredScope": "moderator:read:followers",
+    "subscribers": 13,
+    "subscribersStatus": "available",
+    "subscribersSource": "koa.gf_ttv_subs_count",
+    "subscribersObservedAt": "2026-12-04T19:01:19.168Z"
+  },
+  "periods": {
+    "total": {
+      "ledger": {
+        "rows": 713843,
+        "earned": 91843218,
+        "spent": 70712692,
+        "net": 21130526
+      },
+      "bySource": {
+        "art": {
+          "count": 79529,
+          "earned": 12860441,
+          "spent": 0,
+          "net": 12860441,
+          "uniqueUsers": 82
+        },
+        "bits": {
+          "count": 39,
+          "earned": 1213002,
+          "spent": 0,
+          "net": 1213002,
+          "uniqueUsers": 7
+        },
+        "bootLoop": {
+          "count": 132477,
+          "earned": 8415485,
+          "spent": 0,
+          "net": 8415485,
+          "uniqueUsers": 59
+        },
+        "discoReact": {
+          "count": 3169,
+          "earned": 731596,
+          "spent": 0,
+          "net": 731596,
+          "uniqueUsers": 80
+        },
+        "gauntlet": {
+          "count": 62781,
+          "earned": 5795977,
+          "spent": 0,
+          "net": 5795977,
+          "uniqueUsers": 71
+        },
+        "keyVault": {
+          "count": 102,
+          "earned": 900932,
+          "spent": 0,
+          "net": 900932,
+          "uniqueUsers": 30
+        },
+        "manual": {
+          "count": 2,
+          "earned": 12005,
+          "spent": 0,
+          "net": 12005,
+          "uniqueUsers": 2
+        },
+        "powerSurge": {
+          "count": 7,
+          "earned": 67234,
+          "spent": 22420,
+          "net": 44814,
+          "uniqueUsers": 2
+        },
+        "redeem": {
+          "count": 839,
+          "earned": 1957038,
+          "spent": 70487876,
+          "net": -68530838,
+          "uniqueUsers": 85
+        },
+        "referral": {
+          "count": 546,
+          "earned": 1783663,
+          "spent": 0,
+          "net": 1783663,
+          "uniqueUsers": 7
+        },
+        "squadRush": {
+          "count": 44,
+          "earned": 3880,
+          "spent": 0,
+          "net": 3880,
+          "uniqueUsers": 6
+        },
+        "steamChevos": {
+          "count": 3840,
+          "earned": 59005,
+          "spent": 197484,
+          "net": -138479,
+          "uniqueUsers": 1
+        },
+        "sub": {
+          "count": 112,
+          "earned": 2578300,
+          "spent": 0,
+          "net": 2578300,
+          "uniqueUsers": 29
+        },
+        "vodFeedback": {
+          "count": 133,
+          "earned": 66500,
+          "spent": 0,
+          "net": 66500,
+          "uniqueUsers": 9
+        },
+        "vodVote": {
+          "count": 415572,
+          "earned": 22643853,
+          "spent": 0,
+          "net": 22643853,
+          "uniqueUsers": 103
+        },
+        "voucher": {
+          "count": 11780,
+          "earned": 31988104,
+          "spent": 0,
+          "net": 31988104,
+          "uniqueUsers": 116
+        },
+        "zoskyZappers": {
+          "count": 2871,
+          "earned": 766203,
+          "spent": 4912,
+          "net": 761291,
+          "uniqueUsers": 49
+        }
+      },
+      "byGame": {
+        "vodVote": {
+          "starts": {
+            "count": 4571,
+            "amount": 504537
+          },
+          "votes": {
+            "count": 103943,
+            "amount": 4848736
+          },
+          "overtime": {
+            "count": 117870,
+            "amount": 4582799
+          },
+          "wins": {
+            "count": 2986,
+            "amount": 1738925
+          }
+        },
+        "pixelPower": {
+          "words": 79529,
+          "amount": 12860441,
+          "average": 162
+        },
+        "gauntlet": {
+          "votes": 62781,
+          "amount": 5795977,
+          "uniqueUsers": 71
+        },
+        "bootLoop": {
+          "phases": 130360,
+          "phaseAmount": 8214781,
+          "boots": 2116,
+          "bootAmount": 200659
+        },
+        "powerSurge": {
+          "activations": 34
+        },
+        "dailyDose": {
+          "claims": 1882,
+          "amount": 1882000,
+          "uniqueUsers": 80
+        },
+        "discord": {
+          "reactions": 3169,
+          "amount": 731596,
+          "uniqueUsers": 80
+        }
+      },
+      "store": {
+        "storeGamesTotal": 0,
+        "newGames": []
+      },
+      "membersRewarded": 138,
+      "redemptions": {
+        "games": 775,
+        "gameSpend": 63617792,
+        "totalSpend": 68526612,
+        "giftCards": 22,
+        "uniqueGames": 572
+      }
+    },
+    "lastMonth": {
+      "ledger": {
+        "rows": 78607,
+        "earned": 9107991,
+        "spent": 4301988,
+        "net": 4806003
+      },
+      "bySource": {
+        "art": {
+          "count": 6260,
+          "earned": 802855,
+          "spent": 0,
+          "net": 802855,
+          "uniqueUsers": 43
+        },
+        "bits": {
+          "count": 1,
+          "earned": 22420,
+          "spent": 0,
+          "net": 22420,
+          "uniqueUsers": 1
+        },
+        "bootLoop": {
+          "count": 23491,
+          "earned": 1462878,
+          "spent": 0,
+          "net": 1462878,
+          "uniqueUsers": 51
+        },
+        "discoReact": {
+          "count": 335,
+          "earned": 75289,
+          "spent": 0,
+          "net": 75289,
+          "uniqueUsers": 43
+        },
+        "gauntlet": {
+          "count": 7174,
+          "earned": 827937,
+          "spent": 0,
+          "net": 827937,
+          "uniqueUsers": 55
+        },
+        "keyVault": {
+          "count": 13,
+          "earned": 59996,
+          "spent": 0,
+          "net": 59996,
+          "uniqueUsers": 10
+        },
+        "manual": {
+          "count": 1,
+          "earned": 5,
+          "spent": 0,
+          "net": 5,
+          "uniqueUsers": 1
+        },
+        "redeem": {
+          "count": 47,
+          "earned": 0,
+          "spent": 4283940,
+          "net": -4283940,
+          "uniqueUsers": 22
+        },
+        "referral": {
+          "count": 45,
+          "earned": 151010,
+          "spent": 0,
+          "net": 151010,
+          "uniqueUsers": 5
+        },
+        "steamChevos": {
+          "count": 310,
+          "earned": 1194,
+          "spent": 18048,
+          "net": -16854,
+          "uniqueUsers": 1
+        },
+        "sub": {
+          "count": 13,
+          "earned": 291460,
+          "spent": 0,
+          "net": 291460,
+          "uniqueUsers": 13
+        },
+        "vodVote": {
+          "count": 39751,
+          "earned": 1617958,
+          "spent": 0,
+          "net": 1617958,
+          "uniqueUsers": 57
+        },
+        "voucher": {
+          "count": 1166,
+          "earned": 3794989,
+          "spent": 0,
+          "net": 3794989,
+          "uniqueUsers": 54
+        }
+      },
+      "byGame": {
+        "vodVote": {
+          "starts": {
+            "count": 0,
+            "amount": 0
+          },
+          "votes": {
+            "count": 22965,
+            "amount": 1070197
+          },
+          "overtime": {
+            "count": 14581,
+            "amount": 504509
+          },
+          "wins": {
+            "count": 117,
+            "amount": 41150
+          }
+        },
+        "pixelPower": {
+          "words": 6260,
+          "amount": 802855,
+          "average": 128
+        },
+        "gauntlet": {
+          "votes": 7174,
+          "amount": 827937,
+          "uniqueUsers": 55
+        },
+        "bootLoop": {
+          "phases": 23208,
+          "phaseAmount": 1435955,
+          "boots": 283,
+          "bootAmount": 26923
+        },
+        "powerSurge": {
+          "activations": 2
+        },
+        "dailyDose": {
+          "claims": 0,
+          "amount": 0,
+          "uniqueUsers": 0
+        },
+        "discord": {
+          "reactions": 335,
+          "amount": 75289,
+          "uniqueUsers": 43
+        }
+      },
+      "store": {
+        "storeGamesTotal": 55,
+        "newGames": [
+          {
+            "month": "2026-11",
+            "id": "1150090",
+            "appId": "1150090",
+            "steamAppId": "1150090",
+            "name": "Learning Factory",
+            "listedAt": 1795283534550,
+            "createdAt": "2026-11-21T17:52:14.550Z",
+            "cost": 84096,
+            "quantity": 0,
+            "enabled": false,
+            "redeemed": true
+          },
+          {
+            "month": "2026-11",
+            "id": "1337520",
+            "appId": "1337520",
+            "steamAppId": "1337520",
+            "name": "Risk of Rain Returns",
+            "listedAt": 1793734449844,
+            "createdAt": "2026-11-03T19:34:09.844Z",
+            "cost": 55222,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "1422190",
+            "appId": "1422190",
+            "steamAppId": "1422190",
+            "name": "Fuzz Force: Spook Squad",
+            "listedAt": 1795429917772,
+            "createdAt": "2026-11-23T10:31:57.772Z",
+            "cost": 79296,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "1424330",
+            "appId": "1424330",
+            "steamAppId": "1424330",
+            "name": "Wobbledogs",
+            "listedAt": 1795040273942,
+            "createdAt": "2026-11-18T22:17:53.942Z",
+            "cost": 169908,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "1426010",
+            "appId": "1426010",
+            "steamAppId": "1426010",
+            "name": "STASIS: BONE TOTEM",
+            "listedAt": 1794671839650,
+            "createdAt": "2026-11-14T15:57:19.650Z",
+            "cost": 98496,
+            "quantity": 0,
+            "enabled": false,
+            "redeemed": true
+          },
+          {
+            "month": "2026-11",
+            "id": "1428100",
+            "appId": "1428100",
+            "steamAppId": "1428100",
+            "name": "Instruments of Destruction",
+            "listedAt": 1795341423141,
+            "createdAt": "2026-11-22T09:57:03.141Z",
+            "cost": 70400,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "1430190",
+            "appId": "1430190",
+            "steamAppId": "1430190",
+            "name": "Killing Floor 3",
+            "listedAt": 1795241821043,
+            "createdAt": "2026-11-21T06:17:01.043Z",
+            "cost": 388547,
+            "quantity": 2,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "1443200",
+            "appId": "1443200",
+            "steamAppId": "1443200",
+            "name": "Class of '09",
+            "listedAt": 1795299766883,
+            "createdAt": "2026-11-21T22:22:46.883Z",
+            "cost": 407936,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "1525700",
+            "appId": "1525700",
+            "steamAppId": "1525700",
+            "name": "Tavern Master",
+            "listedAt": 1795471379619,
+            "createdAt": "2026-11-23T22:02:59.619Z",
+            "cost": 110784,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "1616110",
+            "appId": "1616110",
+            "steamAppId": "1616110",
+            "name": "Glitch Busters: Stuck On You",
+            "listedAt": 1794683226179,
+            "createdAt": "2026-11-14T19:07:06.179Z",
+            "cost": 54767,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "1623730",
+            "appId": "1623730",
+            "steamAppId": "1623730",
+            "name": "Palworld [NOT GLOBAL]",
+            "listedAt": 1795627596515,
+            "createdAt": "2026-11-25T17:26:36.515Z",
+            "cost": 1495168,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "1734320",
+            "appId": "1734320",
+            "steamAppId": "1734320",
+            "name": "Brutal Orchestra",
+            "listedAt": 1795328786492,
+            "createdAt": "2026-11-22T06:26:26.492Z",
+            "cost": 177984,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": true
+          },
+          {
+            "month": "2026-11",
+            "id": "1899060",
+            "appId": "1899060",
+            "steamAppId": "1899060",
+            "name": "Pocket Mirror ~ GoldenerTraum",
+            "listedAt": 1795414178005,
+            "createdAt": "2026-11-23T06:09:38.005Z",
+            "cost": 74304,
+            "quantity": 0,
+            "enabled": false,
+            "redeemed": true
+          },
+          {
+            "month": "2026-11",
+            "id": "1905530",
+            "appId": "1905530",
+            "steamAppId": "1905530",
+            "name": "Hammerwatch Anniversary Edition",
+            "listedAt": 1795375753743,
+            "createdAt": "2026-11-22T19:29:13.743Z",
+            "cost": 80640,
+            "quantity": 0,
+            "enabled": false,
+            "redeemed": true
+          },
+          {
+            "month": "2026-11",
+            "id": "1983260",
+            "appId": "1983260",
+            "steamAppId": "1983260",
+            "name": "Dungeons of Hinterberg",
+            "listedAt": 1795443631833,
+            "createdAt": "2026-11-23T14:20:31.833Z",
+            "cost": 84616,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "2052160",
+            "appId": "2052160",
+            "steamAppId": "2052160",
+            "name": "Don't Die, Collect Loot",
+            "listedAt": 1794700617264,
+            "createdAt": "2026-11-14T23:56:57.264Z",
+            "cost": 95857,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "213330",
+            "appId": "213330",
+            "steamAppId": "213330",
+            "name": "LEGO Batman 2: DC Super Heroes",
+            "listedAt": 1793543621160,
+            "createdAt": "2026-11-01T14:33:41.160Z",
+            "cost": 144895,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "2141770",
+            "appId": "2141770",
+            "steamAppId": "2141770",
+            "name": "URBO",
+            "listedAt": 1796020192311,
+            "createdAt": "2026-11-30T06:29:52.311Z",
+            "cost": 54272,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "2168260",
+            "appId": "2168260",
+            "steamAppId": "2168260",
+            "name": "Forgotten Seas",
+            "listedAt": 1795313367778,
+            "createdAt": "2026-11-22T02:09:27.778Z",
+            "cost": 170497,
+            "quantity": 2,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "2304730",
+            "appId": "2304730",
+            "steamAppId": "2304730",
+            "name": "Carnival Massacre",
+            "listedAt": 1795028654184,
+            "createdAt": "2026-11-18T19:04:14.184Z",
+            "cost": 154944,
+            "quantity": 0,
+            "enabled": false,
+            "redeemed": true
+          },
+          {
+            "month": "2026-11",
+            "id": "232790",
+            "appId": "232790",
+            "steamAppId": "232790",
+            "name": "Broken Age",
+            "listedAt": 1793682983477,
+            "createdAt": "2026-11-03T05:16:23.477Z",
+            "cost": 82391,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "2368930",
+            "appId": "2368930",
+            "steamAppId": "2368930",
+            "name": "ISLANDERS: New Shores",
+            "listedAt": 1794312283608,
+            "createdAt": "2026-11-10T12:04:43.608Z",
+            "cost": 222365,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "244070",
+            "appId": "244070",
+            "steamAppId": "244070",
+            "name": "Sid Meier’s Ace Patrol",
+            "listedAt": 1793926322703,
+            "createdAt": "2026-11-06T00:52:02.703Z",
+            "cost": 35856,
+            "quantity": 3,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "246070",
+            "appId": "246070",
+            "steamAppId": "246070",
+            "name": "Hack 'n' Slash",
+            "listedAt": 1793863086201,
+            "createdAt": "2026-11-05T07:18:06.201Z",
+            "cost": 35837,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "246090",
+            "appId": "246090",
+            "steamAppId": "246090",
+            "name": "Spacebase DF-9",
+            "listedAt": 1794038167478,
+            "createdAt": "2026-11-07T07:56:07.478Z",
+            "cost": 39720,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "2479320",
+            "appId": "2479320",
+            "steamAppId": "2479320",
+            "name": "Pesticide Not Required",
+            "listedAt": 1795358471882,
+            "createdAt": "2026-11-22T14:41:11.882Z",
+            "cost": 80520,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "2488590",
+            "appId": "2488590",
+            "steamAppId": "2488590",
+            "name": "Dungeons of Blood and Dream",
+            "listedAt": 1794239154124,
+            "createdAt": "2026-11-09T15:45:54.124Z",
+            "cost": 102804,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "249130",
+            "appId": "249130",
+            "steamAppId": "249130",
+            "name": "LEGO Marvel Super Heroes",
+            "listedAt": 1794155552552,
+            "createdAt": "2026-11-08T16:32:32.552Z",
+            "cost": 110592,
+            "quantity": 0,
+            "enabled": false,
+            "redeemed": true
+          },
+          {
+            "month": "2026-11",
+            "id": "261530",
+            "appId": "261530",
+            "steamAppId": "261530",
+            "name": "Lifeless Planet Premier Edition",
+            "listedAt": 1793559838739,
+            "createdAt": "2026-11-01T19:03:58.739Z",
+            "cost": 37908,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "292000",
+            "appId": "292000",
+            "steamAppId": "292000",
+            "name": "No More Room in Hell 2",
+            "listedAt": 1794781416961,
+            "createdAt": "2026-11-15T22:23:36.961Z",
+            "cost": 1070720,
+            "quantity": 2,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "3006080",
+            "appId": "3006080",
+            "steamAppId": "3006080",
+            "name": "Aris Arcanum",
+            "listedAt": 1795388482363,
+            "createdAt": "2026-11-22T23:01:22.363Z",
+            "cost": 69120,
+            "quantity": 0,
+            "enabled": false,
+            "redeemed": true
+          },
+          {
+            "month": "2026-11",
+            "id": "3027930",
+            "appId": "3027930",
+            "steamAppId": "3027930",
+            "name": "Karate Survivor",
+            "listedAt": 1793716729152,
+            "createdAt": "2026-11-03T14:38:49.152Z",
+            "cost": 51425,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "313690",
+            "appId": "313690",
+            "steamAppId": "313690",
+            "name": "LEGO Batman 3: Beyond Gotham Premium Edition",
+            "listedAt": 1794504010029,
+            "createdAt": "2026-11-12T17:20:10.029Z",
+            "cost": 114643,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "3400000",
+            "appId": "3400000",
+            "steamAppId": "3400000",
+            "name": "Cubic Odyssey",
+            "listedAt": 1795933136710,
+            "createdAt": "2026-11-29T06:18:56.710Z",
+            "cost": 61399,
+            "quantity": 3,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "343860",
+            "appId": "343860",
+            "steamAppId": "343860",
+            "name": "Tacoma",
+            "listedAt": 1793698904823,
+            "createdAt": "2026-11-03T09:41:44.823Z",
+            "cost": 57024,
+            "quantity": 0,
+            "enabled": false,
+            "redeemed": true
+          },
+          {
+            "month": "2026-11",
+            "id": "3509430",
+            "appId": "3509430",
+            "steamAppId": "3509430",
+            "name": "Replicat",
+            "listedAt": 1795211434454,
+            "createdAt": "2026-11-20T21:50:34.454Z",
+            "cost": 131328,
+            "quantity": 0,
+            "enabled": false,
+            "redeemed": true
+          },
+          {
+            "month": "2026-11",
+            "id": "35700",
+            "appId": "35700",
+            "steamAppId": "35700",
+            "name": "Trine Enchanted Edition",
+            "listedAt": 1795743240000,
+            "createdAt": "2026-11-27T01:34:00.000Z",
+            "cost": 140951,
+            "quantity": 2,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "366780",
+            "appId": "366780",
+            "steamAppId": "366780",
+            "name": "Magical Eyes - Red is for Anguish",
+            "listedAt": 1795848383957,
+            "createdAt": "2026-11-28T06:46:23.957Z",
+            "cost": 63360,
+            "quantity": 0,
+            "enabled": false,
+            "redeemed": true
+          },
+          {
+            "month": "2026-11",
+            "id": "368390",
+            "appId": "368390",
+            "steamAppId": "368390",
+            "name": "The Darkside Detective",
+            "listedAt": 1794639260084,
+            "createdAt": "2026-11-14T06:54:20.084Z",
+            "cost": 99072,
+            "quantity": 0,
+            "enabled": false,
+            "redeemed": true
+          },
+          {
+            "month": "2026-11",
+            "id": "379720",
+            "appId": "379720",
+            "steamAppId": "379720",
+            "name": "DOOM",
+            "listedAt": 1795627506525,
+            "createdAt": "2026-11-25T17:25:06.525Z",
+            "cost": 876420,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "403620",
+            "appId": "403620",
+            "steamAppId": "403620",
+            "name": "[Redacted] The Safehouse",
+            "listedAt": 1794890580000,
+            "createdAt": "2026-11-17T04:43:00.000Z",
+            "cost": 283728,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "405310",
+            "appId": "405310",
+            "steamAppId": "405310",
+            "name": "LEGO MARVEL's Avengers Deluxe Edition",
+            "listedAt": 1795574933445,
+            "createdAt": "2026-11-25T02:48:53.445Z",
+            "cost": 157440,
+            "quantity": 0,
+            "enabled": false,
+            "redeemed": true
+          },
+          {
+            "month": "2026-11",
+            "id": "421120",
+            "appId": "421120",
+            "steamAppId": "421120",
+            "name": "Samorost 3",
+            "listedAt": 1795142048692,
+            "createdAt": "2026-11-20T02:34:08.692Z",
+            "cost": 236999,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "428880",
+            "appId": "428880",
+            "steamAppId": "428880",
+            "name": "The Quest",
+            "listedAt": 1794529099001,
+            "createdAt": "2026-11-13T00:18:19.001Z",
+            "cost": 216129,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "475190",
+            "appId": "475190",
+            "steamAppId": "475190",
+            "name": "Scanner Sombre",
+            "listedAt": 1795182631639,
+            "createdAt": "2026-11-20T13:50:31.639Z",
+            "cost": 37440,
+            "quantity": 0,
+            "enabled": false,
+            "redeemed": true
+          },
+          {
+            "month": "2026-11",
+            "id": "598780",
+            "appId": "598780",
+            "steamAppId": "598780",
+            "name": "Boreal Blade",
+            "listedAt": 1794655852986,
+            "createdAt": "2026-11-14T11:30:52.986Z",
+            "cost": 25423,
+            "quantity": 3,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "664000",
+            "appId": "664000",
+            "steamAppId": "664000",
+            "name": "HammerHelm",
+            "listedAt": 1795255382577,
+            "createdAt": "2026-11-21T10:03:02.577Z",
+            "cost": 61016,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "673610",
+            "appId": "673610",
+            "steamAppId": "673610",
+            "name": "Airport CEO",
+            "listedAt": 1795269634994,
+            "createdAt": "2026-11-21T14:00:34.994Z",
+            "cost": 180883,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "678850",
+            "appId": "678850",
+            "steamAppId": "678850",
+            "name": "Uurnog Uurnlimited",
+            "listedAt": 1794398617940,
+            "createdAt": "2026-11-11T12:03:37.940Z",
+            "cost": 30546,
+            "quantity": 4,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "733210",
+            "appId": "733210",
+            "steamAppId": "733210",
+            "name": "Neversong",
+            "listedAt": 1795402027049,
+            "createdAt": "2026-11-23T02:47:07.049Z",
+            "cost": 47808,
+            "quantity": 0,
+            "enabled": false,
+            "redeemed": true
+          },
+          {
+            "month": "2026-11",
+            "id": "761830",
+            "appId": "761830",
+            "steamAppId": "761830",
+            "name": "Mr. Prepper",
+            "listedAt": 1795802883926,
+            "createdAt": "2026-11-27T18:08:03.926Z",
+            "cost": 48256,
+            "quantity": 3,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "829110",
+            "appId": "829110",
+            "steamAppId": "829110",
+            "name": "LEGO DC Super-Villains Deluxe Edition",
+            "listedAt": 1795884271602,
+            "createdAt": "2026-11-28T16:44:31.602Z",
+            "cost": 175680,
+            "quantity": 0,
+            "enabled": false,
+            "redeemed": true
+          },
+          {
+            "month": "2026-11",
+            "id": "834450",
+            "appId": "834450",
+            "steamAppId": "834450",
+            "name": "Roarr! The Adventures of Rampage Rex",
+            "listedAt": 1795229190171,
+            "createdAt": "2026-11-21T02:46:30.171Z",
+            "cost": 25426,
+            "quantity": 2,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "860860",
+            "appId": "860860",
+            "steamAppId": "860860",
+            "name": "Suicide Guy: Sleepin' Deeply",
+            "listedAt": 1795197417132,
+            "createdAt": "2026-11-20T17:56:57.132Z",
+            "cost": 44372,
+            "quantity": 2,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "898920",
+            "appId": "898920",
+            "steamAppId": "898920",
+            "name": "Axis & Allies 1942 Online",
+            "listedAt": 1795158416179,
+            "createdAt": "2026-11-20T07:06:56.179Z",
+            "cost": 97499,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          }
+        ]
+      },
+      "membersRewarded": 62,
+      "redemptions": {
+        "games": 47,
+        "gameSpend": 4283940,
+        "totalSpend": 4283940,
+        "giftCards": 0,
+        "uniqueGames": 47
+      }
+    },
+    "thisMonth": {
+      "ledger": {
+        "rows": 10380,
+        "earned": 1227381,
+        "spent": 1116428,
+        "net": 110953
+      },
+      "bySource": {
+        "art": {
+          "count": 828,
+          "earned": 131525,
+          "spent": 0,
+          "net": 131525,
+          "uniqueUsers": 38
+        },
+        "bits": {
+          "count": 1,
+          "earned": 44840,
+          "spent": 0,
+          "net": 44840,
+          "uniqueUsers": 1
+        },
+        "bootLoop": {
+          "count": 3333,
+          "earned": 232392,
+          "spent": 0,
+          "net": 232392,
+          "uniqueUsers": 43
+        },
+        "discoReact": {
+          "count": 35,
+          "earned": 8007,
+          "spent": 0,
+          "net": 8007,
+          "uniqueUsers": 31
+        },
+        "gauntlet": {
+          "count": 871,
+          "earned": 121011,
+          "spent": 0,
+          "net": 121011,
+          "uniqueUsers": 46
+        },
+        "keyVault": {
+          "count": 7,
+          "earned": 14444,
+          "spent": 0,
+          "net": 14444,
+          "uniqueUsers": 7
+        },
+        "manual": {
+          "count": 1,
+          "earned": 12000,
+          "spent": 0,
+          "net": 12000,
+          "uniqueUsers": 1
+        },
+        "redeem": {
+          "count": 14,
+          "earned": 48083,
+          "spent": 1116428,
+          "net": -1068345,
+          "uniqueUsers": 9
+        },
+        "referral": {
+          "count": 6,
+          "earned": 20121,
+          "spent": 0,
+          "net": 20121,
+          "uniqueUsers": 3
+        },
+        "sub": {
+          "count": 1,
+          "earned": 22420,
+          "spent": 0,
+          "net": 22420,
+          "uniqueUsers": 1
+        },
+        "vodVote": {
+          "count": 5146,
+          "earned": 222543,
+          "spent": 0,
+          "net": 222543,
+          "uniqueUsers": 47
+        },
+        "voucher": {
+          "count": 137,
+          "earned": 349995,
+          "spent": 0,
+          "net": 349995,
+          "uniqueUsers": 43
+        }
+      },
+      "byGame": {
+        "vodVote": {
+          "starts": {
+            "count": 0,
+            "amount": 0
+          },
+          "votes": {
+            "count": 2872,
+            "amount": 145452
+          },
+          "overtime": {
+            "count": 1732,
+            "amount": 61863
+          },
+          "wins": {
+            "count": 16,
+            "amount": 6137
+          }
+        },
+        "pixelPower": {
+          "words": 828,
+          "amount": 131525,
+          "average": 159
+        },
+        "gauntlet": {
+          "votes": 871,
+          "amount": 121011,
+          "uniqueUsers": 46
+        },
+        "bootLoop": {
+          "phases": 3262,
+          "phaseAmount": 225920,
+          "boots": 71,
+          "bootAmount": 6472
+        },
+        "powerSurge": {
+          "activations": 4
+        },
+        "dailyDose": {
+          "claims": 0,
+          "amount": 0,
+          "uniqueUsers": 0
+        },
+        "discord": {
+          "reactions": 35,
+          "amount": 8007,
+          "uniqueUsers": 31
+        }
+      },
+      "store": {
+        "storeGamesTotal": 10,
+        "newGames": [
+          {
+            "month": "2026-12",
+            "id": "1421490",
+            "appId": "1421490",
+            "steamAppId": "1421490",
+            "name": "Rise of the Triad: Ludicrous Edition",
+            "listedAt": 1796353258069,
+            "createdAt": "2026-12-04T03:00:58.069Z",
+            "cost": 43776,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": true
+          },
+          {
+            "month": "2026-12",
+            "id": "1664200",
+            "appId": "1664200",
+            "steamAppId": "1664200",
+            "name": "Duelists of Eden",
+            "listedAt": 1796307472375,
+            "createdAt": "2026-12-03T14:17:52.375Z",
+            "cost": 157248,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-12",
+            "id": "1734320",
+            "appId": "1734320",
+            "steamAppId": "1734320",
+            "name": "Brutal Orchestra",
+            "listedAt": 1796276382930,
+            "createdAt": "2026-12-03T05:39:42.930Z",
+            "cost": 175680,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-12",
+            "id": "1764390",
+            "appId": "1764390",
+            "steamAppId": "1764390",
+            "name": "BAD END THEATER",
+            "listedAt": 1796322823447,
+            "createdAt": "2026-12-03T18:33:43.447Z",
+            "cost": 164160,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-12",
+            "id": "2061430",
+            "appId": "2061430",
+            "steamAppId": "2061430",
+            "name": "Oxygen",
+            "listedAt": 1796365810802,
+            "createdAt": "2026-12-04T06:30:10.802Z",
+            "cost": 71424,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-12",
+            "id": "2238040",
+            "appId": "2238040",
+            "steamAppId": "2238040",
+            "name": "Tiny Terry's Turbo Trip",
+            "listedAt": 1796179750241,
+            "createdAt": "2026-12-02T02:49:10.241Z",
+            "cost": 40320,
+            "quantity": 0,
+            "enabled": false,
+            "redeemed": true
+          },
+          {
+            "month": "2026-12",
+            "id": "3400000",
+            "appId": "3400000",
+            "steamAppId": "3400000",
+            "name": "Cubic Odyssey",
+            "listedAt": 1796406555037,
+            "createdAt": "2026-12-04T17:49:15.037Z",
+            "cost": 61399,
+            "quantity": 3,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-12",
+            "id": "383460",
+            "appId": "383460",
+            "steamAppId": "383460",
+            "name": "Sound of Drop - fall into poison -",
+            "listedAt": 1796148447194,
+            "createdAt": "2026-12-01T18:07:27.194Z",
+            "cost": 86272,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-12",
+            "id": "494100",
+            "appId": "494100",
+            "steamAppId": "494100",
+            "name": "ENIGMA:",
+            "listedAt": 1796337430447,
+            "createdAt": "2026-12-03T22:37:10.447Z",
+            "cost": 149760,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-12",
+            "id": "761830",
+            "appId": "761830",
+            "steamAppId": "761830",
+            "name": "Mr. Prepper",
+            "listedAt": 1796377387840,
+            "createdAt": "2026-12-04T09:43:07.840Z",
+            "cost": 48256,
+            "quantity": 3,
+            "enabled": true,
+            "redeemed": false
+          }
+        ]
+      },
+      "membersRewarded": 50,
+      "redemptions": {
+        "games": 12,
+        "gameSpend": 1068345,
+        "totalSpend": 1068345,
+        "giftCards": 0,
+        "uniqueGames": 10
+      }
+    }
+  },
+  "months": {
+    "2025-11": {
+      "ledger": {
+        "rows": 1320,
+        "earned": 187972,
+        "spent": 0,
+        "net": 187972
+      },
+      "bySource": {
+        "art": {
+          "count": 288,
+          "earned": 3825,
+          "spent": 0,
+          "net": 3825,
+          "uniqueUsers": 4
+        },
+        "squadRush": {
+          "count": 30,
+          "earned": 2592,
+          "spent": 0,
+          "net": 2592,
+          "uniqueUsers": 3
+        },
+        "steamChevos": {
+          "count": 11,
+          "earned": 8312,
+          "spent": 0,
+          "net": 8312,
+          "uniqueUsers": 1
+        },
+        "vodVote": {
+          "count": 988,
+          "earned": 121088,
+          "spent": 0,
+          "net": 121088,
+          "uniqueUsers": 4
+        },
+        "voucher": {
+          "count": 2,
+          "earned": 52080,
+          "spent": 0,
+          "net": 52080,
+          "uniqueUsers": 2
+        },
+        "zoskyZappers": {
+          "count": 1,
+          "earned": 75,
+          "spent": 0,
+          "net": 75,
+          "uniqueUsers": 1
+        }
+      },
+      "byGame": {
+        "vodVote": {
+          "starts": {
+            "count": 489,
+            "amount": 70968
+          },
+          "votes": {
+            "count": 0,
+            "amount": 0
+          },
+          "overtime": {
+            "count": 0,
+            "amount": 0
+          },
+          "wins": {
+            "count": 20,
+            "amount": 2220
+          }
+        },
+        "pixelPower": {
+          "words": 288,
+          "amount": 3825,
+          "average": 13
+        },
+        "gauntlet": {
+          "votes": 0,
+          "amount": 0,
+          "uniqueUsers": 0
+        },
+        "bootLoop": {
+          "phases": 0,
+          "phaseAmount": 0,
+          "boots": 0,
+          "bootAmount": 0
+        },
+        "powerSurge": {
+          "activations": 0
+        },
+        "dailyDose": {
+          "claims": 0,
+          "amount": 0,
+          "uniqueUsers": 0
+        },
+        "discord": {
+          "reactions": 0,
+          "amount": 0,
+          "uniqueUsers": 0
+        }
+      },
+      "store": {
+        "storeGamesTotal": 0,
+        "newGames": []
+      },
+      "membersRewarded": 5,
+      "redemptions": {
+        "games": 1,
+        "gameSpend": 0,
+        "totalSpend": 0,
+        "giftCards": 0,
+        "uniqueGames": 0
+      }
+    },
+    "2025-12": {
+      "ledger": {
+        "rows": 6756,
+        "earned": 1734331,
+        "spent": 597121,
+        "net": 1137210
+      },
+      "bySource": {
+        "art": {
+          "count": 2066,
+          "earned": 322205,
+          "spent": 0,
+          "net": 322205,
+          "uniqueUsers": 25
+        },
+        "bits": {
+          "count": 1,
+          "earned": 112100,
+          "spent": 0,
+          "net": 112100,
+          "uniqueUsers": 1
+        },
+        "discoReact": {
+          "count": 37,
+          "earned": 9250,
+          "spent": 0,
+          "net": 9250,
+          "uniqueUsers": 16
+        },
+        "redeem": {
+          "count": 13,
+          "earned": 13780,
+          "spent": 593540,
+          "net": -579760,
+          "uniqueUsers": 6
+        },
+        "referral": {
+          "count": 15,
+          "earned": 36757,
+          "spent": 0,
+          "net": 36757,
+          "uniqueUsers": 2
+        },
+        "squadRush": {
+          "count": 14,
+          "earned": 1288,
+          "spent": 0,
+          "net": 1288,
+          "uniqueUsers": 5
+        },
+        "steamChevos": {
+          "count": 140,
+          "earned": 21607,
+          "spent": 1324,
+          "net": 20283,
+          "uniqueUsers": 1
+        },
+        "sub": {
+          "count": 8,
+          "earned": 179360,
+          "spent": 0,
+          "net": 179360,
+          "uniqueUsers": 7
+        },
+        "vodVote": {
+          "count": 3526,
+          "earned": 471923,
+          "spent": 0,
+          "net": 471923,
+          "uniqueUsers": 25
+        },
+        "voucher": {
+          "count": 163,
+          "earned": 368980,
+          "spent": 0,
+          "net": 368980,
+          "uniqueUsers": 35
+        },
+        "zoskyZappers": {
+          "count": 773,
+          "earned": 197081,
+          "spent": 2257,
+          "net": 194824,
+          "uniqueUsers": 21
+        }
+      },
+      "byGame": {
+        "vodVote": {
+          "starts": {
+            "count": 1100,
+            "amount": 146300
+          },
+          "votes": {
+            "count": 0,
+            "amount": 0
+          },
+          "overtime": {
+            "count": 0,
+            "amount": 0
+          },
+          "wins": {
+            "count": 93,
+            "amount": 92323
+          }
+        },
+        "pixelPower": {
+          "words": 2066,
+          "amount": 322205,
+          "average": 156
+        },
+        "gauntlet": {
+          "votes": 0,
+          "amount": 0,
+          "uniqueUsers": 0
+        },
+        "bootLoop": {
+          "phases": 0,
+          "phaseAmount": 0,
+          "boots": 0,
+          "bootAmount": 0
+        },
+        "powerSurge": {
+          "activations": 0
+        },
+        "dailyDose": {
+          "claims": 145,
+          "amount": 145000,
+          "uniqueUsers": 34
+        },
+        "discord": {
+          "reactions": 37,
+          "amount": 9250,
+          "uniqueUsers": 16
+        }
+      },
+      "store": {
+        "storeGamesTotal": 0,
+        "newGames": []
+      },
+      "membersRewarded": 42,
+      "redemptions": {
+        "games": 9,
+        "gameSpend": 249340,
+        "totalSpend": 579760,
+        "giftCards": 2,
+        "uniqueGames": 8
+      }
+    },
+    "2026-01": {
+      "ledger": {
+        "rows": 19860,
+        "earned": 4454272,
+        "spent": 3068054,
+        "net": 1386218
+      },
+      "bySource": {
+        "art": {
+          "count": 5403,
+          "earned": 969893,
+          "spent": 0,
+          "net": 969893,
+          "uniqueUsers": 36
+        },
+        "bits": {
+          "count": 8,
+          "earned": 179360,
+          "spent": 0,
+          "net": 179360,
+          "uniqueUsers": 3
+        },
+        "discoReact": {
+          "count": 264,
+          "earned": 66000,
+          "spent": 0,
+          "net": 66000,
+          "uniqueUsers": 33
+        },
+        "redeem": {
+          "count": 63,
+          "earned": 13520,
+          "spent": 3058160,
+          "net": -3044640,
+          "uniqueUsers": 24
+        },
+        "referral": {
+          "count": 51,
+          "earned": 154529,
+          "spent": 0,
+          "net": 154529,
+          "uniqueUsers": 4
+        },
+        "steamChevos": {
+          "count": 211,
+          "earned": 3261,
+          "spent": 9088,
+          "net": -5827,
+          "uniqueUsers": 1
+        },
+        "sub": {
+          "count": 7,
+          "earned": 156940,
+          "spent": 0,
+          "net": 156940,
+          "uniqueUsers": 7
+        },
+        "vodVote": {
+          "count": 12600,
+          "earned": 1346981,
+          "spent": 0,
+          "net": 1346981,
+          "uniqueUsers": 42
+        },
+        "voucher": {
+          "count": 726,
+          "earned": 1397120,
+          "spent": 0,
+          "net": 1397120,
+          "uniqueUsers": 55
+        },
+        "zoskyZappers": {
+          "count": 527,
+          "earned": 166668,
+          "spent": 806,
+          "net": 165862,
+          "uniqueUsers": 18
+        }
+      },
+      "byGame": {
+        "vodVote": {
+          "starts": {
+            "count": 2240,
+            "amount": 223457
+          },
+          "votes": {
+            "count": 0,
+            "amount": 0
+          },
+          "overtime": {
+            "count": 0,
+            "amount": 0
+          },
+          "wins": {
+            "count": 366,
+            "amount": 299699
+          }
+        },
+        "pixelPower": {
+          "words": 5403,
+          "amount": 969893,
+          "average": 180
+        },
+        "gauntlet": {
+          "votes": 0,
+          "amount": 0,
+          "uniqueUsers": 0
+        },
+        "bootLoop": {
+          "phases": 0,
+          "phaseAmount": 0,
+          "boots": 0,
+          "bootAmount": 0
+        },
+        "powerSurge": {
+          "activations": 0
+        },
+        "dailyDose": {
+          "claims": 668,
+          "amount": 668000,
+          "uniqueUsers": 54
+        },
+        "discord": {
+          "reactions": 264,
+          "amount": 66000,
+          "uniqueUsers": 33
+        }
+      },
+      "store": {
+        "storeGamesTotal": 0,
+        "newGames": []
+      },
+      "membersRewarded": 61,
+      "redemptions": {
+        "games": 56,
+        "gameSpend": 2392540,
+        "totalSpend": 3044640,
+        "giftCards": 5,
+        "uniqueGames": 51
+      }
+    },
+    "2026-02": {
+      "ledger": {
+        "rows": 41242,
+        "earned": 8596690,
+        "spent": 4961635,
+        "net": 3635055
+      },
+      "bySource": {
+        "art": {
+          "count": 8139,
+          "earned": 1699002,
+          "spent": 0,
+          "net": 1699002,
+          "uniqueUsers": 43
+        },
+        "bits": {
+          "count": 7,
+          "earned": 316122,
+          "spent": 0,
+          "net": 316122,
+          "uniqueUsers": 4
+        },
+        "discoReact": {
+          "count": 352,
+          "earned": 88000,
+          "spent": 0,
+          "net": 88000,
+          "uniqueUsers": 46
+        },
+        "redeem": {
+          "count": 87,
+          "earned": 60840,
+          "spent": 4945320,
+          "net": -4884480,
+          "uniqueUsers": 36
+        },
+        "referral": {
+          "count": 73,
+          "earned": 172728,
+          "spent": 0,
+          "net": 172728,
+          "uniqueUsers": 6
+        },
+        "steamChevos": {
+          "count": 298,
+          "earned": 3110,
+          "spent": 16064,
+          "net": -12954,
+          "uniqueUsers": 1
+        },
+        "sub": {
+          "count": 17,
+          "earned": 381140,
+          "spent": 0,
+          "net": 381140,
+          "uniqueUsers": 17
+        },
+        "vodFeedback": {
+          "count": 74,
+          "earned": 37000,
+          "spent": 0,
+          "net": 37000,
+          "uniqueUsers": 8
+        },
+        "vodVote": {
+          "count": 30670,
+          "earned": 2664056,
+          "spent": 0,
+          "net": 2664056,
+          "uniqueUsers": 54
+        },
+        "voucher": {
+          "count": 1065,
+          "earned": 3056760,
+          "spent": 0,
+          "net": 3056760,
+          "uniqueUsers": 73
+        },
+        "zoskyZappers": {
+          "count": 460,
+          "earned": 117932,
+          "spent": 251,
+          "net": 117681,
+          "uniqueUsers": 18
+        }
+      },
+      "byGame": {
+        "vodVote": {
+          "starts": {
+            "count": 742,
+            "amount": 63812
+          },
+          "votes": {
+            "count": 0,
+            "amount": 0
+          },
+          "overtime": {
+            "count": 0,
+            "amount": 0
+          },
+          "wins": {
+            "count": 539,
+            "amount": 364606
+          }
+        },
+        "pixelPower": {
+          "words": 8139,
+          "amount": 1699002,
+          "average": 209
+        },
+        "gauntlet": {
+          "votes": 0,
+          "amount": 0,
+          "uniqueUsers": 0
+        },
+        "bootLoop": {
+          "phases": 0,
+          "phaseAmount": 0,
+          "boots": 0,
+          "bootAmount": 0
+        },
+        "powerSurge": {
+          "activations": 0
+        },
+        "dailyDose": {
+          "claims": 963,
+          "amount": 963000,
+          "uniqueUsers": 69
+        },
+        "discord": {
+          "reactions": 352,
+          "amount": 88000,
+          "uniqueUsers": 46
+        }
+      },
+      "store": {
+        "storeGamesTotal": 0,
+        "newGames": []
+      },
+      "membersRewarded": 85,
+      "redemptions": {
+        "games": 79,
+        "gameSpend": 4362800,
+        "totalSpend": 4884480,
+        "giftCards": 4,
+        "uniqueGames": 66
+      }
+    },
+    "2026-03": {
+      "ledger": {
+        "rows": 56666,
+        "earned": 11180827,
+        "spent": 6794480,
+        "net": 4386347
+      },
+      "bySource": {
+        "art": {
+          "count": 10101,
+          "earned": 2304378,
+          "spent": 0,
+          "net": 2304378,
+          "uniqueUsers": 46
+        },
+        "discoReact": {
+          "count": 386,
+          "earned": 79524,
+          "spent": 0,
+          "net": 79524,
+          "uniqueUsers": 49
+        },
+        "redeem": {
+          "count": 103,
+          "earned": 0,
+          "spent": 6750128,
+          "net": -6750128,
+          "uniqueUsers": 40
+        },
+        "referral": {
+          "count": 66,
+          "earned": 347228,
+          "spent": 0,
+          "net": 347228,
+          "uniqueUsers": 4
+        },
+        "steamChevos": {
+          "count": 724,
+          "earned": 1677,
+          "spent": 44352,
+          "net": -42675,
+          "uniqueUsers": 1
+        },
+        "sub": {
+          "count": 5,
+          "earned": 112100,
+          "spent": 0,
+          "net": 112100,
+          "uniqueUsers": 5
+        },
+        "vodFeedback": {
+          "count": 23,
+          "earned": 11500,
+          "spent": 0,
+          "net": 11500,
+          "uniqueUsers": 6
+        },
+        "vodVote": {
+          "count": 43434,
+          "earned": 3774852,
+          "spent": 0,
+          "net": 3774852,
+          "uniqueUsers": 58
+        },
+        "voucher": {
+          "count": 1396,
+          "earned": 4425060,
+          "spent": 0,
+          "net": 4425060,
+          "uniqueUsers": 82
+        },
+        "zoskyZappers": {
+          "count": 428,
+          "earned": 124508,
+          "spent": 0,
+          "net": 124508,
+          "uniqueUsers": 11
+        }
+      },
+      "byGame": {
+        "vodVote": {
+          "starts": {
+            "count": 0,
+            "amount": 0
+          },
+          "votes": {
+            "count": 1827,
+            "amount": 132463
+          },
+          "overtime": {
+            "count": 3689,
+            "amount": 245626
+          },
+          "wins": {
+            "count": 611,
+            "amount": 410810
+          }
+        },
+        "pixelPower": {
+          "words": 10101,
+          "amount": 2304378,
+          "average": 228
+        },
+        "gauntlet": {
+          "votes": 0,
+          "amount": 0,
+          "uniqueUsers": 0
+        },
+        "bootLoop": {
+          "phases": 0,
+          "phaseAmount": 0,
+          "boots": 0,
+          "bootAmount": 0
+        },
+        "powerSurge": {
+          "activations": 0
+        },
+        "dailyDose": {
+          "claims": 106,
+          "amount": 106000,
+          "uniqueUsers": 61
+        },
+        "discord": {
+          "reactions": 386,
+          "amount": 79524,
+          "uniqueUsers": 49
+        }
+      },
+      "store": {
+        "storeGamesTotal": 0,
+        "newGames": []
+      },
+      "membersRewarded": 88,
+      "redemptions": {
+        "games": 101,
+        "gameSpend": 6229288,
+        "totalSpend": 6750128,
+        "giftCards": 2,
+        "uniqueGames": 88
+      }
+    },
+    "2026-04": {
+      "ledger": {
+        "rows": 54413,
+        "earned": 8434191,
+        "spent": 7953719,
+        "net": 480472
+      },
+      "bySource": {
+        "art": {
+          "count": 8293,
+          "earned": 1593959,
+          "spent": 0,
+          "net": 1593959,
+          "uniqueUsers": 50
+        },
+        "bits": {
+          "count": 2,
+          "earned": 44840,
+          "spent": 0,
+          "net": 44840,
+          "uniqueUsers": 2
+        },
+        "discoReact": {
+          "count": 275,
+          "earned": 63484,
+          "spent": 0,
+          "net": 63484,
+          "uniqueUsers": 44
+        },
+        "gauntlet": {
+          "count": 4112,
+          "earned": 279103,
+          "spent": 0,
+          "net": 279103,
+          "uniqueUsers": 49
+        },
+        "redeem": {
+          "count": 77,
+          "earned": 256640,
+          "spent": 7902010,
+          "net": -7645370,
+          "uniqueUsers": 42
+        },
+        "referral": {
+          "count": 69,
+          "earned": 176087,
+          "spent": 0,
+          "net": 176087,
+          "uniqueUsers": 6
+        },
+        "steamChevos": {
+          "count": 888,
+          "earned": 5137,
+          "spent": 50496,
+          "net": -45359,
+          "uniqueUsers": 1
+        },
+        "sub": {
+          "count": 9,
+          "earned": 269040,
+          "spent": 0,
+          "net": 269040,
+          "uniqueUsers": 8
+        },
+        "vodFeedback": {
+          "count": 8,
+          "earned": 4000,
+          "spent": 0,
+          "net": 4000,
+          "uniqueUsers": 4
+        },
+        "vodVote": {
+          "count": 38991,
+          "earned": 2447958,
+          "spent": 0,
+          "net": 2447958,
+          "uniqueUsers": 63
+        },
+        "voucher": {
+          "count": 1197,
+          "earned": 3185620,
+          "spent": 0,
+          "net": 3185620,
+          "uniqueUsers": 83
+        },
+        "zoskyZappers": {
+          "count": 492,
+          "earned": 108323,
+          "spent": 1213,
+          "net": 107110,
+          "uniqueUsers": 11
+        }
+      },
+      "byGame": {
+        "vodVote": {
+          "starts": {
+            "count": 0,
+            "amount": 0
+          },
+          "votes": {
+            "count": 7042,
+            "amount": 409958
+          },
+          "overtime": {
+            "count": 12973,
+            "amount": 729260
+          },
+          "wins": {
+            "count": 288,
+            "amount": 187357
+          }
+        },
+        "pixelPower": {
+          "words": 8293,
+          "amount": 1593959,
+          "average": 192
+        },
+        "gauntlet": {
+          "votes": 4112,
+          "amount": 279103,
+          "uniqueUsers": 49
+        },
+        "bootLoop": {
+          "phases": 0,
+          "phaseAmount": 0,
+          "boots": 0,
+          "bootAmount": 0
+        },
+        "powerSurge": {
+          "activations": 0
+        },
+        "dailyDose": {
+          "claims": 0,
+          "amount": 0,
+          "uniqueUsers": 0
+        },
+        "discord": {
+          "reactions": 275,
+          "amount": 63484,
+          "uniqueUsers": 44
+        }
+      },
+      "store": {
+        "storeGamesTotal": 0,
+        "newGames": []
+      },
+      "membersRewarded": 90,
+      "redemptions": {
+        "games": 73,
+        "gameSpend": 7004530,
+        "totalSpend": 7645370,
+        "giftCards": 2,
+        "uniqueGames": 66
+      }
+    },
+    "2026-05": {
+      "ledger": {
+        "rows": 58036,
+        "earned": 6664645,
+        "spent": 7098592,
+        "net": -433947
+      },
+      "bySource": {
+        "art": {
+          "count": 7048,
+          "earned": 892058,
+          "spent": 0,
+          "net": 892058,
+          "uniqueUsers": 49
+        },
+        "bits": {
+          "count": 3,
+          "earned": 89680,
+          "spent": 0,
+          "net": 89680,
+          "uniqueUsers": 3
+        },
+        "discoReact": {
+          "count": 278,
+          "earned": 66486,
+          "spent": 0,
+          "net": 66486,
+          "uniqueUsers": 43
+        },
+        "gauntlet": {
+          "count": 10132,
+          "earned": 762336,
+          "spent": 0,
+          "net": 762336,
+          "uniqueUsers": 57
+        },
+        "redeem": {
+          "count": 86,
+          "earned": 465104,
+          "spent": 7078816,
+          "net": -6613712,
+          "uniqueUsers": 36
+        },
+        "referral": {
+          "count": 50,
+          "earned": 129998,
+          "spent": 0,
+          "net": 129998,
+          "uniqueUsers": 4
+        },
+        "steamChevos": {
+          "count": 389,
+          "earned": 3353,
+          "spent": 19776,
+          "net": -16423,
+          "uniqueUsers": 1
+        },
+        "sub": {
+          "count": 7,
+          "earned": 156940,
+          "spent": 0,
+          "net": 156940,
+          "uniqueUsers": 7
+        },
+        "vodFeedback": {
+          "count": 5,
+          "earned": 2500,
+          "spent": 0,
+          "net": 2500,
+          "uniqueUsers": 1
+        },
+        "vodVote": {
+          "count": 38847,
+          "earned": 1574104,
+          "spent": 0,
+          "net": 1574104,
+          "uniqueUsers": 65
+        },
+        "voucher": {
+          "count": 1006,
+          "earned": 2471420,
+          "spent": 0,
+          "net": 2471420,
+          "uniqueUsers": 48
+        },
+        "zoskyZappers": {
+          "count": 185,
+          "earned": 50666,
+          "spent": 0,
+          "net": 50666,
+          "uniqueUsers": 7
+        }
+      },
+      "byGame": {
+        "vodVote": {
+          "starts": {
+            "count": 0,
+            "amount": 0
+          },
+          "votes": {
+            "count": 6990,
+            "amount": 267672
+          },
+          "overtime": {
+            "count": 12985,
+            "amount": 474385
+          },
+          "wins": {
+            "count": 149,
+            "amount": 54149
+          }
+        },
+        "pixelPower": {
+          "words": 7048,
+          "amount": 892058,
+          "average": 127
+        },
+        "gauntlet": {
+          "votes": 10132,
+          "amount": 762336,
+          "uniqueUsers": 57
+        },
+        "bootLoop": {
+          "phases": 0,
+          "phaseAmount": 0,
+          "boots": 0,
+          "bootAmount": 0
+        },
+        "powerSurge": {
+          "activations": 2
+        },
+        "dailyDose": {
+          "claims": 0,
+          "amount": 0,
+          "uniqueUsers": 0
+        },
+        "discord": {
+          "reactions": 278,
+          "amount": 66486,
+          "uniqueUsers": 43
+        }
+      },
+      "store": {
+        "storeGamesTotal": 0,
+        "newGames": []
+      },
+      "membersRewarded": 71,
+      "redemptions": {
+        "games": 77,
+        "gameSpend": 6293292,
+        "totalSpend": 6613712,
+        "giftCards": 1,
+        "uniqueGames": 69
+      }
+    },
+    "2026-06": {
+      "ledger": {
+        "rows": 65838,
+        "earned": 7173101,
+        "spent": 4272445,
+        "net": 2900656
+      },
+      "bySource": {
+        "art": {
+          "count": 5702,
+          "earned": 722582,
+          "spent": 0,
+          "net": 722582,
+          "uniqueUsers": 40
+        },
+        "bootLoop": {
+          "count": 11156,
+          "earned": 649976,
+          "spent": 0,
+          "net": 649976,
+          "uniqueUsers": 44
+        },
+        "discoReact": {
+          "count": 286,
+          "earned": 62901,
+          "spent": 0,
+          "net": 62901,
+          "uniqueUsers": 39
+        },
+        "gauntlet": {
+          "count": 9382,
+          "earned": 737419,
+          "spent": 0,
+          "net": 737419,
+          "uniqueUsers": 52
+        },
+        "redeem": {
+          "count": 67,
+          "earned": 419712,
+          "spent": 4260476,
+          "net": -3840764,
+          "uniqueUsers": 28
+        },
+        "referral": {
+          "count": 31,
+          "earned": 103496,
+          "spent": 0,
+          "net": 103496,
+          "uniqueUsers": 2
+        },
+        "steamChevos": {
+          "count": 265,
+          "earned": 3367,
+          "spent": 11584,
+          "net": -8217,
+          "uniqueUsers": 1
+        },
+        "sub": {
+          "count": 8,
+          "earned": 179360,
+          "spent": 0,
+          "net": 179360,
+          "uniqueUsers": 8
+        },
+        "vodFeedback": {
+          "count": 6,
+          "earned": 3000,
+          "spent": 0,
+          "net": 3000,
+          "uniqueUsers": 4
+        },
+        "vodVote": {
+          "count": 37976,
+          "earned": 1548578,
+          "spent": 0,
+          "net": 1548578,
+          "uniqueUsers": 55
+        },
+        "voucher": {
+          "count": 954,
+          "earned": 2741760,
+          "spent": 0,
+          "net": 2741760,
+          "uniqueUsers": 46
+        },
+        "zoskyZappers": {
+          "count": 5,
+          "earned": 950,
+          "spent": 385,
+          "net": 565,
+          "uniqueUsers": 3
+        }
+      },
+      "byGame": {
+        "vodVote": {
+          "starts": {
+            "count": 0,
+            "amount": 0
+          },
+          "votes": {
+            "count": 5806,
+            "amount": 221655
+          },
+          "overtime": {
+            "count": 13289,
+            "amount": 473650
+          },
+          "wins": {
+            "count": 160,
+            "amount": 57396
+          }
+        },
+        "pixelPower": {
+          "words": 5702,
+          "amount": 722582,
+          "average": 127
+        },
+        "gauntlet": {
+          "votes": 9382,
+          "amount": 737419,
+          "uniqueUsers": 52
+        },
+        "bootLoop": {
+          "phases": 11084,
+          "phaseAmount": 641450,
+          "boots": 71,
+          "bootAmount": 8481
+        },
+        "powerSurge": {
+          "activations": 3
+        },
+        "dailyDose": {
+          "claims": 0,
+          "amount": 0,
+          "uniqueUsers": 0
+        },
+        "discord": {
+          "reactions": 286,
+          "amount": 62901,
+          "uniqueUsers": 39
+        }
+      },
+      "store": {
+        "storeGamesTotal": 0,
+        "newGames": []
+      },
+      "membersRewarded": 61,
+      "redemptions": {
+        "games": 59,
+        "gameSpend": 3840764,
+        "totalSpend": 3840764,
+        "giftCards": 0,
+        "uniqueGames": 55
+      }
+    },
+    "2026-07": {
+      "ledger": {
+        "rows": 78077,
+        "earned": 7357608,
+        "spent": 5628688,
+        "net": 1728920
+      },
+      "bySource": {
+        "art": {
+          "count": 6244,
+          "earned": 819904,
+          "spent": 0,
+          "net": 819904,
+          "uniqueUsers": 40
+        },
+        "bits": {
+          "count": 6,
+          "earned": 134520,
+          "spent": 0,
+          "net": 134520,
+          "uniqueUsers": 1
+        },
+        "bootLoop": {
+          "count": 21042,
+          "earned": 1287980,
+          "spent": 0,
+          "net": 1287980,
+          "uniqueUsers": 43
+        },
+        "discoReact": {
+          "count": 205,
+          "earned": 50560,
+          "spent": 0,
+          "net": 50560,
+          "uniqueUsers": 37
+        },
+        "gauntlet": {
+          "count": 8729,
+          "earned": 760419,
+          "spent": 0,
+          "net": 760419,
+          "uniqueUsers": 48
+        },
+        "keyVault": {
+          "count": 13,
+          "earned": 17784,
+          "spent": 0,
+          "net": 17784,
+          "uniqueUsers": 11
+        },
+        "powerSurge": {
+          "count": 6,
+          "earned": 44814,
+          "spent": 22420,
+          "net": 22394,
+          "uniqueUsers": 1
+        },
+        "redeem": {
+          "count": 71,
+          "earned": 247264,
+          "spent": 5600572,
+          "net": -5353308,
+          "uniqueUsers": 26
+        },
+        "referral": {
+          "count": 35,
+          "earned": 132697,
+          "spent": 0,
+          "net": 132697,
+          "uniqueUsers": 3
+        },
+        "steamChevos": {
+          "count": 147,
+          "earned": 2872,
+          "spent": 5696,
+          "net": -2824,
+          "uniqueUsers": 1
+        },
+        "sub": {
+          "count": 9,
+          "earned": 201780,
+          "spent": 0,
+          "net": 201780,
+          "uniqueUsers": 9
+        },
+        "vodFeedback": {
+          "count": 13,
+          "earned": 6500,
+          "spent": 0,
+          "net": 6500,
+          "uniqueUsers": 5
+        },
+        "vodVote": {
+          "count": 40582,
+          "earned": 1680394,
+          "spent": 0,
+          "net": 1680394,
+          "uniqueUsers": 53
+        },
+        "voucher": {
+          "count": 975,
+          "earned": 1970120,
+          "spent": 0,
+          "net": 1970120,
+          "uniqueUsers": 47
+        }
+      },
+      "byGame": {
+        "vodVote": {
+          "starts": {
+            "count": 0,
+            "amount": 0
+          },
+          "votes": {
+            "count": 6131,
+            "amount": 234346
+          },
+          "overtime": {
+            "count": 14214,
+            "amount": 505090
+          },
+          "wins": {
+            "count": 185,
+            "amount": 62803
+          }
+        },
+        "pixelPower": {
+          "words": 6244,
+          "amount": 819904,
+          "average": 131
+        },
+        "gauntlet": {
+          "votes": 8729,
+          "amount": 760419,
+          "uniqueUsers": 48
+        },
+        "bootLoop": {
+          "phases": 20759,
+          "phaseAmount": 1261066,
+          "boots": 283,
+          "bootAmount": 26914
+        },
+        "powerSurge": {
+          "activations": 6
+        },
+        "dailyDose": {
+          "claims": 0,
+          "amount": 0,
+          "uniqueUsers": 0
+        },
+        "discord": {
+          "reactions": 205,
+          "amount": 50560,
+          "uniqueUsers": 37
+        }
+      },
+      "store": {
+        "storeGamesTotal": 0,
+        "newGames": []
+      },
+      "membersRewarded": 57,
+      "redemptions": {
+        "games": 65,
+        "gameSpend": 4712468,
+        "totalSpend": 5353308,
+        "giftCards": 2,
+        "uniqueGames": 61
+      }
+    },
+    "2026-08": {
+      "ledger": {
+        "rows": 76493,
+        "earned": 7861313,
+        "spent": 8428593,
+        "net": -567280
+      },
+      "bySource": {
+        "art": {
+          "count": 6039,
+          "earned": 795731,
+          "spent": 0,
+          "net": 795731,
+          "uniqueUsers": 38
+        },
+        "bootLoop": {
+          "count": 22246,
+          "earned": 1380292,
+          "spent": 0,
+          "net": 1380292,
+          "uniqueUsers": 42
+        },
+        "discoReact": {
+          "count": 223,
+          "earned": 49879,
+          "spent": 0,
+          "net": 49879,
+          "uniqueUsers": 36
+        },
+        "gauntlet": {
+          "count": 7688,
+          "earned": 721974,
+          "spent": 0,
+          "net": 721974,
+          "uniqueUsers": 47
+        },
+        "keyVault": {
+          "count": 24,
+          "earned": 176928,
+          "spent": 0,
+          "net": 176928,
+          "uniqueUsers": 16
+        },
+        "redeem": {
+          "count": 86,
+          "earned": 198688,
+          "spent": 8427249,
+          "net": -8228561,
+          "uniqueUsers": 28
+        },
+        "referral": {
+          "count": 31,
+          "earned": 106975,
+          "spent": 0,
+          "net": 106975,
+          "uniqueUsers": 1
+        },
+        "steamChevos": {
+          "count": 48,
+          "earned": 853,
+          "spent": 1344,
+          "net": -491,
+          "uniqueUsers": 1
+        },
+        "sub": {
+          "count": 8,
+          "earned": 179360,
+          "spent": 0,
+          "net": 179360,
+          "uniqueUsers": 7
+        },
+        "vodVote": {
+          "count": 39137,
+          "earned": 1606213,
+          "spent": 0,
+          "net": 1606213,
+          "uniqueUsers": 50
+        },
+        "voucher": {
+          "count": 963,
+          "earned": 2644420,
+          "spent": 0,
+          "net": 2644420,
+          "uniqueUsers": 43
+        }
+      },
+      "byGame": {
+        "vodVote": {
+          "starts": {
+            "count": 0,
+            "amount": 0
+          },
+          "votes": {
+            "count": 6057,
+            "amount": 231686
+          },
+          "overtime": {
+            "count": 13961,
+            "amount": 496403
+          },
+          "wins": {
+            "count": 151,
+            "amount": 53787
+          }
+        },
+        "pixelPower": {
+          "words": 6039,
+          "amount": 795731,
+          "average": 132
+        },
+        "gauntlet": {
+          "votes": 7688,
+          "amount": 721974,
+          "uniqueUsers": 47
+        },
+        "bootLoop": {
+          "phases": 21899,
+          "phaseAmount": 1346870,
+          "boots": 347,
+          "bootAmount": 33422
+        },
+        "powerSurge": {
+          "activations": 3
+        },
+        "dailyDose": {
+          "claims": 0,
+          "amount": 0,
+          "uniqueUsers": 0
+        },
+        "discord": {
+          "reactions": 223,
+          "amount": 49879,
+          "uniqueUsers": 36
+        }
+      },
+      "store": {
+        "storeGamesTotal": 0,
+        "newGames": []
+      },
+      "membersRewarded": 52,
+      "redemptions": {
+        "games": 81,
+        "gameSpend": 7908141,
+        "totalSpend": 8228561,
+        "giftCards": 1,
+        "uniqueGames": 71
+      }
+    },
+    "2026-09": {
+      "ledger": {
+        "rows": 81003,
+        "earned": 8124744,
+        "spent": 7526353,
+        "net": 598391
+      },
+      "bySource": {
+        "art": {
+          "count": 6379,
+          "earned": 900738,
+          "spent": 0,
+          "net": 900738,
+          "uniqueUsers": 41
+        },
+        "bits": {
+          "count": 8,
+          "earned": 224280,
+          "spent": 0,
+          "net": 224280,
+          "uniqueUsers": 4
+        },
+        "bootLoop": {
+          "count": 25034,
+          "earned": 1699852,
+          "spent": 0,
+          "net": 1699852,
+          "uniqueUsers": 45
+        },
+        "discoReact": {
+          "count": 173,
+          "earned": 39492,
+          "spent": 0,
+          "net": 39492,
+          "uniqueUsers": 40
+        },
+        "gauntlet": {
+          "count": 7113,
+          "earned": 773621,
+          "spent": 0,
+          "net": 773621,
+          "uniqueUsers": 52
+        },
+        "keyVault": {
+          "count": 25,
+          "earned": 108218,
+          "spent": 0,
+          "net": 108218,
+          "uniqueUsers": 15
+        },
+        "powerSurge": {
+          "count": 1,
+          "earned": 22420,
+          "spent": 0,
+          "net": 22420,
+          "uniqueUsers": 1
+        },
+        "redeem": {
+          "count": 65,
+          "earned": 70080,
+          "spent": 7521873,
+          "net": -7451793,
+          "uniqueUsers": 30
+        },
+        "referral": {
+          "count": 35,
+          "earned": 124885,
+          "spent": 0,
+          "net": 124885,
+          "uniqueUsers": 3
+        },
+        "steamChevos": {
+          "count": 112,
+          "earned": 1086,
+          "spent": 4480,
+          "net": -3394,
+          "uniqueUsers": 1
+        },
+        "sub": {
+          "count": 9,
+          "earned": 201780,
+          "spent": 0,
+          "net": 201780,
+          "uniqueUsers": 9
+        },
+        "vodFeedback": {
+          "count": 4,
+          "earned": 2000,
+          "spent": 0,
+          "net": 2000,
+          "uniqueUsers": 2
+        },
+        "vodVote": {
+          "count": 41067,
+          "earned": 1776632,
+          "spent": 0,
+          "net": 1776632,
+          "uniqueUsers": 56
+        },
+        "voucher": {
+          "count": 978,
+          "earned": 2179660,
+          "spent": 0,
+          "net": 2179660,
+          "uniqueUsers": 46
+        }
+      },
+      "byGame": {
+        "vodVote": {
+          "starts": {
+            "count": 0,
+            "amount": 0
+          },
+          "votes": {
+            "count": 19328,
+            "amount": 944749
+          },
+          "overtime": {
+            "count": 14911,
+            "amount": 544502
+          },
+          "wins": {
+            "count": 152,
+            "amount": 56313
+          }
+        },
+        "pixelPower": {
+          "words": 6379,
+          "amount": 900738,
+          "average": 141
+        },
+        "gauntlet": {
+          "votes": 7113,
+          "amount": 773621,
+          "uniqueUsers": 52
+        },
+        "bootLoop": {
+          "phases": 24465,
+          "phaseAmount": 1646759,
+          "boots": 569,
+          "bootAmount": 53093
+        },
+        "powerSurge": {
+          "activations": 9
+        },
+        "dailyDose": {
+          "claims": 0,
+          "amount": 0,
+          "uniqueUsers": 0
+        },
+        "discord": {
+          "reactions": 173,
+          "amount": 39492,
+          "uniqueUsers": 40
+        }
+      },
+      "store": {
+        "storeGamesTotal": 0,
+        "newGames": []
+      },
+      "membersRewarded": 60,
+      "redemptions": {
+        "games": 60,
+        "gameSpend": 6490533,
+        "totalSpend": 7451793,
+        "giftCards": 3,
+        "uniqueGames": 56
+      }
+    },
+    "2026-10": {
+      "ledger": {
+        "rows": 85152,
+        "earned": 9738152,
+        "spent": 8964596,
+        "net": 773556
+      },
+      "bySource": {
+        "art": {
+          "count": 6739,
+          "earned": 901786,
+          "spent": 0,
+          "net": 901786,
+          "uniqueUsers": 42
+        },
+        "bits": {
+          "count": 2,
+          "earned": 44840,
+          "spent": 0,
+          "net": 44840,
+          "uniqueUsers": 1
+        },
+        "bootLoop": {
+          "count": 26175,
+          "earned": 1702115,
+          "spent": 0,
+          "net": 1702115,
+          "uniqueUsers": 45
+        },
+        "discoReact": {
+          "count": 320,
+          "earned": 72724,
+          "spent": 0,
+          "net": 72724,
+          "uniqueUsers": 39
+        },
+        "gauntlet": {
+          "count": 7580,
+          "earned": 812157,
+          "spent": 0,
+          "net": 812157,
+          "uniqueUsers": 50
+        },
+        "keyVault": {
+          "count": 20,
+          "earned": 523562,
+          "spent": 0,
+          "net": 523562,
+          "uniqueUsers": 14
+        },
+        "redeem": {
+          "count": 60,
+          "earned": 163327,
+          "spent": 8949364,
+          "net": -8786037,
+          "uniqueUsers": 26
+        },
+        "referral": {
+          "count": 39,
+          "earned": 127152,
+          "spent": 0,
+          "net": 127152,
+          "uniqueUsers": 2
+        },
+        "steamChevos": {
+          "count": 297,
+          "earned": 3176,
+          "spent": 15232,
+          "net": -12056,
+          "uniqueUsers": 1
+        },
+        "sub": {
+          "count": 11,
+          "earned": 246620,
+          "spent": 0,
+          "net": 246620,
+          "uniqueUsers": 10
+        },
+        "vodVote": {
+          "count": 42857,
+          "earned": 1790573,
+          "spent": 0,
+          "net": 1790573,
+          "uniqueUsers": 55
+        },
+        "voucher": {
+          "count": 1052,
+          "earned": 3350120,
+          "spent": 0,
+          "net": 3350120,
+          "uniqueUsers": 46
+        }
+      },
+      "byGame": {
+        "vodVote": {
+          "starts": {
+            "count": 0,
+            "amount": 0
+          },
+          "votes": {
+            "count": 24925,
+            "amount": 1190558
+          },
+          "overtime": {
+            "count": 15535,
+            "amount": 547511
+          },
+          "wins": {
+            "count": 139,
+            "amount": 50175
+          }
+        },
+        "pixelPower": {
+          "words": 6739,
+          "amount": 901786,
+          "average": 134
+        },
+        "gauntlet": {
+          "votes": 7580,
+          "amount": 812157,
+          "uniqueUsers": 50
+        },
+        "bootLoop": {
+          "phases": 25683,
+          "phaseAmount": 1656761,
+          "boots": 492,
+          "bootAmount": 45354
+        },
+        "powerSurge": {
+          "activations": 5
+        },
+        "dailyDose": {
+          "claims": 0,
+          "amount": 0,
+          "uniqueUsers": 0
+        },
+        "discord": {
+          "reactions": 320,
+          "amount": 72724,
+          "uniqueUsers": 39
+        }
+      },
+      "store": {
+        "storeGamesTotal": 57,
+        "newGames": [
+          {
+            "month": "2026-10",
+            "id": "1018850",
+            "appId": "1018850",
+            "steamAppId": "1018850",
+            "name": "Smile For Me",
+            "listedAt": 1792959459009,
+            "createdAt": "2026-10-25T20:17:39.009Z",
+            "cost": 59645,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-10",
+            "id": "1136020",
+            "appId": "1136020",
+            "steamAppId": "1136020",
+            "name": "Cannibal Cuisine",
+            "listedAt": 1791645263624,
+            "createdAt": "2026-10-10T15:14:23.624Z",
+            "cost": 35891,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-10",
+            "id": "115100",
+            "appId": "115100",
+            "steamAppId": "115100",
+            "name": "Costume Quest",
+            "listedAt": 1792613685302,
+            "createdAt": "2026-10-21T20:14:45.302Z",
+            "cost": 63808,
+            "quantity": 0,
+            "enabled": false,
+            "redeemed": true
+          },
+          {
+            "month": "2026-10",
+            "id": "115110",
+            "appId": "115110",
+            "steamAppId": "115110",
+            "name": "Stacking",
+            "listedAt": 1792743436112,
+            "createdAt": "2026-10-23T08:17:16.112Z",
+            "cost": 57526,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-10",
+            "id": "1188930",
+            "appId": "1188930",
+            "steamAppId": "1188930",
+            "name": "Chrono Ark",
+            "listedAt": 1792973592813,
+            "createdAt": "2026-10-26T00:13:12.813Z",
+            "cost": 595712,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-10",
+            "id": "1289810",
+            "appId": "1289810",
+            "steamAppId": "1289810",
+            "name": "Siralim Ultimate",
+            "listedAt": 1791942785217,
+            "createdAt": "2026-10-14T01:53:05.217Z",
+            "cost": 645504,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-10",
+            "id": "1315610",
+            "appId": "1315610",
+            "steamAppId": "1315610",
+            "name": "Source of Madness",
+            "listedAt": 1792777461366,
+            "createdAt": "2026-10-23T17:44:21.366Z",
+            "cost": 49541,
+            "quantity": 0,
+            "enabled": false,
+            "redeemed": true
+          },
+          {
+            "month": "2026-10",
+            "id": "1325040",
+            "appId": "1325040",
+            "steamAppId": "1325040",
+            "name": "Keylocker | Turn Based Cyberpunk Action",
+            "listedAt": 1791694941132,
+            "createdAt": "2026-10-11T05:02:21.132Z",
+            "cost": 51264,
+            "quantity": 0,
+            "enabled": false,
+            "redeemed": true
+          },
+          {
+            "month": "2026-10",
+            "id": "1404850",
+            "appId": "1404850",
+            "steamAppId": "1404850",
+            "name": "Luck be a Landlord",
+            "listedAt": 1792841164615,
+            "createdAt": "2026-10-24T11:26:04.615Z",
+            "cost": 139392,
+            "quantity": 0,
+            "enabled": false,
+            "redeemed": true
+          },
+          {
+            "month": "2026-10",
+            "id": "1409840",
+            "appId": "1409840",
+            "steamAppId": "1409840",
+            "name": "Aztecs: The Last Sun",
+            "listedAt": 1791721884466,
+            "createdAt": "2026-10-11T12:31:24.466Z",
+            "cost": 359616,
+            "quantity": 0,
+            "enabled": false,
+            "redeemed": true
+          },
+          {
+            "month": "2026-10",
+            "id": "1430190",
+            "appId": "1430190",
+            "steamAppId": "1430190",
+            "name": "Killing Floor 3",
+            "listedAt": 1791738693228,
+            "createdAt": "2026-10-11T17:11:33.228Z",
+            "cost": 388547,
+            "quantity": 2,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-10",
+            "id": "1442160",
+            "appId": "1442160",
+            "steamAppId": "1442160",
+            "name": "ABYSS OF THE SACRIFICE",
+            "listedAt": 1793016149472,
+            "createdAt": "2026-10-26T12:02:29.472Z",
+            "cost": 334272,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-10",
+            "id": "1488200",
+            "appId": "1488200",
+            "steamAppId": "1488200",
+            "name": "Symphony of War: The Nephilim Saga",
+            "listedAt": 1793118255194,
+            "createdAt": "2026-10-27T16:24:15.194Z",
+            "cost": 65664,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-10",
+            "id": "1501610",
+            "appId": "1501610",
+            "steamAppId": "1501610",
+            "name": "Nova Lands",
+            "listedAt": 1792224879985,
+            "createdAt": "2026-10-17T08:14:39.985Z",
+            "cost": 66050,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-10",
+            "id": "1618380",
+            "appId": "1618380",
+            "steamAppId": "1618380",
+            "name": "Spellmasons",
+            "listedAt": 1793400597196,
+            "createdAt": "2026-10-30T22:49:57.196Z",
+            "cost": 51264,
+            "quantity": 0,
+            "enabled": false,
+            "redeemed": true
+          },
+          {
+            "month": "2026-10",
+            "id": "1755830",
+            "appId": "1755830",
+            "steamAppId": "1755830",
+            "name": "Astrea: Six-Sided Oracles",
+            "listedAt": 1793089057875,
+            "createdAt": "2026-10-27T08:17:37.875Z",
+            "cost": 53078,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-10",
+            "id": "1885110",
+            "appId": "1885110",
+            "steamAppId": "1885110",
+            "name": "Cryptmaster",
+            "listedAt": 1792486464594,
+            "createdAt": "2026-10-20T08:54:24.594Z",
+            "cost": 47960,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-10",
+            "id": "1934870",
+            "appId": "1934870",
+            "steamAppId": "1934870",
+            "name": "Wirm",
+            "listedAt": 1791682892369,
+            "createdAt": "2026-10-11T01:41:32.369Z",
+            "cost": 59328,
+            "quantity": 0,
+            "enabled": false,
+            "redeemed": true
+          },
+          {
+            "month": "2026-10",
+            "id": "2080800",
+            "appId": "2080800",
+            "steamAppId": "2080800",
+            "name": "Spirit Hunter: Death Mark II",
+            "listedAt": 1793027320640,
+            "createdAt": "2026-10-26T15:08:40.640Z",
+            "cost": 666560,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-10",
+            "id": "21000",
+            "appId": "21000",
+            "steamAppId": "21000",
+            "name": "LEGO Batman: The Videogame",
+            "listedAt": 1793351079006,
+            "createdAt": "2026-10-30T09:04:39.006Z",
+            "cost": 74097,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-10",
+            "id": "2134770",
+            "appId": "2134770",
+            "steamAppId": "2134770",
+            "name": "SteamWorld Build",
+            "listedAt": 1793431176187,
+            "createdAt": "2026-10-31T07:19:36.187Z",
+            "cost": 55552,
+            "quantity": 0,
+            "enabled": false,
+            "redeemed": true
+          },
+          {
+            "month": "2026-10",
+            "id": "2161110",
+            "appId": "2161110",
+            "steamAppId": "2161110",
+            "name": "The end is nahual: If I may say so",
+            "listedAt": 1792690791394,
+            "createdAt": "2026-10-22T17:39:51.394Z",
+            "cost": 61904,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-10",
+            "id": "2200410",
+            "appId": "2200410",
+            "steamAppId": "2200410",
+            "name": "Tales from Candleforth",
+            "listedAt": 1793074476548,
+            "createdAt": "2026-10-27T04:14:36.548Z",
+            "cost": 87553,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-10",
+            "id": "2248430",
+            "appId": "2248430",
+            "steamAppId": "2248430",
+            "name": "Touhou Artificial Dream in Arcadia",
+            "listedAt": 1792945515211,
+            "createdAt": "2026-10-25T16:25:15.211Z",
+            "cost": 132589,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-10",
+            "id": "2282890",
+            "appId": "2282890",
+            "steamAppId": "2282890",
+            "name": "Folklands",
+            "listedAt": 1792674884392,
+            "createdAt": "2026-10-22T13:14:44.392Z",
+            "cost": 96276,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-10",
+            "id": "2297650",
+            "appId": "2297650",
+            "steamAppId": "2297650",
+            "name": "Re:Fresh",
+            "listedAt": 1792760198340,
+            "createdAt": "2026-10-23T12:56:38.340Z",
+            "cost": 56362,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-10",
+            "id": "2366970",
+            "appId": "2366970",
+            "steamAppId": "2366970",
+            "name": "Arco",
+            "listedAt": 1792916395201,
+            "createdAt": "2026-10-25T08:19:55.201Z",
+            "cost": 349184,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-10",
+            "id": "2438180",
+            "appId": "2438180",
+            "steamAppId": "2438180",
+            "name": "Doggy Don't Care",
+            "listedAt": 1793250563642,
+            "createdAt": "2026-10-29T05:09:23.642Z",
+            "cost": 909072,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-10",
+            "id": "2595940",
+            "appId": "2595940",
+            "steamAppId": "2595940",
+            "name": "Magical Bakery",
+            "listedAt": 1793136250613,
+            "createdAt": "2026-10-27T21:24:10.613Z",
+            "cost": 79962,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-10",
+            "id": "2744010",
+            "appId": "2744010",
+            "steamAppId": "2744010",
+            "name": "Urban Jungle",
+            "listedAt": 1791706093951,
+            "createdAt": "2026-10-11T08:08:13.951Z",
+            "cost": 36864,
+            "quantity": 0,
+            "enabled": false,
+            "redeemed": true
+          },
+          {
+            "month": "2026-10",
+            "id": "2800840",
+            "appId": "2800840",
+            "steamAppId": "2800840",
+            "name": "Gunbot Diplomacy",
+            "listedAt": 1792825969262,
+            "createdAt": "2026-10-24T07:12:49.262Z",
+            "cost": 67306,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-10",
+            "id": "2895680",
+            "appId": "2895680",
+            "steamAppId": "2895680",
+            "name": "Below, Rusted Gods",
+            "listedAt": 1792502782324,
+            "createdAt": "2026-10-20T13:26:22.324Z",
+            "cost": 68929,
+            "quantity": 0,
+            "enabled": false,
+            "redeemed": true
+          },
+          {
+            "month": "2026-10",
+            "id": "3093400",
+            "appId": "3093400",
+            "steamAppId": "3093400",
+            "name": "Knightica",
+            "listedAt": 1793362498815,
+            "createdAt": "2026-10-30T12:14:58.815Z",
+            "cost": 119030,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-10",
+            "id": "312560",
+            "appId": "312560",
+            "steamAppId": "312560",
+            "name": "Xanadu Next",
+            "listedAt": 1793101485869,
+            "createdAt": "2026-10-27T11:44:45.869Z",
+            "cost": 195506,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-10",
+            "id": "3400000",
+            "appId": "3400000",
+            "steamAppId": "3400000",
+            "name": "Cubic Odyssey",
+            "listedAt": 1793060535229,
+            "createdAt": "2026-10-27T00:22:15.229Z",
+            "cost": 61399,
+            "quantity": 3,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-10",
+            "id": "3470370",
+            "appId": "3470370",
+            "steamAppId": "3470370",
+            "name": "Rainbow Legends",
+            "listedAt": 1792890002936,
+            "createdAt": "2026-10-25T01:00:02.936Z",
+            "cost": 94849,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-10",
+            "id": "35700",
+            "appId": "35700",
+            "steamAppId": "35700",
+            "name": "Trine Enchanted Edition",
+            "listedAt": 1792093409987,
+            "createdAt": "2026-10-15T19:43:29.987Z",
+            "cost": 140951,
+            "quantity": 2,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-10",
+            "id": "35720",
+            "appId": "35720",
+            "steamAppId": "35720",
+            "name": "Trine 2: Complete Story",
+            "listedAt": 1792355141016,
+            "createdAt": "2026-10-18T20:25:41.016Z",
+            "cost": 187142,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-10",
+            "id": "375310",
+            "appId": "375310",
+            "steamAppId": "375310",
+            "name": "Mighty Switch Force! Hose It Down!",
+            "listedAt": 1792904596860,
+            "createdAt": "2026-10-25T05:03:16.860Z",
+            "cost": 62451,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-10",
+            "id": "378720",
+            "appId": "378720",
+            "steamAppId": "378720",
+            "name": "Thea: The Awakening",
+            "listedAt": 1792186638039,
+            "createdAt": "2026-10-16T21:37:18.039Z",
+            "cost": 61632,
+            "quantity": 0,
+            "enabled": false,
+            "redeemed": true
+          },
+          {
+            "month": "2026-10",
+            "id": "3830",
+            "appId": "3830",
+            "steamAppId": "3830",
+            "name": "Psychonauts",
+            "listedAt": 1792469658649,
+            "createdAt": "2026-10-20T04:14:18.649Z",
+            "cost": 112599,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-10",
+            "id": "3930510",
+            "appId": "3930510",
+            "steamAppId": "3930510",
+            "name": "Don't Let It Starve",
+            "listedAt": 1792855105484,
+            "createdAt": "2026-10-24T15:18:25.484Z",
+            "cost": 116900,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-10",
+            "id": "3933120",
+            "appId": "3933120",
+            "steamAppId": "3933120",
+            "name": "CiniCross",
+            "listedAt": 1793002934808,
+            "createdAt": "2026-10-26T08:22:14.808Z",
+            "cost": 224099,
+            "quantity": 0,
+            "enabled": false,
+            "redeemed": true
+          },
+          {
+            "month": "2026-10",
+            "id": "4197890",
+            "appId": "4197890",
+            "steamAppId": "4197890",
+            "name": "The Last Cat in the Universe",
+            "listedAt": 1792238017543,
+            "createdAt": "2026-10-17T11:53:37.543Z",
+            "cost": 142848,
+            "quantity": 0,
+            "enabled": false,
+            "redeemed": true
+          },
+          {
+            "month": "2026-10",
+            "id": "4522280",
+            "appId": "4522280",
+            "steamAppId": "4522280",
+            "name": "Luna's Room",
+            "listedAt": 1791993944793,
+            "createdAt": "2026-10-14T16:05:44.793Z",
+            "cost": 86336,
+            "quantity": 0,
+            "enabled": false,
+            "redeemed": true
+          },
+          {
+            "month": "2026-10",
+            "id": "460430",
+            "appId": "460430",
+            "steamAppId": "460430",
+            "name": "The Letter - Horror Visual Novel",
+            "listedAt": 1792250508399,
+            "createdAt": "2026-10-17T15:21:48.399Z",
+            "cost": 117240,
+            "quantity": 0,
+            "enabled": false,
+            "redeemed": true
+          },
+          {
+            "month": "2026-10",
+            "id": "471550",
+            "appId": "471550",
+            "steamAppId": "471550",
+            "name": "Nine Parchments",
+            "listedAt": 1792790371442,
+            "createdAt": "2026-10-23T21:19:31.442Z",
+            "cost": 178192,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-10",
+            "id": "588650",
+            "appId": "588650",
+            "steamAppId": "588650",
+            "name": "Dead Cells",
+            "listedAt": 1792932509967,
+            "createdAt": "2026-10-25T12:48:29.967Z",
+            "cost": 348221,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-10",
+            "id": "591370",
+            "appId": "591370",
+            "steamAppId": "591370",
+            "name": "Production Line : Car factory simulation",
+            "listedAt": 1791837399942,
+            "createdAt": "2026-10-12T20:36:39.942Z",
+            "cost": 65578,
+            "quantity": 0,
+            "enabled": false,
+            "redeemed": true
+          },
+          {
+            "month": "2026-10",
+            "id": "595140",
+            "appId": "595140",
+            "steamAppId": "595140",
+            "name": "Immortal Redneck",
+            "listedAt": 1791436407816,
+            "createdAt": "2026-10-08T05:13:27.816Z",
+            "cost": 82368,
+            "quantity": 0,
+            "enabled": false,
+            "redeemed": true
+          },
+          {
+            "month": "2026-10",
+            "id": "674930",
+            "appId": "674930",
+            "steamAppId": "674930",
+            "name": "Boyfriend Dungeon",
+            "listedAt": 1791453147892,
+            "createdAt": "2026-10-08T09:52:27.892Z",
+            "cost": 84672,
+            "quantity": 0,
+            "enabled": false,
+            "redeemed": true
+          },
+          {
+            "month": "2026-10",
+            "id": "690640",
+            "appId": "690640",
+            "steamAppId": "690640",
+            "name": "Trine 4: The Nightmare Prince",
+            "listedAt": 1793043522936,
+            "createdAt": "2026-10-26T19:38:42.936Z",
+            "cost": 186525,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-10",
+            "id": "692850",
+            "appId": "692850",
+            "steamAppId": "692850",
+            "name": "Bloodstained: Ritual of the Night",
+            "listedAt": 1793451194566,
+            "createdAt": "2026-10-31T12:53:14.566Z",
+            "cost": 132088,
+            "quantity": 0,
+            "enabled": false,
+            "redeemed": true
+          },
+          {
+            "month": "2026-10",
+            "id": "711660",
+            "appId": "711660",
+            "steamAppId": "711660",
+            "name": "CHUCHEL",
+            "listedAt": 1792804704834,
+            "createdAt": "2026-10-24T01:18:24.834Z",
+            "cost": 71424,
+            "quantity": 0,
+            "enabled": false,
+            "redeemed": true
+          },
+          {
+            "month": "2026-10",
+            "id": "716500",
+            "appId": "716500",
+            "steamAppId": "716500",
+            "name": "Eliza",
+            "listedAt": 1791540662398,
+            "createdAt": "2026-10-09T10:11:02.398Z",
+            "cost": 54415,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-10",
+            "id": "736850",
+            "appId": "736850",
+            "steamAppId": "736850",
+            "name": "We. The Revolution",
+            "listedAt": 1792985164415,
+            "createdAt": "2026-10-26T03:26:04.415Z",
+            "cost": 83520,
+            "quantity": 0,
+            "enabled": false,
+            "redeemed": true
+          },
+          {
+            "month": "2026-10",
+            "id": "980830",
+            "appId": "980830",
+            "steamAppId": "980830",
+            "name": "Spirit Hunter: Death Mark",
+            "listedAt": 1792872534351,
+            "createdAt": "2026-10-24T20:08:54.351Z",
+            "cost": 383872,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          }
+        ]
+      },
+      "membersRewarded": 56,
+      "redemptions": {
+        "games": 56,
+        "gameSpend": 8781811,
+        "totalSpend": 8781811,
+        "giftCards": 0,
+        "uniqueGames": 54
+      }
+    },
+    "2026-11": {
+      "ledger": {
+        "rows": 78607,
+        "earned": 9107991,
+        "spent": 4301988,
+        "net": 4806003
+      },
+      "bySource": {
+        "art": {
+          "count": 6260,
+          "earned": 802855,
+          "spent": 0,
+          "net": 802855,
+          "uniqueUsers": 43
+        },
+        "bits": {
+          "count": 1,
+          "earned": 22420,
+          "spent": 0,
+          "net": 22420,
+          "uniqueUsers": 1
+        },
+        "bootLoop": {
+          "count": 23491,
+          "earned": 1462878,
+          "spent": 0,
+          "net": 1462878,
+          "uniqueUsers": 51
+        },
+        "discoReact": {
+          "count": 335,
+          "earned": 75289,
+          "spent": 0,
+          "net": 75289,
+          "uniqueUsers": 43
+        },
+        "gauntlet": {
+          "count": 7174,
+          "earned": 827937,
+          "spent": 0,
+          "net": 827937,
+          "uniqueUsers": 55
+        },
+        "keyVault": {
+          "count": 13,
+          "earned": 59996,
+          "spent": 0,
+          "net": 59996,
+          "uniqueUsers": 10
+        },
+        "manual": {
+          "count": 1,
+          "earned": 5,
+          "spent": 0,
+          "net": 5,
+          "uniqueUsers": 1
+        },
+        "redeem": {
+          "count": 47,
+          "earned": 0,
+          "spent": 4283940,
+          "net": -4283940,
+          "uniqueUsers": 22
+        },
+        "referral": {
+          "count": 45,
+          "earned": 151010,
+          "spent": 0,
+          "net": 151010,
+          "uniqueUsers": 5
+        },
+        "steamChevos": {
+          "count": 310,
+          "earned": 1194,
+          "spent": 18048,
+          "net": -16854,
+          "uniqueUsers": 1
+        },
+        "sub": {
+          "count": 13,
+          "earned": 291460,
+          "spent": 0,
+          "net": 291460,
+          "uniqueUsers": 13
+        },
+        "vodVote": {
+          "count": 39751,
+          "earned": 1617958,
+          "spent": 0,
+          "net": 1617958,
+          "uniqueUsers": 57
+        },
+        "voucher": {
+          "count": 1166,
+          "earned": 3794989,
+          "spent": 0,
+          "net": 3794989,
+          "uniqueUsers": 54
+        }
+      },
+      "byGame": {
+        "vodVote": {
+          "starts": {
+            "count": 0,
+            "amount": 0
+          },
+          "votes": {
+            "count": 22965,
+            "amount": 1070197
+          },
+          "overtime": {
+            "count": 14581,
+            "amount": 504509
+          },
+          "wins": {
+            "count": 117,
+            "amount": 41150
+          }
+        },
+        "pixelPower": {
+          "words": 6260,
+          "amount": 802855,
+          "average": 128
+        },
+        "gauntlet": {
+          "votes": 7174,
+          "amount": 827937,
+          "uniqueUsers": 55
+        },
+        "bootLoop": {
+          "phases": 23208,
+          "phaseAmount": 1435955,
+          "boots": 283,
+          "bootAmount": 26923
+        },
+        "powerSurge": {
+          "activations": 2
+        },
+        "dailyDose": {
+          "claims": 0,
+          "amount": 0,
+          "uniqueUsers": 0
+        },
+        "discord": {
+          "reactions": 335,
+          "amount": 75289,
+          "uniqueUsers": 43
+        }
+      },
+      "store": {
+        "storeGamesTotal": 55,
+        "newGames": [
+          {
+            "month": "2026-11",
+            "id": "1150090",
+            "appId": "1150090",
+            "steamAppId": "1150090",
+            "name": "Learning Factory",
+            "listedAt": 1795283534550,
+            "createdAt": "2026-11-21T17:52:14.550Z",
+            "cost": 84096,
+            "quantity": 0,
+            "enabled": false,
+            "redeemed": true
+          },
+          {
+            "month": "2026-11",
+            "id": "1337520",
+            "appId": "1337520",
+            "steamAppId": "1337520",
+            "name": "Risk of Rain Returns",
+            "listedAt": 1793734449844,
+            "createdAt": "2026-11-03T19:34:09.844Z",
+            "cost": 55222,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "1422190",
+            "appId": "1422190",
+            "steamAppId": "1422190",
+            "name": "Fuzz Force: Spook Squad",
+            "listedAt": 1795429917772,
+            "createdAt": "2026-11-23T10:31:57.772Z",
+            "cost": 79296,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "1424330",
+            "appId": "1424330",
+            "steamAppId": "1424330",
+            "name": "Wobbledogs",
+            "listedAt": 1795040273942,
+            "createdAt": "2026-11-18T22:17:53.942Z",
+            "cost": 169908,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "1426010",
+            "appId": "1426010",
+            "steamAppId": "1426010",
+            "name": "STASIS: BONE TOTEM",
+            "listedAt": 1794671839650,
+            "createdAt": "2026-11-14T15:57:19.650Z",
+            "cost": 98496,
+            "quantity": 0,
+            "enabled": false,
+            "redeemed": true
+          },
+          {
+            "month": "2026-11",
+            "id": "1428100",
+            "appId": "1428100",
+            "steamAppId": "1428100",
+            "name": "Instruments of Destruction",
+            "listedAt": 1795341423141,
+            "createdAt": "2026-11-22T09:57:03.141Z",
+            "cost": 70400,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "1430190",
+            "appId": "1430190",
+            "steamAppId": "1430190",
+            "name": "Killing Floor 3",
+            "listedAt": 1795241821043,
+            "createdAt": "2026-11-21T06:17:01.043Z",
+            "cost": 388547,
+            "quantity": 2,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "1443200",
+            "appId": "1443200",
+            "steamAppId": "1443200",
+            "name": "Class of '09",
+            "listedAt": 1795299766883,
+            "createdAt": "2026-11-21T22:22:46.883Z",
+            "cost": 407936,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "1525700",
+            "appId": "1525700",
+            "steamAppId": "1525700",
+            "name": "Tavern Master",
+            "listedAt": 1795471379619,
+            "createdAt": "2026-11-23T22:02:59.619Z",
+            "cost": 110784,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "1616110",
+            "appId": "1616110",
+            "steamAppId": "1616110",
+            "name": "Glitch Busters: Stuck On You",
+            "listedAt": 1794683226179,
+            "createdAt": "2026-11-14T19:07:06.179Z",
+            "cost": 54767,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "1623730",
+            "appId": "1623730",
+            "steamAppId": "1623730",
+            "name": "Palworld [NOT GLOBAL]",
+            "listedAt": 1795627596515,
+            "createdAt": "2026-11-25T17:26:36.515Z",
+            "cost": 1495168,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "1734320",
+            "appId": "1734320",
+            "steamAppId": "1734320",
+            "name": "Brutal Orchestra",
+            "listedAt": 1795328786492,
+            "createdAt": "2026-11-22T06:26:26.492Z",
+            "cost": 177984,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": true
+          },
+          {
+            "month": "2026-11",
+            "id": "1899060",
+            "appId": "1899060",
+            "steamAppId": "1899060",
+            "name": "Pocket Mirror ~ GoldenerTraum",
+            "listedAt": 1795414178005,
+            "createdAt": "2026-11-23T06:09:38.005Z",
+            "cost": 74304,
+            "quantity": 0,
+            "enabled": false,
+            "redeemed": true
+          },
+          {
+            "month": "2026-11",
+            "id": "1905530",
+            "appId": "1905530",
+            "steamAppId": "1905530",
+            "name": "Hammerwatch Anniversary Edition",
+            "listedAt": 1795375753743,
+            "createdAt": "2026-11-22T19:29:13.743Z",
+            "cost": 80640,
+            "quantity": 0,
+            "enabled": false,
+            "redeemed": true
+          },
+          {
+            "month": "2026-11",
+            "id": "1983260",
+            "appId": "1983260",
+            "steamAppId": "1983260",
+            "name": "Dungeons of Hinterberg",
+            "listedAt": 1795443631833,
+            "createdAt": "2026-11-23T14:20:31.833Z",
+            "cost": 84616,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "2052160",
+            "appId": "2052160",
+            "steamAppId": "2052160",
+            "name": "Don't Die, Collect Loot",
+            "listedAt": 1794700617264,
+            "createdAt": "2026-11-14T23:56:57.264Z",
+            "cost": 95857,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "213330",
+            "appId": "213330",
+            "steamAppId": "213330",
+            "name": "LEGO Batman 2: DC Super Heroes",
+            "listedAt": 1793543621160,
+            "createdAt": "2026-11-01T14:33:41.160Z",
+            "cost": 144895,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "2141770",
+            "appId": "2141770",
+            "steamAppId": "2141770",
+            "name": "URBO",
+            "listedAt": 1796020192311,
+            "createdAt": "2026-11-30T06:29:52.311Z",
+            "cost": 54272,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "2168260",
+            "appId": "2168260",
+            "steamAppId": "2168260",
+            "name": "Forgotten Seas",
+            "listedAt": 1795313367778,
+            "createdAt": "2026-11-22T02:09:27.778Z",
+            "cost": 170497,
+            "quantity": 2,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "2304730",
+            "appId": "2304730",
+            "steamAppId": "2304730",
+            "name": "Carnival Massacre",
+            "listedAt": 1795028654184,
+            "createdAt": "2026-11-18T19:04:14.184Z",
+            "cost": 154944,
+            "quantity": 0,
+            "enabled": false,
+            "redeemed": true
+          },
+          {
+            "month": "2026-11",
+            "id": "232790",
+            "appId": "232790",
+            "steamAppId": "232790",
+            "name": "Broken Age",
+            "listedAt": 1793682983477,
+            "createdAt": "2026-11-03T05:16:23.477Z",
+            "cost": 82391,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "2368930",
+            "appId": "2368930",
+            "steamAppId": "2368930",
+            "name": "ISLANDERS: New Shores",
+            "listedAt": 1794312283608,
+            "createdAt": "2026-11-10T12:04:43.608Z",
+            "cost": 222365,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "244070",
+            "appId": "244070",
+            "steamAppId": "244070",
+            "name": "Sid Meier’s Ace Patrol",
+            "listedAt": 1793926322703,
+            "createdAt": "2026-11-06T00:52:02.703Z",
+            "cost": 35856,
+            "quantity": 3,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "246070",
+            "appId": "246070",
+            "steamAppId": "246070",
+            "name": "Hack 'n' Slash",
+            "listedAt": 1793863086201,
+            "createdAt": "2026-11-05T07:18:06.201Z",
+            "cost": 35837,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "246090",
+            "appId": "246090",
+            "steamAppId": "246090",
+            "name": "Spacebase DF-9",
+            "listedAt": 1794038167478,
+            "createdAt": "2026-11-07T07:56:07.478Z",
+            "cost": 39720,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "2479320",
+            "appId": "2479320",
+            "steamAppId": "2479320",
+            "name": "Pesticide Not Required",
+            "listedAt": 1795358471882,
+            "createdAt": "2026-11-22T14:41:11.882Z",
+            "cost": 80520,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "2488590",
+            "appId": "2488590",
+            "steamAppId": "2488590",
+            "name": "Dungeons of Blood and Dream",
+            "listedAt": 1794239154124,
+            "createdAt": "2026-11-09T15:45:54.124Z",
+            "cost": 102804,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "249130",
+            "appId": "249130",
+            "steamAppId": "249130",
+            "name": "LEGO Marvel Super Heroes",
+            "listedAt": 1794155552552,
+            "createdAt": "2026-11-08T16:32:32.552Z",
+            "cost": 110592,
+            "quantity": 0,
+            "enabled": false,
+            "redeemed": true
+          },
+          {
+            "month": "2026-11",
+            "id": "261530",
+            "appId": "261530",
+            "steamAppId": "261530",
+            "name": "Lifeless Planet Premier Edition",
+            "listedAt": 1793559838739,
+            "createdAt": "2026-11-01T19:03:58.739Z",
+            "cost": 37908,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "292000",
+            "appId": "292000",
+            "steamAppId": "292000",
+            "name": "No More Room in Hell 2",
+            "listedAt": 1794781416961,
+            "createdAt": "2026-11-15T22:23:36.961Z",
+            "cost": 1070720,
+            "quantity": 2,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "3006080",
+            "appId": "3006080",
+            "steamAppId": "3006080",
+            "name": "Aris Arcanum",
+            "listedAt": 1795388482363,
+            "createdAt": "2026-11-22T23:01:22.363Z",
+            "cost": 69120,
+            "quantity": 0,
+            "enabled": false,
+            "redeemed": true
+          },
+          {
+            "month": "2026-11",
+            "id": "3027930",
+            "appId": "3027930",
+            "steamAppId": "3027930",
+            "name": "Karate Survivor",
+            "listedAt": 1793716729152,
+            "createdAt": "2026-11-03T14:38:49.152Z",
+            "cost": 51425,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "313690",
+            "appId": "313690",
+            "steamAppId": "313690",
+            "name": "LEGO Batman 3: Beyond Gotham Premium Edition",
+            "listedAt": 1794504010029,
+            "createdAt": "2026-11-12T17:20:10.029Z",
+            "cost": 114643,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "3400000",
+            "appId": "3400000",
+            "steamAppId": "3400000",
+            "name": "Cubic Odyssey",
+            "listedAt": 1795933136710,
+            "createdAt": "2026-11-29T06:18:56.710Z",
+            "cost": 61399,
+            "quantity": 3,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "343860",
+            "appId": "343860",
+            "steamAppId": "343860",
+            "name": "Tacoma",
+            "listedAt": 1793698904823,
+            "createdAt": "2026-11-03T09:41:44.823Z",
+            "cost": 57024,
+            "quantity": 0,
+            "enabled": false,
+            "redeemed": true
+          },
+          {
+            "month": "2026-11",
+            "id": "3509430",
+            "appId": "3509430",
+            "steamAppId": "3509430",
+            "name": "Replicat",
+            "listedAt": 1795211434454,
+            "createdAt": "2026-11-20T21:50:34.454Z",
+            "cost": 131328,
+            "quantity": 0,
+            "enabled": false,
+            "redeemed": true
+          },
+          {
+            "month": "2026-11",
+            "id": "35700",
+            "appId": "35700",
+            "steamAppId": "35700",
+            "name": "Trine Enchanted Edition",
+            "listedAt": 1795743240000,
+            "createdAt": "2026-11-27T01:34:00.000Z",
+            "cost": 140951,
+            "quantity": 2,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "366780",
+            "appId": "366780",
+            "steamAppId": "366780",
+            "name": "Magical Eyes - Red is for Anguish",
+            "listedAt": 1795848383957,
+            "createdAt": "2026-11-28T06:46:23.957Z",
+            "cost": 63360,
+            "quantity": 0,
+            "enabled": false,
+            "redeemed": true
+          },
+          {
+            "month": "2026-11",
+            "id": "368390",
+            "appId": "368390",
+            "steamAppId": "368390",
+            "name": "The Darkside Detective",
+            "listedAt": 1794639260084,
+            "createdAt": "2026-11-14T06:54:20.084Z",
+            "cost": 99072,
+            "quantity": 0,
+            "enabled": false,
+            "redeemed": true
+          },
+          {
+            "month": "2026-11",
+            "id": "379720",
+            "appId": "379720",
+            "steamAppId": "379720",
+            "name": "DOOM",
+            "listedAt": 1795627506525,
+            "createdAt": "2026-11-25T17:25:06.525Z",
+            "cost": 876420,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "403620",
+            "appId": "403620",
+            "steamAppId": "403620",
+            "name": "[Redacted] The Safehouse",
+            "listedAt": 1794890580000,
+            "createdAt": "2026-11-17T04:43:00.000Z",
+            "cost": 283728,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "405310",
+            "appId": "405310",
+            "steamAppId": "405310",
+            "name": "LEGO MARVEL's Avengers Deluxe Edition",
+            "listedAt": 1795574933445,
+            "createdAt": "2026-11-25T02:48:53.445Z",
+            "cost": 157440,
+            "quantity": 0,
+            "enabled": false,
+            "redeemed": true
+          },
+          {
+            "month": "2026-11",
+            "id": "421120",
+            "appId": "421120",
+            "steamAppId": "421120",
+            "name": "Samorost 3",
+            "listedAt": 1795142048692,
+            "createdAt": "2026-11-20T02:34:08.692Z",
+            "cost": 236999,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "428880",
+            "appId": "428880",
+            "steamAppId": "428880",
+            "name": "The Quest",
+            "listedAt": 1794529099001,
+            "createdAt": "2026-11-13T00:18:19.001Z",
+            "cost": 216129,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "475190",
+            "appId": "475190",
+            "steamAppId": "475190",
+            "name": "Scanner Sombre",
+            "listedAt": 1795182631639,
+            "createdAt": "2026-11-20T13:50:31.639Z",
+            "cost": 37440,
+            "quantity": 0,
+            "enabled": false,
+            "redeemed": true
+          },
+          {
+            "month": "2026-11",
+            "id": "598780",
+            "appId": "598780",
+            "steamAppId": "598780",
+            "name": "Boreal Blade",
+            "listedAt": 1794655852986,
+            "createdAt": "2026-11-14T11:30:52.986Z",
+            "cost": 25423,
+            "quantity": 3,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "664000",
+            "appId": "664000",
+            "steamAppId": "664000",
+            "name": "HammerHelm",
+            "listedAt": 1795255382577,
+            "createdAt": "2026-11-21T10:03:02.577Z",
+            "cost": 61016,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "673610",
+            "appId": "673610",
+            "steamAppId": "673610",
+            "name": "Airport CEO",
+            "listedAt": 1795269634994,
+            "createdAt": "2026-11-21T14:00:34.994Z",
+            "cost": 180883,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "678850",
+            "appId": "678850",
+            "steamAppId": "678850",
+            "name": "Uurnog Uurnlimited",
+            "listedAt": 1794398617940,
+            "createdAt": "2026-11-11T12:03:37.940Z",
+            "cost": 30546,
+            "quantity": 4,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "733210",
+            "appId": "733210",
+            "steamAppId": "733210",
+            "name": "Neversong",
+            "listedAt": 1795402027049,
+            "createdAt": "2026-11-23T02:47:07.049Z",
+            "cost": 47808,
+            "quantity": 0,
+            "enabled": false,
+            "redeemed": true
+          },
+          {
+            "month": "2026-11",
+            "id": "761830",
+            "appId": "761830",
+            "steamAppId": "761830",
+            "name": "Mr. Prepper",
+            "listedAt": 1795802883926,
+            "createdAt": "2026-11-27T18:08:03.926Z",
+            "cost": 48256,
+            "quantity": 3,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "829110",
+            "appId": "829110",
+            "steamAppId": "829110",
+            "name": "LEGO DC Super-Villains Deluxe Edition",
+            "listedAt": 1795884271602,
+            "createdAt": "2026-11-28T16:44:31.602Z",
+            "cost": 175680,
+            "quantity": 0,
+            "enabled": false,
+            "redeemed": true
+          },
+          {
+            "month": "2026-11",
+            "id": "834450",
+            "appId": "834450",
+            "steamAppId": "834450",
+            "name": "Roarr! The Adventures of Rampage Rex",
+            "listedAt": 1795229190171,
+            "createdAt": "2026-11-21T02:46:30.171Z",
+            "cost": 25426,
+            "quantity": 2,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "860860",
+            "appId": "860860",
+            "steamAppId": "860860",
+            "name": "Suicide Guy: Sleepin' Deeply",
+            "listedAt": 1795197417132,
+            "createdAt": "2026-11-20T17:56:57.132Z",
+            "cost": 44372,
+            "quantity": 2,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-11",
+            "id": "898920",
+            "appId": "898920",
+            "steamAppId": "898920",
+            "name": "Axis & Allies 1942 Online",
+            "listedAt": 1795158416179,
+            "createdAt": "2026-11-20T07:06:56.179Z",
+            "cost": 97499,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          }
+        ]
+      },
+      "membersRewarded": 62,
+      "redemptions": {
+        "games": 47,
+        "gameSpend": 4283940,
+        "totalSpend": 4283940,
+        "giftCards": 0,
+        "uniqueGames": 47
+      }
+    },
+    "2026-12": {
+      "ledger": {
+        "rows": 10380,
+        "earned": 1227381,
+        "spent": 1116428,
+        "net": 110953
+      },
+      "bySource": {
+        "art": {
+          "count": 828,
+          "earned": 131525,
+          "spent": 0,
+          "net": 131525,
+          "uniqueUsers": 38
+        },
+        "bits": {
+          "count": 1,
+          "earned": 44840,
+          "spent": 0,
+          "net": 44840,
+          "uniqueUsers": 1
+        },
+        "bootLoop": {
+          "count": 3333,
+          "earned": 232392,
+          "spent": 0,
+          "net": 232392,
+          "uniqueUsers": 43
+        },
+        "discoReact": {
+          "count": 35,
+          "earned": 8007,
+          "spent": 0,
+          "net": 8007,
+          "uniqueUsers": 31
+        },
+        "gauntlet": {
+          "count": 871,
+          "earned": 121011,
+          "spent": 0,
+          "net": 121011,
+          "uniqueUsers": 46
+        },
+        "keyVault": {
+          "count": 7,
+          "earned": 14444,
+          "spent": 0,
+          "net": 14444,
+          "uniqueUsers": 7
+        },
+        "manual": {
+          "count": 1,
+          "earned": 12000,
+          "spent": 0,
+          "net": 12000,
+          "uniqueUsers": 1
+        },
+        "redeem": {
+          "count": 14,
+          "earned": 48083,
+          "spent": 1116428,
+          "net": -1068345,
+          "uniqueUsers": 9
+        },
+        "referral": {
+          "count": 6,
+          "earned": 20121,
+          "spent": 0,
+          "net": 20121,
+          "uniqueUsers": 3
+        },
+        "sub": {
+          "count": 1,
+          "earned": 22420,
+          "spent": 0,
+          "net": 22420,
+          "uniqueUsers": 1
+        },
+        "vodVote": {
+          "count": 5146,
+          "earned": 222543,
+          "spent": 0,
+          "net": 222543,
+          "uniqueUsers": 47
+        },
+        "voucher": {
+          "count": 137,
+          "earned": 349995,
+          "spent": 0,
+          "net": 349995,
+          "uniqueUsers": 43
+        }
+      },
+      "byGame": {
+        "vodVote": {
+          "starts": {
+            "count": 0,
+            "amount": 0
+          },
+          "votes": {
+            "count": 2872,
+            "amount": 145452
+          },
+          "overtime": {
+            "count": 1732,
+            "amount": 61863
+          },
+          "wins": {
+            "count": 16,
+            "amount": 6137
+          }
+        },
+        "pixelPower": {
+          "words": 828,
+          "amount": 131525,
+          "average": 159
+        },
+        "gauntlet": {
+          "votes": 871,
+          "amount": 121011,
+          "uniqueUsers": 46
+        },
+        "bootLoop": {
+          "phases": 3262,
+          "phaseAmount": 225920,
+          "boots": 71,
+          "bootAmount": 6472
+        },
+        "powerSurge": {
+          "activations": 4
+        },
+        "dailyDose": {
+          "claims": 0,
+          "amount": 0,
+          "uniqueUsers": 0
+        },
+        "discord": {
+          "reactions": 35,
+          "amount": 8007,
+          "uniqueUsers": 31
+        }
+      },
+      "store": {
+        "storeGamesTotal": 10,
+        "newGames": [
+          {
+            "month": "2026-12",
+            "id": "1421490",
+            "appId": "1421490",
+            "steamAppId": "1421490",
+            "name": "Rise of the Triad: Ludicrous Edition",
+            "listedAt": 1796353258069,
+            "createdAt": "2026-12-04T03:00:58.069Z",
+            "cost": 43776,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": true
+          },
+          {
+            "month": "2026-12",
+            "id": "1664200",
+            "appId": "1664200",
+            "steamAppId": "1664200",
+            "name": "Duelists of Eden",
+            "listedAt": 1796307472375,
+            "createdAt": "2026-12-03T14:17:52.375Z",
+            "cost": 157248,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-12",
+            "id": "1734320",
+            "appId": "1734320",
+            "steamAppId": "1734320",
+            "name": "Brutal Orchestra",
+            "listedAt": 1796276382930,
+            "createdAt": "2026-12-03T05:39:42.930Z",
+            "cost": 175680,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-12",
+            "id": "1764390",
+            "appId": "1764390",
+            "steamAppId": "1764390",
+            "name": "BAD END THEATER",
+            "listedAt": 1796322823447,
+            "createdAt": "2026-12-03T18:33:43.447Z",
+            "cost": 164160,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-12",
+            "id": "2061430",
+            "appId": "2061430",
+            "steamAppId": "2061430",
+            "name": "Oxygen",
+            "listedAt": 1796365810802,
+            "createdAt": "2026-12-04T06:30:10.802Z",
+            "cost": 71424,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-12",
+            "id": "2238040",
+            "appId": "2238040",
+            "steamAppId": "2238040",
+            "name": "Tiny Terry's Turbo Trip",
+            "listedAt": 1796179750241,
+            "createdAt": "2026-12-02T02:49:10.241Z",
+            "cost": 40320,
+            "quantity": 0,
+            "enabled": false,
+            "redeemed": true
+          },
+          {
+            "month": "2026-12",
+            "id": "3400000",
+            "appId": "3400000",
+            "steamAppId": "3400000",
+            "name": "Cubic Odyssey",
+            "listedAt": 1796406555037,
+            "createdAt": "2026-12-04T17:49:15.037Z",
+            "cost": 61399,
+            "quantity": 3,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-12",
+            "id": "383460",
+            "appId": "383460",
+            "steamAppId": "383460",
+            "name": "Sound of Drop - fall into poison -",
+            "listedAt": 1796148447194,
+            "createdAt": "2026-12-01T18:07:27.194Z",
+            "cost": 86272,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-12",
+            "id": "494100",
+            "appId": "494100",
+            "steamAppId": "494100",
+            "name": "ENIGMA:",
+            "listedAt": 1796337430447,
+            "createdAt": "2026-12-03T22:37:10.447Z",
+            "cost": 149760,
+            "quantity": 1,
+            "enabled": true,
+            "redeemed": false
+          },
+          {
+            "month": "2026-12",
+            "id": "761830",
+            "appId": "761830",
+            "steamAppId": "761830",
+            "name": "Mr. Prepper",
+            "listedAt": 1796377387840,
+            "createdAt": "2026-12-04T09:43:07.840Z",
+            "cost": 48256,
+            "quantity": 3,
+            "enabled": true,
+            "redeemed": false
+          }
+        ]
+      },
+      "membersRewarded": 50,
+      "redemptions": {
+        "games": 12,
+        "gameSpend": 1068345,
+        "totalSpend": 1068345,
+        "giftCards": 0,
+        "uniqueGames": 10
+      }
+    }
+  }
+}
