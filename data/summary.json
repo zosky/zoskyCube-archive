@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T12:00:13.637Z",
+  "generatedAt": "2026-12-05T13:00:14.473Z",
   "timezone": "America/New_York",
   "coverage": {
     "fromMonth": "2025-11",
     "throughMonth": "2026-12"
   },
   "circulation": {
-    "balanceTotal": 21789884,
+    "balanceTotal": 21804230,
     "users": 247,
     "source": "zc_balances",
-    "asOf": "2026-12-05T12:00:13.637Z"
+    "asOf": "2026-12-05T13:00:14.473Z"
   },
   "participation": {
     "windowDays": 28,
-    "asOf": "2026-12-05T12:00:13.637Z",
-    "windowStart": "2026-11-07T12:00:13.637Z",
+    "asOf": "2026-12-05T13:00:14.473Z",
+    "windowStart": "2026-11-07T13:00:14.473Z",
     "eligibilitySource": "overlayWhitelist",
     "eligibilityAsOf": "2026-12-05T10:31:42.091Z",
     "eligibleUsers": 107,
@@ -24,11 +24,11 @@
     "activityRate": 0.5327102803738317
   },
   "audience": {
-    "asOf": "2026-12-05T12:00:13.637Z",
-    "currentViewers": 22,
+    "asOf": "2026-12-05T13:00:14.473Z",
+    "currentViewers": 25,
     "currentViewersStatus": "live",
     "currentViewersSource": "twitch.helix.streams",
-    "currentViewersObservedAt": "2026-12-05T12:00:13.637Z",
+    "currentViewersObservedAt": "2026-12-05T13:00:14.473Z",
     "followers": null,
     "followersStatus": "scope_required",
     "followersRequiredScope": "moderator:read:followers",
@@ -40,17 +40,17 @@
   "periods": {
     "total": {
       "ledger": {
-        "rows": 714847,
-        "earned": 91939515,
+        "rows": 714975,
+        "earned": 91953861,
         "spent": 70920628,
-        "net": 21018887
+        "net": 21033233
       },
       "bySource": {
         "art": {
-          "count": 79601,
-          "earned": 12871316,
+          "count": 79609,
+          "earned": 12872558,
           "spent": 0,
-          "net": 12871316,
+          "net": 12872558,
           "uniqueUsers": 82
         },
         "bits": {
@@ -61,10 +61,10 @@
           "uniqueUsers": 7
         },
         "bootLoop": {
-          "count": 132801,
-          "earned": 8439472,
+          "count": 132839,
+          "earned": 8441762,
           "spent": 0,
-          "net": 8439472,
+          "net": 8441762,
           "uniqueUsers": 59
         },
         "discoReact": {
@@ -75,10 +75,10 @@
           "uniqueUsers": 80
         },
         "gauntlet": {
-          "count": 62871,
-          "earned": 5810464,
+          "count": 62880,
+          "earned": 5811454,
           "spent": 0,
-          "net": 5810464,
+          "net": 5811454,
           "uniqueUsers": 71
         },
         "keyVault": {
@@ -145,17 +145,17 @@
           "uniqueUsers": 9
         },
         "vodVote": {
-          "count": 416072,
-          "earned": 22666583,
+          "count": 416141,
+          "earned": 22669067,
           "spent": 0,
-          "net": 22666583,
+          "net": 22669067,
           "uniqueUsers": 103
         },
         "voucher": {
-          "count": 11794,
-          "earned": 32008784,
+          "count": 11798,
+          "earned": 32016124,
           "spent": 0,
-          "net": 32008784,
+          "net": 32016124,
           "uniqueUsers": 116
         },
         "zoskyZappers": {
@@ -173,8 +173,8 @@
             "amount": 504537
           },
           "votes": {
-            "count": 104222,
-            "amount": 4863791
+            "count": 104260,
+            "amount": 4865391
           },
           "overtime": {
             "count": 117870,
@@ -186,18 +186,18 @@
           }
         },
         "pixelPower": {
-          "words": 79601,
-          "amount": 12871316,
+          "words": 79609,
+          "amount": 12872558,
           "average": 162
         },
         "gauntlet": {
-          "votes": 62871,
-          "amount": 5810464,
+          "votes": 62880,
+          "amount": 5811454,
           "uniqueUsers": 71
         },
         "bootLoop": {
-          "phases": 130672,
-          "phaseAmount": 8237771,
+          "phases": 130710,
+          "phaseAmount": 8240061,
           "boots": 2128,
           "bootAmount": 201656
         },
@@ -1108,17 +1108,17 @@
     },
     "thisMonth": {
       "ledger": {
-        "rows": 11384,
-        "earned": 1323678,
+        "rows": 11512,
+        "earned": 1338024,
         "spent": 1324364,
-        "net": -686
+        "net": 13660
       },
       "bySource": {
         "art": {
-          "count": 900,
-          "earned": 142400,
+          "count": 908,
+          "earned": 143642,
           "spent": 0,
-          "net": 142400,
+          "net": 143642,
           "uniqueUsers": 38
         },
         "bits": {
@@ -1129,10 +1129,10 @@
           "uniqueUsers": 1
         },
         "bootLoop": {
-          "count": 3657,
-          "earned": 256379,
+          "count": 3695,
+          "earned": 258669,
           "spent": 0,
-          "net": 256379,
+          "net": 258669,
           "uniqueUsers": 43
         },
         "discoReact": {
@@ -1143,10 +1143,10 @@
           "uniqueUsers": 32
         },
         "gauntlet": {
-          "count": 961,
-          "earned": 135498,
+          "count": 970,
+          "earned": 136488,
           "spent": 0,
-          "net": 135498,
+          "net": 136488,
           "uniqueUsers": 46
         },
         "keyVault": {
@@ -1185,17 +1185,17 @@
           "uniqueUsers": 1
         },
         "vodVote": {
-          "count": 5646,
-          "earned": 245273,
+          "count": 5715,
+          "earned": 247757,
           "spent": 0,
-          "net": 245273,
+          "net": 247757,
           "uniqueUsers": 47
         },
         "voucher": {
-          "count": 151,
-          "earned": 370675,
+          "count": 155,
+          "earned": 378015,
           "spent": 0,
-          "net": 370675,
+          "net": 378015,
           "uniqueUsers": 44
         }
       },
@@ -1206,8 +1206,8 @@
             "amount": 0
           },
           "votes": {
-            "count": 3151,
-            "amount": 160507
+            "count": 3189,
+            "amount": 162107
           },
           "overtime": {
             "count": 1732,
@@ -1219,18 +1219,18 @@
           }
         },
         "pixelPower": {
-          "words": 900,
-          "amount": 142400,
+          "words": 908,
+          "amount": 143642,
           "average": 158
         },
         "gauntlet": {
-          "votes": 961,
-          "amount": 135498,
+          "votes": 970,
+          "amount": 136488,
           "uniqueUsers": 46
         },
         "bootLoop": {
-          "phases": 3574,
-          "phaseAmount": 248910,
+          "phases": 3612,
+          "phaseAmount": 251200,
           "boots": 83,
           "bootAmount": 7469
         },
@@ -4839,17 +4839,17 @@
     },
     "2026-12": {
       "ledger": {
-        "rows": 11384,
-        "earned": 1323678,
+        "rows": 11512,
+        "earned": 1338024,
         "spent": 1324364,
-        "net": -686
+        "net": 13660
       },
       "bySource": {
         "art": {
-          "count": 900,
-          "earned": 142400,
+          "count": 908,
+          "earned": 143642,
           "spent": 0,
-          "net": 142400,
+          "net": 143642,
           "uniqueUsers": 38
         },
         "bits": {
@@ -4860,10 +4860,10 @@
           "uniqueUsers": 1
         },
         "bootLoop": {
-          "count": 3657,
-          "earned": 256379,
+          "count": 3695,
+          "earned": 258669,
           "spent": 0,
-          "net": 256379,
+          "net": 258669,
           "uniqueUsers": 43
         },
         "discoReact": {
@@ -4874,10 +4874,10 @@
           "uniqueUsers": 32
         },
         "gauntlet": {
-          "count": 961,
-          "earned": 135498,
+          "count": 970,
+          "earned": 136488,
           "spent": 0,
-          "net": 135498,
+          "net": 136488,
           "uniqueUsers": 46
         },
         "keyVault": {
@@ -4916,17 +4916,17 @@
           "uniqueUsers": 1
         },
         "vodVote": {
-          "count": 5646,
-          "earned": 245273,
+          "count": 5715,
+          "earned": 247757,
           "spent": 0,
-          "net": 245273,
+          "net": 247757,
           "uniqueUsers": 47
         },
         "voucher": {
-          "count": 151,
-          "earned": 370675,
+          "count": 155,
+          "earned": 378015,
           "spent": 0,
-          "net": 370675,
+          "net": 378015,
           "uniqueUsers": 44
         }
       },
@@ -4937,8 +4937,8 @@
             "amount": 0
           },
           "votes": {
-            "count": 3151,
-            "amount": 160507
+            "count": 3189,
+            "amount": 162107
           },
           "overtime": {
             "count": 1732,
@@ -4950,18 +4950,18 @@
           }
         },
         "pixelPower": {
-          "words": 900,
-          "amount": 142400,
+          "words": 908,
+          "amount": 143642,
           "average": 158
         },
         "gauntlet": {
-          "votes": 961,
-          "amount": 135498,
+          "votes": 970,
+          "amount": 136488,
           "uniqueUsers": 46
         },
         "bootLoop": {
-          "phases": 3574,
-          "phaseAmount": 248910,
+          "phases": 3612,
+          "phaseAmount": 251200,
           "boots": 83,
           "bootAmount": 7469
         },
@@ -5152,7 +5152,7 @@
   },
   "youtube": {
     "source": "ytVods",
-    "asOf": "2026-12-05T12:00:13.637Z",
+    "asOf": "2026-12-05T13:00:14.473Z",
     "timeZone": "America/New_York",
     "total": {
       "games": 172,
@@ -6240,7 +6240,7 @@
   },
   "badges": {
     "source": "user_handouts badges",
-    "asOf": "2026-12-05T12:00:13.637Z",
+    "asOf": "2026-12-05T13:00:14.473Z",
     "users": {
       "100bitlive": {
         "earned": [
@@ -11320,7 +11320,7 @@
   },
   "reviewGames": {
     "source": "invested",
-    "asOf": "2026-12-05T12:00:13.637Z",
+    "asOf": "2026-12-05T13:00:14.473Z",
     "games": [
       {
         "appID": "3629200",
@@ -11562,7 +11562,7 @@
   },
   "achievements": {
     "source": "achievementsLog",
-    "asOf": "2026-12-05T12:00:13.637Z",
+    "asOf": "2026-12-05T13:00:14.473Z",
     "byAppId": {
       "105600": {
         "count": 78,
