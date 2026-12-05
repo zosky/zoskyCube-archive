@@ -1,34 +1,34 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T04:00:11.567Z",
+  "generatedAt": "2026-12-05T05:00:12.732Z",
   "timezone": "America/New_York",
   "coverage": {
     "fromMonth": "2025-11",
     "throughMonth": "2026-12"
   },
   "circulation": {
-    "balanceTotal": 21921081,
+    "balanceTotal": 21884260,
     "users": 247,
     "source": "zc_balances",
-    "asOf": "2026-12-05T04:00:11.567Z"
+    "asOf": "2026-12-05T05:00:12.732Z"
   },
   "participation": {
     "windowDays": 28,
-    "asOf": "2026-12-05T04:00:11.567Z",
-    "windowStart": "2026-11-07T04:00:11.567Z",
+    "asOf": "2026-12-05T05:00:12.732Z",
+    "windowStart": "2026-11-07T05:00:12.732Z",
     "eligibilitySource": "overlayWhitelist",
-    "eligibilityAsOf": "2026-12-05T02:34:09.813Z",
+    "eligibilityAsOf": "2026-12-05T04:57:57.897Z",
     "eligibleUsers": 107,
     "activeUsers": 57,
     "dormantUsers": 50,
     "activityRate": 0.5327102803738317
   },
   "audience": {
-    "asOf": "2026-12-05T04:00:11.567Z",
-    "currentViewers": 24,
+    "asOf": "2026-12-05T05:00:12.732Z",
+    "currentViewers": 22,
     "currentViewersStatus": "live",
     "currentViewersSource": "twitch.helix.streams",
-    "currentViewersObservedAt": "2026-12-05T04:00:11.567Z",
+    "currentViewersObservedAt": "2026-12-05T05:00:12.732Z",
     "followers": null,
     "followersStatus": "scope_required",
     "followersRequiredScope": "moderator:read:followers",
@@ -40,17 +40,17 @@
   "periods": {
     "total": {
       "ledger": {
-        "rows": 714089,
-        "earned": 91862956,
-        "spent": 70712692,
-        "net": 21150264
+        "rows": 714183,
+        "earned": 91869911,
+        "spent": 70756468,
+        "net": 21113443
       },
       "bySource": {
         "art": {
-          "count": 79546,
-          "earned": 12862623,
+          "count": 79553,
+          "earned": 12863504,
           "spent": 0,
-          "net": 12862623,
+          "net": 12863504,
           "uniqueUsers": 82
         },
         "bits": {
@@ -61,10 +61,10 @@
           "uniqueUsers": 7
         },
         "bootLoop": {
-          "count": 132567,
-          "earned": 8422027,
+          "count": 132596,
+          "earned": 8424007,
           "spent": 0,
-          "net": 8422027,
+          "net": 8424007,
           "uniqueUsers": 59
         },
         "discoReact": {
@@ -75,10 +75,10 @@
           "uniqueUsers": 80
         },
         "gauntlet": {
-          "count": 62798,
-          "earned": 5798122,
+          "count": 62805,
+          "earned": 5799046,
           "spent": 0,
-          "net": 5798122,
+          "net": 5799046,
           "uniqueUsers": 71
         },
         "keyVault": {
@@ -103,10 +103,10 @@
           "uniqueUsers": 2
         },
         "redeem": {
-          "count": 839,
+          "count": 840,
           "earned": 1957038,
-          "spent": 70487876,
-          "net": -68530838,
+          "spent": 70531652,
+          "net": -68574614,
           "uniqueUsers": 85
         },
         "referral": {
@@ -145,17 +145,17 @@
           "uniqueUsers": 9
         },
         "vodVote": {
-          "count": 415689,
-          "earned": 22648535,
+          "count": 415738,
+          "earned": 22650705,
           "spent": 0,
-          "net": 22648535,
+          "net": 22650705,
           "uniqueUsers": 103
         },
         "voucher": {
-          "count": 11784,
-          "earned": 31992104,
+          "count": 11785,
+          "earned": 31993104,
           "spent": 0,
-          "net": 31992104,
+          "net": 31993104,
           "uniqueUsers": 116
         },
         "zoskyZappers": {
@@ -173,8 +173,8 @@
             "amount": 504537
           },
           "votes": {
-            "count": 104003,
-            "amount": 4851735
+            "count": 104033,
+            "amount": 4853302
           },
           "overtime": {
             "count": 117870,
@@ -186,18 +186,18 @@
           }
         },
         "pixelPower": {
-          "words": 79546,
-          "amount": 12862623,
+          "words": 79553,
+          "amount": 12863504,
           "average": 162
         },
         "gauntlet": {
-          "votes": 62798,
-          "amount": 5798122,
+          "votes": 62805,
+          "amount": 5799046,
           "uniqueUsers": 71
         },
         "bootLoop": {
-          "phases": 130443,
-          "phaseAmount": 8220826,
+          "phases": 130472,
+          "phaseAmount": 8222806,
           "boots": 2123,
           "bootAmount": 201156
         },
@@ -221,9 +221,9 @@
       },
       "membersRewarded": 138,
       "redemptions": {
-        "games": 775,
-        "gameSpend": 63617792,
-        "totalSpend": 68526612,
+        "games": 776,
+        "gameSpend": 63661568,
+        "totalSpend": 68570388,
         "giftCards": 22,
         "uniqueGames": 572
       }
@@ -1108,17 +1108,17 @@
     },
     "thisMonth": {
       "ledger": {
-        "rows": 10626,
-        "earned": 1247119,
-        "spent": 1116428,
-        "net": 130691
+        "rows": 10720,
+        "earned": 1254074,
+        "spent": 1160204,
+        "net": 93870
       },
       "bySource": {
         "art": {
-          "count": 845,
-          "earned": 133707,
+          "count": 852,
+          "earned": 134588,
           "spent": 0,
-          "net": 133707,
+          "net": 134588,
           "uniqueUsers": 38
         },
         "bits": {
@@ -1129,10 +1129,10 @@
           "uniqueUsers": 1
         },
         "bootLoop": {
-          "count": 3423,
-          "earned": 238934,
+          "count": 3452,
+          "earned": 240914,
           "spent": 0,
-          "net": 238934,
+          "net": 240914,
           "uniqueUsers": 43
         },
         "discoReact": {
@@ -1143,10 +1143,10 @@
           "uniqueUsers": 32
         },
         "gauntlet": {
-          "count": 888,
-          "earned": 123156,
+          "count": 895,
+          "earned": 124080,
           "spent": 0,
-          "net": 123156,
+          "net": 124080,
           "uniqueUsers": 46
         },
         "keyVault": {
@@ -1164,11 +1164,11 @@
           "uniqueUsers": 1
         },
         "redeem": {
-          "count": 14,
+          "count": 15,
           "earned": 48083,
-          "spent": 1116428,
-          "net": -1068345,
-          "uniqueUsers": 9
+          "spent": 1160204,
+          "net": -1112121,
+          "uniqueUsers": 10
         },
         "referral": {
           "count": 6,
@@ -1185,17 +1185,17 @@
           "uniqueUsers": 1
         },
         "vodVote": {
-          "count": 5263,
-          "earned": 227225,
+          "count": 5312,
+          "earned": 229395,
           "spent": 0,
-          "net": 227225,
+          "net": 229395,
           "uniqueUsers": 47
         },
         "voucher": {
-          "count": 141,
-          "earned": 353995,
+          "count": 142,
+          "earned": 354995,
           "spent": 0,
-          "net": 353995,
+          "net": 354995,
           "uniqueUsers": 44
         }
       },
@@ -1206,8 +1206,8 @@
             "amount": 0
           },
           "votes": {
-            "count": 2932,
-            "amount": 148451
+            "count": 2962,
+            "amount": 150018
           },
           "overtime": {
             "count": 1732,
@@ -1219,18 +1219,18 @@
           }
         },
         "pixelPower": {
-          "words": 845,
-          "amount": 133707,
+          "words": 852,
+          "amount": 134588,
           "average": 158
         },
         "gauntlet": {
-          "votes": 888,
-          "amount": 123156,
+          "votes": 895,
+          "amount": 124080,
           "uniqueUsers": 46
         },
         "bootLoop": {
-          "phases": 3345,
-          "phaseAmount": 231965,
+          "phases": 3374,
+          "phaseAmount": 233945,
           "boots": 78,
           "bootAmount": 6969
         },
@@ -1249,7 +1249,7 @@
         }
       },
       "store": {
-        "storeGamesTotal": 10,
+        "storeGamesTotal": 11,
         "newGames": [
           {
             "month": "2026-12",
@@ -1260,9 +1260,22 @@
             "listedAt": 1796353258069,
             "createdAt": "2026-12-04T03:00:58.069Z",
             "cost": 43776,
+            "quantity": 0,
+            "enabled": false,
+            "redeemed": true
+          },
+          {
+            "month": "2026-12",
+            "id": "1569200",
+            "appId": "1569200",
+            "steamAppId": "1569200",
+            "name": "Brewmaster: Beer Brewing Simulator",
+            "listedAt": 1796445357495,
+            "createdAt": "2026-12-05T04:35:57.495Z",
+            "cost": 43776,
             "quantity": 1,
             "enabled": true,
-            "redeemed": true
+            "redeemed": false
           },
           {
             "month": "2026-12",
@@ -1385,9 +1398,9 @@
       },
       "membersRewarded": 50,
       "redemptions": {
-        "games": 12,
-        "gameSpend": 1068345,
-        "totalSpend": 1068345,
+        "games": 13,
+        "gameSpend": 1112121,
+        "totalSpend": 1112121,
         "giftCards": 0,
         "uniqueGames": 10
       }
@@ -4813,17 +4826,17 @@
     },
     "2026-12": {
       "ledger": {
-        "rows": 10626,
-        "earned": 1247119,
-        "spent": 1116428,
-        "net": 130691
+        "rows": 10720,
+        "earned": 1254074,
+        "spent": 1160204,
+        "net": 93870
       },
       "bySource": {
         "art": {
-          "count": 845,
-          "earned": 133707,
+          "count": 852,
+          "earned": 134588,
           "spent": 0,
-          "net": 133707,
+          "net": 134588,
           "uniqueUsers": 38
         },
         "bits": {
@@ -4834,10 +4847,10 @@
           "uniqueUsers": 1
         },
         "bootLoop": {
-          "count": 3423,
-          "earned": 238934,
+          "count": 3452,
+          "earned": 240914,
           "spent": 0,
-          "net": 238934,
+          "net": 240914,
           "uniqueUsers": 43
         },
         "discoReact": {
@@ -4848,10 +4861,10 @@
           "uniqueUsers": 32
         },
         "gauntlet": {
-          "count": 888,
-          "earned": 123156,
+          "count": 895,
+          "earned": 124080,
           "spent": 0,
-          "net": 123156,
+          "net": 124080,
           "uniqueUsers": 46
         },
         "keyVault": {
@@ -4869,11 +4882,11 @@
           "uniqueUsers": 1
         },
         "redeem": {
-          "count": 14,
+          "count": 15,
           "earned": 48083,
-          "spent": 1116428,
-          "net": -1068345,
-          "uniqueUsers": 9
+          "spent": 1160204,
+          "net": -1112121,
+          "uniqueUsers": 10
         },
         "referral": {
           "count": 6,
@@ -4890,17 +4903,17 @@
           "uniqueUsers": 1
         },
         "vodVote": {
-          "count": 5263,
-          "earned": 227225,
+          "count": 5312,
+          "earned": 229395,
           "spent": 0,
-          "net": 227225,
+          "net": 229395,
           "uniqueUsers": 47
         },
         "voucher": {
-          "count": 141,
-          "earned": 353995,
+          "count": 142,
+          "earned": 354995,
           "spent": 0,
-          "net": 353995,
+          "net": 354995,
           "uniqueUsers": 44
         }
       },
@@ -4911,8 +4924,8 @@
             "amount": 0
           },
           "votes": {
-            "count": 2932,
-            "amount": 148451
+            "count": 2962,
+            "amount": 150018
           },
           "overtime": {
             "count": 1732,
@@ -4924,18 +4937,18 @@
           }
         },
         "pixelPower": {
-          "words": 845,
-          "amount": 133707,
+          "words": 852,
+          "amount": 134588,
           "average": 158
         },
         "gauntlet": {
-          "votes": 888,
-          "amount": 123156,
+          "votes": 895,
+          "amount": 124080,
           "uniqueUsers": 46
         },
         "bootLoop": {
-          "phases": 3345,
-          "phaseAmount": 231965,
+          "phases": 3374,
+          "phaseAmount": 233945,
           "boots": 78,
           "bootAmount": 6969
         },
@@ -4954,7 +4967,7 @@
         }
       },
       "store": {
-        "storeGamesTotal": 10,
+        "storeGamesTotal": 11,
         "newGames": [
           {
             "month": "2026-12",
@@ -4965,9 +4978,22 @@
             "listedAt": 1796353258069,
             "createdAt": "2026-12-04T03:00:58.069Z",
             "cost": 43776,
+            "quantity": 0,
+            "enabled": false,
+            "redeemed": true
+          },
+          {
+            "month": "2026-12",
+            "id": "1569200",
+            "appId": "1569200",
+            "steamAppId": "1569200",
+            "name": "Brewmaster: Beer Brewing Simulator",
+            "listedAt": 1796445357495,
+            "createdAt": "2026-12-05T04:35:57.495Z",
+            "cost": 43776,
             "quantity": 1,
             "enabled": true,
-            "redeemed": true
+            "redeemed": false
           },
           {
             "month": "2026-12",
@@ -5090,9 +5116,9 @@
       },
       "membersRewarded": 50,
       "redemptions": {
-        "games": 12,
-        "gameSpend": 1068345,
-        "totalSpend": 1068345,
+        "games": 13,
+        "gameSpend": 1112121,
+        "totalSpend": 1112121,
         "giftCards": 0,
         "uniqueGames": 10
       }
