@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T03:00:11.685Z",
+  "generatedAt": "2026-12-05T04:00:11.567Z",
   "timezone": "America/New_York",
   "coverage": {
     "fromMonth": "2025-11",
     "throughMonth": "2026-12"
   },
   "circulation": {
-    "balanceTotal": 21911271,
+    "balanceTotal": 21921081,
     "users": 247,
     "source": "zc_balances",
-    "asOf": "2026-12-05T03:00:11.685Z"
+    "asOf": "2026-12-05T04:00:11.567Z"
   },
   "participation": {
     "windowDays": 28,
-    "asOf": "2026-12-05T03:00:11.685Z",
-    "windowStart": "2026-11-07T03:00:11.685Z",
+    "asOf": "2026-12-05T04:00:11.567Z",
+    "windowStart": "2026-11-07T04:00:11.567Z",
     "eligibilitySource": "overlayWhitelist",
     "eligibilityAsOf": "2026-12-05T02:34:09.813Z",
     "eligibleUsers": 107,
@@ -24,11 +24,11 @@
     "activityRate": 0.5327102803738317
   },
   "audience": {
-    "asOf": "2026-12-05T03:00:11.685Z",
-    "currentViewers": 21,
+    "asOf": "2026-12-05T04:00:11.567Z",
+    "currentViewers": 24,
     "currentViewersStatus": "live",
     "currentViewersSource": "twitch.helix.streams",
-    "currentViewersObservedAt": "2026-12-05T03:00:11.685Z",
+    "currentViewersObservedAt": "2026-12-05T04:00:11.567Z",
     "followers": null,
     "followersStatus": "scope_required",
     "followersRequiredScope": "moderator:read:followers",
@@ -40,17 +40,17 @@
   "periods": {
     "total": {
       "ledger": {
-        "rows": 713954,
-        "earned": 91853146,
+        "rows": 714089,
+        "earned": 91862956,
         "spent": 70712692,
-        "net": 21140454
+        "net": 21150264
       },
       "bySource": {
         "art": {
-          "count": 79538,
-          "earned": 12861652,
+          "count": 79546,
+          "earned": 12862623,
           "spent": 0,
-          "net": 12861652,
+          "net": 12862623,
           "uniqueUsers": 82
         },
         "bits": {
@@ -61,10 +61,10 @@
           "uniqueUsers": 7
         },
         "bootLoop": {
-          "count": 132506,
-          "earned": 8417395,
+          "count": 132567,
+          "earned": 8422027,
           "spent": 0,
-          "net": 8417395,
+          "net": 8422027,
           "uniqueUsers": 59
         },
         "discoReact": {
@@ -75,10 +75,10 @@
           "uniqueUsers": 80
         },
         "gauntlet": {
-          "count": 62790,
-          "earned": 5797165,
+          "count": 62798,
+          "earned": 5798122,
           "spent": 0,
-          "net": 5797165,
+          "net": 5798122,
           "uniqueUsers": 71
         },
         "keyVault": {
@@ -145,17 +145,17 @@
           "uniqueUsers": 9
         },
         "vodVote": {
-          "count": 415632,
-          "earned": 22646285,
+          "count": 415689,
+          "earned": 22648535,
           "spent": 0,
-          "net": 22646285,
+          "net": 22648535,
           "uniqueUsers": 103
         },
         "voucher": {
-          "count": 11783,
-          "earned": 31991104,
+          "count": 11784,
+          "earned": 31992104,
           "spent": 0,
-          "net": 31991104,
+          "net": 31992104,
           "uniqueUsers": 116
         },
         "zoskyZappers": {
@@ -173,8 +173,8 @@
             "amount": 504537
           },
           "votes": {
-            "count": 103975,
-            "amount": 4850359
+            "count": 104003,
+            "amount": 4851735
           },
           "overtime": {
             "count": 117870,
@@ -186,20 +186,20 @@
           }
         },
         "pixelPower": {
-          "words": 79538,
-          "amount": 12861652,
+          "words": 79546,
+          "amount": 12862623,
           "average": 162
         },
         "gauntlet": {
-          "votes": 62790,
-          "amount": 5797165,
+          "votes": 62798,
+          "amount": 5798122,
           "uniqueUsers": 71
         },
         "bootLoop": {
-          "phases": 130389,
-          "phaseAmount": 8216691,
-          "boots": 2116,
-          "bootAmount": 200659
+          "phases": 130443,
+          "phaseAmount": 8220826,
+          "boots": 2123,
+          "bootAmount": 201156
         },
         "powerSurge": {
           "activations": 34
@@ -401,7 +401,7 @@
             "name": "Risk of Rain Returns",
             "listedAt": 1793734449844,
             "createdAt": "2026-11-03T19:34:09.844Z",
-            "cost": 55222,
+            "cost": 54198,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -414,7 +414,7 @@
             "name": "Fuzz Force: Spook Squad",
             "listedAt": 1795429917772,
             "createdAt": "2026-11-23T10:31:57.772Z",
-            "cost": 79296,
+            "cost": 80320,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -453,7 +453,7 @@
             "name": "Instruments of Destruction",
             "listedAt": 1795341423141,
             "createdAt": "2026-11-22T09:57:03.141Z",
-            "cost": 70400,
+            "cost": 71424,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -466,7 +466,7 @@
             "name": "Killing Floor 3",
             "listedAt": 1795241821043,
             "createdAt": "2026-11-21T06:17:01.043Z",
-            "cost": 388547,
+            "cost": 387523,
             "quantity": 2,
             "enabled": true,
             "redeemed": false
@@ -479,7 +479,7 @@
             "name": "Class of '09",
             "listedAt": 1795299766883,
             "createdAt": "2026-11-21T22:22:46.883Z",
-            "cost": 407936,
+            "cost": 406912,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -492,7 +492,7 @@
             "name": "Tavern Master",
             "listedAt": 1795471379619,
             "createdAt": "2026-11-23T22:02:59.619Z",
-            "cost": 110784,
+            "cost": 109760,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -505,7 +505,7 @@
             "name": "Glitch Busters: Stuck On You",
             "listedAt": 1794683226179,
             "createdAt": "2026-11-14T19:07:06.179Z",
-            "cost": 54767,
+            "cost": 53743,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -518,7 +518,7 @@
             "name": "Palworld [NOT GLOBAL]",
             "listedAt": 1795627596515,
             "createdAt": "2026-11-25T17:26:36.515Z",
-            "cost": 1495168,
+            "cost": 1494144,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -570,7 +570,7 @@
             "name": "Dungeons of Hinterberg",
             "listedAt": 1795443631833,
             "createdAt": "2026-11-23T14:20:31.833Z",
-            "cost": 84616,
+            "cost": 85640,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -583,7 +583,7 @@
             "name": "Don't Die, Collect Loot",
             "listedAt": 1794700617264,
             "createdAt": "2026-11-14T23:56:57.264Z",
-            "cost": 95857,
+            "cost": 96881,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -596,7 +596,7 @@
             "name": "LEGO Batman 2: DC Super Heroes",
             "listedAt": 1793543621160,
             "createdAt": "2026-11-01T14:33:41.160Z",
-            "cost": 144895,
+            "cost": 143871,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -609,7 +609,7 @@
             "name": "URBO",
             "listedAt": 1796020192311,
             "createdAt": "2026-11-30T06:29:52.311Z",
-            "cost": 54272,
+            "cost": 54720,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -622,7 +622,7 @@
             "name": "Forgotten Seas",
             "listedAt": 1795313367778,
             "createdAt": "2026-11-22T02:09:27.778Z",
-            "cost": 170497,
+            "cost": 169473,
             "quantity": 2,
             "enabled": true,
             "redeemed": false
@@ -661,7 +661,7 @@
             "name": "ISLANDERS: New Shores",
             "listedAt": 1794312283608,
             "createdAt": "2026-11-10T12:04:43.608Z",
-            "cost": 222365,
+            "cost": 221341,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -687,7 +687,7 @@
             "name": "Hack 'n' Slash",
             "listedAt": 1793863086201,
             "createdAt": "2026-11-05T07:18:06.201Z",
-            "cost": 35837,
+            "cost": 34813,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -700,7 +700,7 @@
             "name": "Spacebase DF-9",
             "listedAt": 1794038167478,
             "createdAt": "2026-11-07T07:56:07.478Z",
-            "cost": 39720,
+            "cost": 39669,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -713,7 +713,7 @@
             "name": "Pesticide Not Required",
             "listedAt": 1795358471882,
             "createdAt": "2026-11-22T14:41:11.882Z",
-            "cost": 80520,
+            "cost": 79496,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -752,7 +752,7 @@
             "name": "Lifeless Planet Premier Edition",
             "listedAt": 1793559838739,
             "createdAt": "2026-11-01T19:03:58.739Z",
-            "cost": 37908,
+            "cost": 38932,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -765,7 +765,7 @@
             "name": "No More Room in Hell 2",
             "listedAt": 1794781416961,
             "createdAt": "2026-11-15T22:23:36.961Z",
-            "cost": 1070720,
+            "cost": 1069696,
             "quantity": 2,
             "enabled": true,
             "redeemed": false
@@ -804,7 +804,7 @@
             "name": "LEGO Batman 3: Beyond Gotham Premium Edition",
             "listedAt": 1794504010029,
             "createdAt": "2026-11-12T17:20:10.029Z",
-            "cost": 114643,
+            "cost": 113619,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -856,7 +856,7 @@
             "name": "Trine Enchanted Edition",
             "listedAt": 1795743240000,
             "createdAt": "2026-11-27T01:34:00.000Z",
-            "cost": 140951,
+            "cost": 139927,
             "quantity": 2,
             "enabled": true,
             "redeemed": false
@@ -908,7 +908,7 @@
             "name": "[Redacted] The Safehouse",
             "listedAt": 1794890580000,
             "createdAt": "2026-11-17T04:43:00.000Z",
-            "cost": 283728,
+            "cost": 282704,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -934,7 +934,7 @@
             "name": "Samorost 3",
             "listedAt": 1795142048692,
             "createdAt": "2026-11-20T02:34:08.692Z",
-            "cost": 236999,
+            "cost": 235975,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -947,7 +947,7 @@
             "name": "The Quest",
             "listedAt": 1794529099001,
             "createdAt": "2026-11-13T00:18:19.001Z",
-            "cost": 216129,
+            "cost": 215105,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -973,7 +973,7 @@
             "name": "Boreal Blade",
             "listedAt": 1794655852986,
             "createdAt": "2026-11-14T11:30:52.986Z",
-            "cost": 25423,
+            "cost": 25424,
             "quantity": 3,
             "enabled": true,
             "redeemed": false
@@ -999,7 +999,7 @@
             "name": "Airport CEO",
             "listedAt": 1795269634994,
             "createdAt": "2026-11-21T14:00:34.994Z",
-            "cost": 180883,
+            "cost": 180196,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -1012,7 +1012,7 @@
             "name": "Uurnog Uurnlimited",
             "listedAt": 1794398617940,
             "createdAt": "2026-11-11T12:03:37.940Z",
-            "cost": 30546,
+            "cost": 31570,
             "quantity": 4,
             "enabled": true,
             "redeemed": false
@@ -1064,7 +1064,7 @@
             "name": "Roarr! The Adventures of Rampage Rex",
             "listedAt": 1795229190171,
             "createdAt": "2026-11-21T02:46:30.171Z",
-            "cost": 25426,
+            "cost": 25427,
             "quantity": 2,
             "enabled": true,
             "redeemed": false
@@ -1077,7 +1077,7 @@
             "name": "Suicide Guy: Sleepin' Deeply",
             "listedAt": 1795197417132,
             "createdAt": "2026-11-20T17:56:57.132Z",
-            "cost": 44372,
+            "cost": 43348,
             "quantity": 2,
             "enabled": true,
             "redeemed": false
@@ -1090,7 +1090,7 @@
             "name": "Axis & Allies 1942 Online",
             "listedAt": 1795158416179,
             "createdAt": "2026-11-20T07:06:56.179Z",
-            "cost": 97499,
+            "cost": 98523,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -1108,17 +1108,17 @@
     },
     "thisMonth": {
       "ledger": {
-        "rows": 10491,
-        "earned": 1237309,
+        "rows": 10626,
+        "earned": 1247119,
         "spent": 1116428,
-        "net": 120881
+        "net": 130691
       },
       "bySource": {
         "art": {
-          "count": 837,
-          "earned": 132736,
+          "count": 845,
+          "earned": 133707,
           "spent": 0,
-          "net": 132736,
+          "net": 133707,
           "uniqueUsers": 38
         },
         "bits": {
@@ -1129,10 +1129,10 @@
           "uniqueUsers": 1
         },
         "bootLoop": {
-          "count": 3362,
-          "earned": 234302,
+          "count": 3423,
+          "earned": 238934,
           "spent": 0,
-          "net": 234302,
+          "net": 238934,
           "uniqueUsers": 43
         },
         "discoReact": {
@@ -1143,10 +1143,10 @@
           "uniqueUsers": 32
         },
         "gauntlet": {
-          "count": 880,
-          "earned": 122199,
+          "count": 888,
+          "earned": 123156,
           "spent": 0,
-          "net": 122199,
+          "net": 123156,
           "uniqueUsers": 46
         },
         "keyVault": {
@@ -1185,17 +1185,17 @@
           "uniqueUsers": 1
         },
         "vodVote": {
-          "count": 5206,
-          "earned": 224975,
+          "count": 5263,
+          "earned": 227225,
           "spent": 0,
-          "net": 224975,
+          "net": 227225,
           "uniqueUsers": 47
         },
         "voucher": {
-          "count": 140,
-          "earned": 352995,
+          "count": 141,
+          "earned": 353995,
           "spent": 0,
-          "net": 352995,
+          "net": 353995,
           "uniqueUsers": 44
         }
       },
@@ -1206,8 +1206,8 @@
             "amount": 0
           },
           "votes": {
-            "count": 2904,
-            "amount": 147075
+            "count": 2932,
+            "amount": 148451
           },
           "overtime": {
             "count": 1732,
@@ -1219,20 +1219,20 @@
           }
         },
         "pixelPower": {
-          "words": 837,
-          "amount": 132736,
-          "average": 159
+          "words": 845,
+          "amount": 133707,
+          "average": 158
         },
         "gauntlet": {
-          "votes": 880,
-          "amount": 122199,
+          "votes": 888,
+          "amount": 123156,
           "uniqueUsers": 46
         },
         "bootLoop": {
-          "phases": 3291,
-          "phaseAmount": 227830,
-          "boots": 71,
-          "bootAmount": 6472
+          "phases": 3345,
+          "phaseAmount": 231965,
+          "boots": 78,
+          "bootAmount": 6969
         },
         "powerSurge": {
           "activations": 4
@@ -1350,7 +1350,7 @@
             "name": "Sound of Drop - fall into poison -",
             "listedAt": 1796148447194,
             "createdAt": "2026-12-01T18:07:27.194Z",
-            "cost": 86272,
+            "cost": 87296,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -3228,7 +3228,7 @@
             "name": "Stacking",
             "listedAt": 1792743436112,
             "createdAt": "2026-10-23T08:17:16.112Z",
-            "cost": 57526,
+            "cost": 56502,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -3241,7 +3241,7 @@
             "name": "Chrono Ark",
             "listedAt": 1792973592813,
             "createdAt": "2026-10-26T00:13:12.813Z",
-            "cost": 595712,
+            "cost": 594688,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -3254,7 +3254,7 @@
             "name": "Siralim Ultimate",
             "listedAt": 1791942785217,
             "createdAt": "2026-10-14T01:53:05.217Z",
-            "cost": 645504,
+            "cost": 644480,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -3319,7 +3319,7 @@
             "name": "Killing Floor 3",
             "listedAt": 1791738693228,
             "createdAt": "2026-10-11T17:11:33.228Z",
-            "cost": 388547,
+            "cost": 387523,
             "quantity": 2,
             "enabled": true,
             "redeemed": false
@@ -3332,7 +3332,7 @@
             "name": "ABYSS OF THE SACRIFICE",
             "listedAt": 1793016149472,
             "createdAt": "2026-10-26T12:02:29.472Z",
-            "cost": 334272,
+            "cost": 333248,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -3358,7 +3358,7 @@
             "name": "Nova Lands",
             "listedAt": 1792224879985,
             "createdAt": "2026-10-17T08:14:39.985Z",
-            "cost": 66050,
+            "cost": 67074,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -3397,7 +3397,7 @@
             "name": "Cryptmaster",
             "listedAt": 1792486464594,
             "createdAt": "2026-10-20T08:54:24.594Z",
-            "cost": 47960,
+            "cost": 48984,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -3423,7 +3423,7 @@
             "name": "Spirit Hunter: Death Mark II",
             "listedAt": 1793027320640,
             "createdAt": "2026-10-26T15:08:40.640Z",
-            "cost": 666560,
+            "cost": 665536,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -3436,7 +3436,7 @@
             "name": "LEGO Batman: The Videogame",
             "listedAt": 1793351079006,
             "createdAt": "2026-10-30T09:04:39.006Z",
-            "cost": 74097,
+            "cost": 73325,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -3462,7 +3462,7 @@
             "name": "The end is nahual: If I may say so",
             "listedAt": 1792690791394,
             "createdAt": "2026-10-22T17:39:51.394Z",
-            "cost": 61904,
+            "cost": 61724,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -3475,7 +3475,7 @@
             "name": "Tales from Candleforth",
             "listedAt": 1793074476548,
             "createdAt": "2026-10-27T04:14:36.548Z",
-            "cost": 87553,
+            "cost": 86529,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -3488,7 +3488,7 @@
             "name": "Touhou Artificial Dream in Arcadia",
             "listedAt": 1792945515211,
             "createdAt": "2026-10-25T16:25:15.211Z",
-            "cost": 132589,
+            "cost": 131565,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -3501,7 +3501,7 @@
             "name": "Folklands",
             "listedAt": 1792674884392,
             "createdAt": "2026-10-22T13:14:44.392Z",
-            "cost": 96276,
+            "cost": 95252,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -3514,7 +3514,7 @@
             "name": "Re:Fresh",
             "listedAt": 1792760198340,
             "createdAt": "2026-10-23T12:56:38.340Z",
-            "cost": 56362,
+            "cost": 55768,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -3527,7 +3527,7 @@
             "name": "Arco",
             "listedAt": 1792916395201,
             "createdAt": "2026-10-25T08:19:55.201Z",
-            "cost": 349184,
+            "cost": 348160,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -3540,7 +3540,7 @@
             "name": "Doggy Don't Care",
             "listedAt": 1793250563642,
             "createdAt": "2026-10-29T05:09:23.642Z",
-            "cost": 909072,
+            "cost": 910096,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -3553,7 +3553,7 @@
             "name": "Magical Bakery",
             "listedAt": 1793136250613,
             "createdAt": "2026-10-27T21:24:10.613Z",
-            "cost": 79962,
+            "cost": 79891,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -3605,7 +3605,7 @@
             "name": "Knightica",
             "listedAt": 1793362498815,
             "createdAt": "2026-10-30T12:14:58.815Z",
-            "cost": 119030,
+            "cost": 120054,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -3618,7 +3618,7 @@
             "name": "Xanadu Next",
             "listedAt": 1793101485869,
             "createdAt": "2026-10-27T11:44:45.869Z",
-            "cost": 195506,
+            "cost": 194482,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -3644,7 +3644,7 @@
             "name": "Rainbow Legends",
             "listedAt": 1792890002936,
             "createdAt": "2026-10-25T01:00:02.936Z",
-            "cost": 94849,
+            "cost": 95873,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -3657,7 +3657,7 @@
             "name": "Trine Enchanted Edition",
             "listedAt": 1792093409987,
             "createdAt": "2026-10-15T19:43:29.987Z",
-            "cost": 140951,
+            "cost": 139927,
             "quantity": 2,
             "enabled": true,
             "redeemed": false
@@ -3670,7 +3670,7 @@
             "name": "Trine 2: Complete Story",
             "listedAt": 1792355141016,
             "createdAt": "2026-10-18T20:25:41.016Z",
-            "cost": 187142,
+            "cost": 186118,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -3683,7 +3683,7 @@
             "name": "Mighty Switch Force! Hose It Down!",
             "listedAt": 1792904596860,
             "createdAt": "2026-10-25T05:03:16.860Z",
-            "cost": 62451,
+            "cost": 61427,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -3709,7 +3709,7 @@
             "name": "Psychonauts",
             "listedAt": 1792469658649,
             "createdAt": "2026-10-20T04:14:18.649Z",
-            "cost": 112599,
+            "cost": 113623,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -3722,7 +3722,7 @@
             "name": "Don't Let It Starve",
             "listedAt": 1792855105484,
             "createdAt": "2026-10-24T15:18:25.484Z",
-            "cost": 116900,
+            "cost": 117924,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -3787,7 +3787,7 @@
             "name": "Nine Parchments",
             "listedAt": 1792790371442,
             "createdAt": "2026-10-23T21:19:31.442Z",
-            "cost": 178192,
+            "cost": 177168,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -3800,7 +3800,7 @@
             "name": "Dead Cells",
             "listedAt": 1792932509967,
             "createdAt": "2026-10-25T12:48:29.967Z",
-            "cost": 348221,
+            "cost": 347197,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -3852,7 +3852,7 @@
             "name": "Trine 4: The Nightmare Prince",
             "listedAt": 1793043522936,
             "createdAt": "2026-10-26T19:38:42.936Z",
-            "cost": 186525,
+            "cost": 186595,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -3891,7 +3891,7 @@
             "name": "Eliza",
             "listedAt": 1791540662398,
             "createdAt": "2026-10-09T10:11:02.398Z",
-            "cost": 54415,
+            "cost": 53522,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -3917,7 +3917,7 @@
             "name": "Spirit Hunter: Death Mark",
             "listedAt": 1792872534351,
             "createdAt": "2026-10-24T20:08:54.351Z",
-            "cost": 383872,
+            "cost": 382848,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -4106,7 +4106,7 @@
             "name": "Risk of Rain Returns",
             "listedAt": 1793734449844,
             "createdAt": "2026-11-03T19:34:09.844Z",
-            "cost": 55222,
+            "cost": 54198,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -4119,7 +4119,7 @@
             "name": "Fuzz Force: Spook Squad",
             "listedAt": 1795429917772,
             "createdAt": "2026-11-23T10:31:57.772Z",
-            "cost": 79296,
+            "cost": 80320,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -4158,7 +4158,7 @@
             "name": "Instruments of Destruction",
             "listedAt": 1795341423141,
             "createdAt": "2026-11-22T09:57:03.141Z",
-            "cost": 70400,
+            "cost": 71424,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -4171,7 +4171,7 @@
             "name": "Killing Floor 3",
             "listedAt": 1795241821043,
             "createdAt": "2026-11-21T06:17:01.043Z",
-            "cost": 388547,
+            "cost": 387523,
             "quantity": 2,
             "enabled": true,
             "redeemed": false
@@ -4184,7 +4184,7 @@
             "name": "Class of '09",
             "listedAt": 1795299766883,
             "createdAt": "2026-11-21T22:22:46.883Z",
-            "cost": 407936,
+            "cost": 406912,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -4197,7 +4197,7 @@
             "name": "Tavern Master",
             "listedAt": 1795471379619,
             "createdAt": "2026-11-23T22:02:59.619Z",
-            "cost": 110784,
+            "cost": 109760,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -4210,7 +4210,7 @@
             "name": "Glitch Busters: Stuck On You",
             "listedAt": 1794683226179,
             "createdAt": "2026-11-14T19:07:06.179Z",
-            "cost": 54767,
+            "cost": 53743,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -4223,7 +4223,7 @@
             "name": "Palworld [NOT GLOBAL]",
             "listedAt": 1795627596515,
             "createdAt": "2026-11-25T17:26:36.515Z",
-            "cost": 1495168,
+            "cost": 1494144,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -4275,7 +4275,7 @@
             "name": "Dungeons of Hinterberg",
             "listedAt": 1795443631833,
             "createdAt": "2026-11-23T14:20:31.833Z",
-            "cost": 84616,
+            "cost": 85640,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -4288,7 +4288,7 @@
             "name": "Don't Die, Collect Loot",
             "listedAt": 1794700617264,
             "createdAt": "2026-11-14T23:56:57.264Z",
-            "cost": 95857,
+            "cost": 96881,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -4301,7 +4301,7 @@
             "name": "LEGO Batman 2: DC Super Heroes",
             "listedAt": 1793543621160,
             "createdAt": "2026-11-01T14:33:41.160Z",
-            "cost": 144895,
+            "cost": 143871,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -4314,7 +4314,7 @@
             "name": "URBO",
             "listedAt": 1796020192311,
             "createdAt": "2026-11-30T06:29:52.311Z",
-            "cost": 54272,
+            "cost": 54720,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -4327,7 +4327,7 @@
             "name": "Forgotten Seas",
             "listedAt": 1795313367778,
             "createdAt": "2026-11-22T02:09:27.778Z",
-            "cost": 170497,
+            "cost": 169473,
             "quantity": 2,
             "enabled": true,
             "redeemed": false
@@ -4366,7 +4366,7 @@
             "name": "ISLANDERS: New Shores",
             "listedAt": 1794312283608,
             "createdAt": "2026-11-10T12:04:43.608Z",
-            "cost": 222365,
+            "cost": 221341,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -4392,7 +4392,7 @@
             "name": "Hack 'n' Slash",
             "listedAt": 1793863086201,
             "createdAt": "2026-11-05T07:18:06.201Z",
-            "cost": 35837,
+            "cost": 34813,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -4405,7 +4405,7 @@
             "name": "Spacebase DF-9",
             "listedAt": 1794038167478,
             "createdAt": "2026-11-07T07:56:07.478Z",
-            "cost": 39720,
+            "cost": 39669,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -4418,7 +4418,7 @@
             "name": "Pesticide Not Required",
             "listedAt": 1795358471882,
             "createdAt": "2026-11-22T14:41:11.882Z",
-            "cost": 80520,
+            "cost": 79496,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -4457,7 +4457,7 @@
             "name": "Lifeless Planet Premier Edition",
             "listedAt": 1793559838739,
             "createdAt": "2026-11-01T19:03:58.739Z",
-            "cost": 37908,
+            "cost": 38932,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -4470,7 +4470,7 @@
             "name": "No More Room in Hell 2",
             "listedAt": 1794781416961,
             "createdAt": "2026-11-15T22:23:36.961Z",
-            "cost": 1070720,
+            "cost": 1069696,
             "quantity": 2,
             "enabled": true,
             "redeemed": false
@@ -4509,7 +4509,7 @@
             "name": "LEGO Batman 3: Beyond Gotham Premium Edition",
             "listedAt": 1794504010029,
             "createdAt": "2026-11-12T17:20:10.029Z",
-            "cost": 114643,
+            "cost": 113619,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -4561,7 +4561,7 @@
             "name": "Trine Enchanted Edition",
             "listedAt": 1795743240000,
             "createdAt": "2026-11-27T01:34:00.000Z",
-            "cost": 140951,
+            "cost": 139927,
             "quantity": 2,
             "enabled": true,
             "redeemed": false
@@ -4613,7 +4613,7 @@
             "name": "[Redacted] The Safehouse",
             "listedAt": 1794890580000,
             "createdAt": "2026-11-17T04:43:00.000Z",
-            "cost": 283728,
+            "cost": 282704,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -4639,7 +4639,7 @@
             "name": "Samorost 3",
             "listedAt": 1795142048692,
             "createdAt": "2026-11-20T02:34:08.692Z",
-            "cost": 236999,
+            "cost": 235975,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -4652,7 +4652,7 @@
             "name": "The Quest",
             "listedAt": 1794529099001,
             "createdAt": "2026-11-13T00:18:19.001Z",
-            "cost": 216129,
+            "cost": 215105,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -4678,7 +4678,7 @@
             "name": "Boreal Blade",
             "listedAt": 1794655852986,
             "createdAt": "2026-11-14T11:30:52.986Z",
-            "cost": 25423,
+            "cost": 25424,
             "quantity": 3,
             "enabled": true,
             "redeemed": false
@@ -4704,7 +4704,7 @@
             "name": "Airport CEO",
             "listedAt": 1795269634994,
             "createdAt": "2026-11-21T14:00:34.994Z",
-            "cost": 180883,
+            "cost": 180196,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -4717,7 +4717,7 @@
             "name": "Uurnog Uurnlimited",
             "listedAt": 1794398617940,
             "createdAt": "2026-11-11T12:03:37.940Z",
-            "cost": 30546,
+            "cost": 31570,
             "quantity": 4,
             "enabled": true,
             "redeemed": false
@@ -4769,7 +4769,7 @@
             "name": "Roarr! The Adventures of Rampage Rex",
             "listedAt": 1795229190171,
             "createdAt": "2026-11-21T02:46:30.171Z",
-            "cost": 25426,
+            "cost": 25427,
             "quantity": 2,
             "enabled": true,
             "redeemed": false
@@ -4782,7 +4782,7 @@
             "name": "Suicide Guy: Sleepin' Deeply",
             "listedAt": 1795197417132,
             "createdAt": "2026-11-20T17:56:57.132Z",
-            "cost": 44372,
+            "cost": 43348,
             "quantity": 2,
             "enabled": true,
             "redeemed": false
@@ -4795,7 +4795,7 @@
             "name": "Axis & Allies 1942 Online",
             "listedAt": 1795158416179,
             "createdAt": "2026-11-20T07:06:56.179Z",
-            "cost": 97499,
+            "cost": 98523,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
@@ -4813,17 +4813,17 @@
     },
     "2026-12": {
       "ledger": {
-        "rows": 10491,
-        "earned": 1237309,
+        "rows": 10626,
+        "earned": 1247119,
         "spent": 1116428,
-        "net": 120881
+        "net": 130691
       },
       "bySource": {
         "art": {
-          "count": 837,
-          "earned": 132736,
+          "count": 845,
+          "earned": 133707,
           "spent": 0,
-          "net": 132736,
+          "net": 133707,
           "uniqueUsers": 38
         },
         "bits": {
@@ -4834,10 +4834,10 @@
           "uniqueUsers": 1
         },
         "bootLoop": {
-          "count": 3362,
-          "earned": 234302,
+          "count": 3423,
+          "earned": 238934,
           "spent": 0,
-          "net": 234302,
+          "net": 238934,
           "uniqueUsers": 43
         },
         "discoReact": {
@@ -4848,10 +4848,10 @@
           "uniqueUsers": 32
         },
         "gauntlet": {
-          "count": 880,
-          "earned": 122199,
+          "count": 888,
+          "earned": 123156,
           "spent": 0,
-          "net": 122199,
+          "net": 123156,
           "uniqueUsers": 46
         },
         "keyVault": {
@@ -4890,17 +4890,17 @@
           "uniqueUsers": 1
         },
         "vodVote": {
-          "count": 5206,
-          "earned": 224975,
+          "count": 5263,
+          "earned": 227225,
           "spent": 0,
-          "net": 224975,
+          "net": 227225,
           "uniqueUsers": 47
         },
         "voucher": {
-          "count": 140,
-          "earned": 352995,
+          "count": 141,
+          "earned": 353995,
           "spent": 0,
-          "net": 352995,
+          "net": 353995,
           "uniqueUsers": 44
         }
       },
@@ -4911,8 +4911,8 @@
             "amount": 0
           },
           "votes": {
-            "count": 2904,
-            "amount": 147075
+            "count": 2932,
+            "amount": 148451
           },
           "overtime": {
             "count": 1732,
@@ -4924,20 +4924,20 @@
           }
         },
         "pixelPower": {
-          "words": 837,
-          "amount": 132736,
-          "average": 159
+          "words": 845,
+          "amount": 133707,
+          "average": 158
         },
         "gauntlet": {
-          "votes": 880,
-          "amount": 122199,
+          "votes": 888,
+          "amount": 123156,
           "uniqueUsers": 46
         },
         "bootLoop": {
-          "phases": 3291,
-          "phaseAmount": 227830,
-          "boots": 71,
-          "bootAmount": 6472
+          "phases": 3345,
+          "phaseAmount": 231965,
+          "boots": 78,
+          "bootAmount": 6969
         },
         "powerSurge": {
           "activations": 4
@@ -5055,7 +5055,7 @@
             "name": "Sound of Drop - fall into poison -",
             "listedAt": 1796148447194,
             "createdAt": "2026-12-01T18:07:27.194Z",
-            "cost": 86272,
+            "cost": 87296,
             "quantity": 1,
             "enabled": true,
             "redeemed": false
