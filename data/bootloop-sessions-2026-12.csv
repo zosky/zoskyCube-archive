@@ -1,5 +1,5 @@
 sessionId,completedAt,bootSuccess,phaseOrder,failedPhase,cpuContribs,hddContribs,ramContribs,gpuContribs,phaseRewards,proStars,proStarBonus,totalContributors,durationSeconds
-boot_1796499732338,,false,gpu:cpu:ram:hdd,,0,0,0,10,45:0:0:0,,0,10,0
+boot_1796502454908,,false,ram:gpu:hdd:cpu,,0,10,10,9,45:65:90:0,,0,13,0
 boot_1796093758711,2026-12-01T03:26:34.038Z,false,hdd:gpu:ram:cpu,ram,0,9,0,8,45:65:0:0,,0,10,1834
 boot_1796095803406,2026-12-01T04:08:19.748Z,false,gpu:ram:hdd:cpu,cpu,0,8,9,10,45:65:90:0,,0,12,2295
 boot_1796098308999,2026-12-01T04:59:22.331Z,false,cpu:hdd:gpu:ram,ram,8,13,0,12,45:65:90:0,,0,17,2852
@@ -186,3 +186,4 @@ boot_1796491662910,2026-12-05T18:10:41.477Z,false,gpu:hdd:ram:cpu,cpu,0,15,9,10,
 boot_1796494450432,2026-12-05T18:41:15.976Z,false,gpu:hdd:cpu:ram,cpu,0,9,0,8,45:65:0:0,,0,11,1624
 boot_1796496285163,2026-12-05T19:05:25.613Z,false,gpu:hdd:cpu:ram,cpu,0,7,0,5,45:65:0:0,,0,7,1239
 boot_1796497734806,2026-12-05T19:38:43.307Z,false,ram:cpu:gpu:hdd,gpu,9,0,9,0,45:65:0:0,,0,11,1787
+boot_1796499732338,2026-12-05T20:24:05.712Z,false,gpu:cpu:ram:hdd,hdd,10,0,7,10,45:65:90:0,,0,12,2512
