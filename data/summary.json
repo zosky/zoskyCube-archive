@@ -1,34 +1,34 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T05:00:12.732Z",
+  "generatedAt": "2026-12-05T06:00:21.638Z",
   "timezone": "America/New_York",
   "coverage": {
     "fromMonth": "2025-11",
     "throughMonth": "2026-12"
   },
   "circulation": {
-    "balanceTotal": 21884260,
+    "balanceTotal": 21735006,
     "users": 247,
     "source": "zc_balances",
-    "asOf": "2026-12-05T05:00:12.732Z"
+    "asOf": "2026-12-05T06:00:21.638Z"
   },
   "participation": {
     "windowDays": 28,
-    "asOf": "2026-12-05T05:00:12.732Z",
-    "windowStart": "2026-11-07T05:00:12.732Z",
+    "asOf": "2026-12-05T06:00:21.638Z",
+    "windowStart": "2026-11-07T06:00:21.638Z",
     "eligibilitySource": "overlayWhitelist",
-    "eligibilityAsOf": "2026-12-05T04:57:57.897Z",
+    "eligibilityAsOf": "2026-12-05T05:33:15.550Z",
     "eligibleUsers": 107,
     "activeUsers": 57,
     "dormantUsers": 50,
     "activityRate": 0.5327102803738317
   },
   "audience": {
-    "asOf": "2026-12-05T05:00:12.732Z",
-    "currentViewers": 22,
+    "asOf": "2026-12-05T06:00:21.638Z",
+    "currentViewers": 25,
     "currentViewersStatus": "live",
     "currentViewersSource": "twitch.helix.streams",
-    "currentViewersObservedAt": "2026-12-05T05:00:12.732Z",
+    "currentViewersObservedAt": "2026-12-05T06:00:21.638Z",
     "followers": null,
     "followersStatus": "scope_required",
     "followersRequiredScope": "moderator:read:followers",
@@ -40,17 +40,17 @@
   "periods": {
     "total": {
       "ledger": {
-        "rows": 714183,
-        "earned": 91869911,
-        "spent": 70756468,
-        "net": 21113443
+        "rows": 714327,
+        "earned": 91884637,
+        "spent": 70920628,
+        "net": 20964009
       },
       "bySource": {
         "art": {
-          "count": 79553,
-          "earned": 12863504,
+          "count": 79563,
+          "earned": 12864677,
           "spent": 0,
-          "net": 12863504,
+          "net": 12864677,
           "uniqueUsers": 82
         },
         "bits": {
@@ -61,10 +61,10 @@
           "uniqueUsers": 7
         },
         "bootLoop": {
-          "count": 132596,
-          "earned": 8424007,
+          "count": 132645,
+          "earned": 8427687,
           "spent": 0,
-          "net": 8424007,
+          "net": 8427687,
           "uniqueUsers": 59
         },
         "discoReact": {
@@ -75,10 +75,10 @@
           "uniqueUsers": 80
         },
         "gauntlet": {
-          "count": 62805,
-          "earned": 5799046,
+          "count": 62816,
+          "earned": 5800366,
           "spent": 0,
-          "net": 5799046,
+          "net": 5800366,
           "uniqueUsers": 71
         },
         "keyVault": {
@@ -103,17 +103,17 @@
           "uniqueUsers": 2
         },
         "redeem": {
-          "count": 840,
+          "count": 841,
           "earned": 1957038,
-          "spent": 70531652,
-          "net": -68574614,
+          "spent": 70695812,
+          "net": -68738774,
           "uniqueUsers": 85
         },
         "referral": {
-          "count": 546,
-          "earned": 1783663,
+          "count": 547,
+          "earned": 1787014,
           "spent": 0,
-          "net": 1783663,
+          "net": 1787014,
           "uniqueUsers": 7
         },
         "squadRush": {
@@ -145,17 +145,17 @@
           "uniqueUsers": 9
         },
         "vodVote": {
-          "count": 415738,
-          "earned": 22650705,
+          "count": 415808,
+          "earned": 22653907,
           "spent": 0,
-          "net": 22650705,
+          "net": 22653907,
           "uniqueUsers": 103
         },
         "voucher": {
-          "count": 11785,
-          "earned": 31993104,
+          "count": 11787,
+          "earned": 31995104,
           "spent": 0,
-          "net": 31993104,
+          "net": 31995104,
           "uniqueUsers": 116
         },
         "zoskyZappers": {
@@ -173,33 +173,33 @@
             "amount": 504537
           },
           "votes": {
-            "count": 104033,
-            "amount": 4853302
+            "count": 104070,
+            "amount": 4855173
           },
           "overtime": {
             "count": 117870,
             "amount": 4582799
           },
           "wins": {
-            "count": 2986,
-            "amount": 1738925
+            "count": 2987,
+            "amount": 1739286
           }
         },
         "pixelPower": {
-          "words": 79553,
-          "amount": 12863504,
+          "words": 79563,
+          "amount": 12864677,
           "average": 162
         },
         "gauntlet": {
-          "votes": 62805,
-          "amount": 5799046,
+          "votes": 62816,
+          "amount": 5800366,
           "uniqueUsers": 71
         },
         "bootLoop": {
-          "phases": 130472,
-          "phaseAmount": 8222806,
-          "boots": 2123,
-          "bootAmount": 201156
+          "phases": 130516,
+          "phaseAmount": 8225986,
+          "boots": 2128,
+          "bootAmount": 201656
         },
         "powerSurge": {
           "activations": 34
@@ -221,11 +221,11 @@
       },
       "membersRewarded": 138,
       "redemptions": {
-        "games": 776,
-        "gameSpend": 63661568,
-        "totalSpend": 68570388,
+        "games": 777,
+        "gameSpend": 63825728,
+        "totalSpend": 68734548,
         "giftCards": 22,
-        "uniqueGames": 572
+        "uniqueGames": 573
       }
     },
     "lastMonth": {
@@ -1108,17 +1108,17 @@
     },
     "thisMonth": {
       "ledger": {
-        "rows": 10720,
-        "earned": 1254074,
-        "spent": 1160204,
-        "net": 93870
+        "rows": 10864,
+        "earned": 1268800,
+        "spent": 1324364,
+        "net": -55564
       },
       "bySource": {
         "art": {
-          "count": 852,
-          "earned": 134588,
+          "count": 862,
+          "earned": 135761,
           "spent": 0,
-          "net": 134588,
+          "net": 135761,
           "uniqueUsers": 38
         },
         "bits": {
@@ -1129,10 +1129,10 @@
           "uniqueUsers": 1
         },
         "bootLoop": {
-          "count": 3452,
-          "earned": 240914,
+          "count": 3501,
+          "earned": 244594,
           "spent": 0,
-          "net": 240914,
+          "net": 244594,
           "uniqueUsers": 43
         },
         "discoReact": {
@@ -1143,10 +1143,10 @@
           "uniqueUsers": 32
         },
         "gauntlet": {
-          "count": 895,
-          "earned": 124080,
+          "count": 906,
+          "earned": 125400,
           "spent": 0,
-          "net": 124080,
+          "net": 125400,
           "uniqueUsers": 46
         },
         "keyVault": {
@@ -1164,17 +1164,17 @@
           "uniqueUsers": 1
         },
         "redeem": {
-          "count": 15,
+          "count": 16,
           "earned": 48083,
-          "spent": 1160204,
-          "net": -1112121,
-          "uniqueUsers": 10
+          "spent": 1324364,
+          "net": -1276281,
+          "uniqueUsers": 11
         },
         "referral": {
-          "count": 6,
-          "earned": 20121,
+          "count": 7,
+          "earned": 23472,
           "spent": 0,
-          "net": 20121,
+          "net": 23472,
           "uniqueUsers": 3
         },
         "sub": {
@@ -1185,17 +1185,17 @@
           "uniqueUsers": 1
         },
         "vodVote": {
-          "count": 5312,
-          "earned": 229395,
+          "count": 5382,
+          "earned": 232597,
           "spent": 0,
-          "net": 229395,
+          "net": 232597,
           "uniqueUsers": 47
         },
         "voucher": {
-          "count": 142,
-          "earned": 354995,
+          "count": 144,
+          "earned": 356995,
           "spent": 0,
-          "net": 354995,
+          "net": 356995,
           "uniqueUsers": 44
         }
       },
@@ -1206,33 +1206,33 @@
             "amount": 0
           },
           "votes": {
-            "count": 2962,
-            "amount": 150018
+            "count": 2999,
+            "amount": 151889
           },
           "overtime": {
             "count": 1732,
             "amount": 61863
           },
           "wins": {
-            "count": 16,
-            "amount": 6137
+            "count": 17,
+            "amount": 6498
           }
         },
         "pixelPower": {
-          "words": 852,
-          "amount": 134588,
-          "average": 158
+          "words": 862,
+          "amount": 135761,
+          "average": 157
         },
         "gauntlet": {
-          "votes": 895,
-          "amount": 124080,
+          "votes": 906,
+          "amount": 125400,
           "uniqueUsers": 46
         },
         "bootLoop": {
-          "phases": 3374,
-          "phaseAmount": 233945,
-          "boots": 78,
-          "bootAmount": 6969
+          "phases": 3418,
+          "phaseAmount": 237125,
+          "boots": 83,
+          "bootAmount": 7469
         },
         "powerSurge": {
           "activations": 4
@@ -1312,9 +1312,9 @@
             "listedAt": 1796322823447,
             "createdAt": "2026-12-03T18:33:43.447Z",
             "cost": 164160,
-            "quantity": 1,
-            "enabled": true,
-            "redeemed": false
+            "quantity": 0,
+            "enabled": false,
+            "redeemed": true
           },
           {
             "month": "2026-12",
@@ -1398,11 +1398,11 @@
       },
       "membersRewarded": 50,
       "redemptions": {
-        "games": 13,
-        "gameSpend": 1112121,
-        "totalSpend": 1112121,
+        "games": 14,
+        "gameSpend": 1276281,
+        "totalSpend": 1276281,
         "giftCards": 0,
-        "uniqueGames": 10
+        "uniqueGames": 11
       }
     }
   },
@@ -4826,17 +4826,17 @@
     },
     "2026-12": {
       "ledger": {
-        "rows": 10720,
-        "earned": 1254074,
-        "spent": 1160204,
-        "net": 93870
+        "rows": 10864,
+        "earned": 1268800,
+        "spent": 1324364,
+        "net": -55564
       },
       "bySource": {
         "art": {
-          "count": 852,
-          "earned": 134588,
+          "count": 862,
+          "earned": 135761,
           "spent": 0,
-          "net": 134588,
+          "net": 135761,
           "uniqueUsers": 38
         },
         "bits": {
@@ -4847,10 +4847,10 @@
           "uniqueUsers": 1
         },
         "bootLoop": {
-          "count": 3452,
-          "earned": 240914,
+          "count": 3501,
+          "earned": 244594,
           "spent": 0,
-          "net": 240914,
+          "net": 244594,
           "uniqueUsers": 43
         },
         "discoReact": {
@@ -4861,10 +4861,10 @@
           "uniqueUsers": 32
         },
         "gauntlet": {
-          "count": 895,
-          "earned": 124080,
+          "count": 906,
+          "earned": 125400,
           "spent": 0,
-          "net": 124080,
+          "net": 125400,
           "uniqueUsers": 46
         },
         "keyVault": {
@@ -4882,17 +4882,17 @@
           "uniqueUsers": 1
         },
         "redeem": {
-          "count": 15,
+          "count": 16,
           "earned": 48083,
-          "spent": 1160204,
-          "net": -1112121,
-          "uniqueUsers": 10
+          "spent": 1324364,
+          "net": -1276281,
+          "uniqueUsers": 11
         },
         "referral": {
-          "count": 6,
-          "earned": 20121,
+          "count": 7,
+          "earned": 23472,
           "spent": 0,
-          "net": 20121,
+          "net": 23472,
           "uniqueUsers": 3
         },
         "sub": {
@@ -4903,17 +4903,17 @@
           "uniqueUsers": 1
         },
         "vodVote": {
-          "count": 5312,
-          "earned": 229395,
+          "count": 5382,
+          "earned": 232597,
           "spent": 0,
-          "net": 229395,
+          "net": 232597,
           "uniqueUsers": 47
         },
         "voucher": {
-          "count": 142,
-          "earned": 354995,
+          "count": 144,
+          "earned": 356995,
           "spent": 0,
-          "net": 354995,
+          "net": 356995,
           "uniqueUsers": 44
         }
       },
@@ -4924,33 +4924,33 @@
             "amount": 0
           },
           "votes": {
-            "count": 2962,
-            "amount": 150018
+            "count": 2999,
+            "amount": 151889
           },
           "overtime": {
             "count": 1732,
             "amount": 61863
           },
           "wins": {
-            "count": 16,
-            "amount": 6137
+            "count": 17,
+            "amount": 6498
           }
         },
         "pixelPower": {
-          "words": 852,
-          "amount": 134588,
-          "average": 158
+          "words": 862,
+          "amount": 135761,
+          "average": 157
         },
         "gauntlet": {
-          "votes": 895,
-          "amount": 124080,
+          "votes": 906,
+          "amount": 125400,
           "uniqueUsers": 46
         },
         "bootLoop": {
-          "phases": 3374,
-          "phaseAmount": 233945,
-          "boots": 78,
-          "bootAmount": 6969
+          "phases": 3418,
+          "phaseAmount": 237125,
+          "boots": 83,
+          "bootAmount": 7469
         },
         "powerSurge": {
           "activations": 4
@@ -5030,9 +5030,9 @@
             "listedAt": 1796322823447,
             "createdAt": "2026-12-03T18:33:43.447Z",
             "cost": 164160,
-            "quantity": 1,
-            "enabled": true,
-            "redeemed": false
+            "quantity": 0,
+            "enabled": false,
+            "redeemed": true
           },
           {
             "month": "2026-12",
@@ -5116,12 +5116,238 @@
       },
       "membersRewarded": 50,
       "redemptions": {
-        "games": 13,
-        "gameSpend": 1112121,
-        "totalSpend": 1112121,
+        "games": 14,
+        "gameSpend": 1276281,
+        "totalSpend": 1276281,
         "giftCards": 0,
-        "uniqueGames": 10
+        "uniqueGames": 11
       }
     }
+  },
+  "youtube": {
+    "source": "ytVods",
+    "asOf": "2026-12-05T06:00:21.638Z",
+    "timeZone": "America/New_York",
+    "total": {
+      "games": 172,
+      "episodes": 760,
+      "durationSeconds": 3362572
+    },
+    "months": {
+      "2025-09": {
+        "games": 7,
+        "episodes": 35,
+        "durationSeconds": 253104
+      },
+      "2025-10": {
+        "games": 9,
+        "episodes": 61,
+        "durationSeconds": 435979
+      },
+      "2025-12": {
+        "games": 7,
+        "episodes": 17,
+        "durationSeconds": 68281
+      },
+      "2026-01": {
+        "games": 27,
+        "episodes": 45,
+        "durationSeconds": 317059
+      },
+      "2026-02": {
+        "games": 15,
+        "episodes": 71,
+        "durationSeconds": 396114
+      },
+      "2026-03": {
+        "games": 16,
+        "episodes": 90,
+        "durationSeconds": 277677
+      },
+      "2026-04": {
+        "games": 33,
+        "episodes": 89,
+        "durationSeconds": 270740
+      },
+      "2026-05": {
+        "games": 39,
+        "episodes": 67,
+        "durationSeconds": 189816
+      },
+      "2026-06": {
+        "games": 16,
+        "episodes": 77,
+        "durationSeconds": 242408
+      },
+      "2026-07": {
+        "games": 11,
+        "episodes": 65,
+        "durationSeconds": 290899
+      },
+      "2026-08": {
+        "games": 10,
+        "episodes": 28,
+        "durationSeconds": 77306
+      },
+      "2026-09": {
+        "games": 16,
+        "episodes": 35,
+        "durationSeconds": 92237
+      },
+      "2026-10": {
+        "games": 13,
+        "episodes": 46,
+        "durationSeconds": 261402
+      },
+      "2026-11": {
+        "games": 10,
+        "episodes": 33,
+        "durationSeconds": 186348
+      },
+      "2026-12": {
+        "games": 1,
+        "episodes": 1,
+        "durationSeconds": 3202
+      }
+    },
+    "last5Games": [
+      {
+        "name": "Palworld",
+        "steamId": "1623730",
+        "episodes": 5,
+        "durationSeconds": 45951,
+        "latestDate": "2026-12-02T02:13:05.000Z",
+        "latestVideoId": "_FsOj0SetK0",
+        "playlistId": "letsPlay:Palworld"
+      },
+      {
+        "name": "Blue Prince",
+        "steamId": "1569580",
+        "episodes": 4,
+        "durationSeconds": 22378,
+        "latestDate": "2026-11-28T17:51:52.000Z",
+        "latestVideoId": "W5okC0DABzM",
+        "playlistId": "letsPlay:Blue Prince"
+      },
+      {
+        "name": "DOOM: The Dark Ages | Revelations",
+        "steamId": "3469450",
+        "episodes": 3,
+        "durationSeconds": 33290,
+        "latestDate": "2026-11-28T06:02:42.000Z",
+        "latestVideoId": "kbePEhJ9OSE",
+        "playlistId": "letsPlay:DOOM: The Dark Ages | Revelations"
+      },
+      {
+        "name": "Enter the Gungeon",
+        "steamId": "311690",
+        "episodes": 37,
+        "durationSeconds": 78257,
+        "latestDate": "2026-11-26T00:14:23.000Z",
+        "latestVideoId": "sddPWuHEoDI",
+        "playlistId": "letsPlay:Enter the Gungeon"
+      },
+      {
+        "name": "TANUKI: Pon's Summer",
+        "steamId": "3218570",
+        "episodes": 4,
+        "durationSeconds": 18645,
+        "latestDate": "2026-11-24T20:05:27.000Z",
+        "latestVideoId": "jsJi7wXrK_E",
+        "playlistId": "letsPlay:TANUKI: Pon's Summer"
+      }
+    ],
+    "last10Games": [
+      {
+        "name": "Palworld",
+        "steamId": "1623730",
+        "episodes": 5,
+        "durationSeconds": 45951,
+        "latestDate": "2026-12-02T02:13:05.000Z",
+        "latestVideoId": "_FsOj0SetK0",
+        "playlistId": "letsPlay:Palworld"
+      },
+      {
+        "name": "Blue Prince",
+        "steamId": "1569580",
+        "episodes": 4,
+        "durationSeconds": 22378,
+        "latestDate": "2026-11-28T17:51:52.000Z",
+        "latestVideoId": "W5okC0DABzM",
+        "playlistId": "letsPlay:Blue Prince"
+      },
+      {
+        "name": "DOOM: The Dark Ages | Revelations",
+        "steamId": "3469450",
+        "episodes": 3,
+        "durationSeconds": 33290,
+        "latestDate": "2026-11-28T06:02:42.000Z",
+        "latestVideoId": "kbePEhJ9OSE",
+        "playlistId": "letsPlay:DOOM: The Dark Ages | Revelations"
+      },
+      {
+        "name": "Enter the Gungeon",
+        "steamId": "311690",
+        "episodes": 37,
+        "durationSeconds": 78257,
+        "latestDate": "2026-11-26T00:14:23.000Z",
+        "latestVideoId": "sddPWuHEoDI",
+        "playlistId": "letsPlay:Enter the Gungeon"
+      },
+      {
+        "name": "TANUKI: Pon's Summer",
+        "steamId": "3218570",
+        "episodes": 4,
+        "durationSeconds": 18645,
+        "latestDate": "2026-11-24T20:05:27.000Z",
+        "latestVideoId": "jsJi7wXrK_E",
+        "playlistId": "letsPlay:TANUKI: Pon's Summer"
+      },
+      {
+        "name": "Glitch Busters: Stuck On You",
+        "steamId": "1616110",
+        "episodes": 2,
+        "durationSeconds": 7932,
+        "latestDate": "2026-11-15T20:16:16.000Z",
+        "latestVideoId": "3mFhCfDklh0",
+        "playlistId": "letsPlay:Glitch Busters: Stuck On You"
+      },
+      {
+        "name": "Roboquest",
+        "steamId": "692890",
+        "episodes": 8,
+        "durationSeconds": 15025,
+        "latestDate": "2026-11-14T21:39:14.000Z",
+        "latestVideoId": "c4c6ryO5fAE",
+        "playlistId": "letsPlay:Roboquest"
+      },
+      {
+        "name": "Terrible Lizards",
+        "steamId": "2920220",
+        "episodes": 5,
+        "durationSeconds": 32692,
+        "latestDate": "2026-11-14T05:20:29.000Z",
+        "latestVideoId": "TgZ_NIXieAo",
+        "playlistId": "letsPlay:Terrible Lizards"
+      },
+      {
+        "name": "Cozy Game Restoration",
+        "steamId": "3581230",
+        "episodes": 1,
+        "durationSeconds": 7390,
+        "latestDate": "2026-11-10T19:31:45.000Z",
+        "latestVideoId": "ivIILdmenic",
+        "playlistId": "letsPlay:Cozy Game Restoration"
+      },
+      {
+        "name": "Pacific Drive",
+        "steamId": "1458140",
+        "episodes": 18,
+        "durationSeconds": 120865,
+        "latestDate": "2026-11-08T00:45:25.000Z",
+        "latestVideoId": "HsHhhc_TRXY",
+        "playlistId": "letsPlay:Pacific Drive"
+      }
+    ]
   }
 }
