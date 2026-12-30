@@ -1,34 +1,34 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T15:00:32.231Z",
+  "generatedAt": "2026-12-30T16:00:31.544Z",
   "timezone": "America/New_York",
   "coverage": {
     "fromMonth": "2025-11",
     "throughMonth": "2026-12"
   },
   "circulation": {
-    "balanceTotal": 24849011,
+    "balanceTotal": 24855257,
     "users": 253,
     "source": "zc_balances",
-    "asOf": "2026-12-30T15:00:32.231Z"
+    "asOf": "2026-12-30T16:00:31.544Z"
   },
   "participation": {
     "windowDays": 28,
-    "asOf": "2026-12-30T15:00:32.231Z",
-    "windowStart": "2026-12-02T15:00:32.231Z",
+    "asOf": "2026-12-30T16:00:31.544Z",
+    "windowStart": "2026-12-02T16:00:31.544Z",
     "eligibilitySource": "overlayWhitelist",
-    "eligibilityAsOf": "2026-12-30T14:37:08.987Z",
+    "eligibilityAsOf": "2026-12-30T15:01:33.159Z",
     "eligibleUsers": 112,
     "activeUsers": 58,
     "dormantUsers": 54,
     "activityRate": 0.5178571428571429
   },
   "audience": {
-    "asOf": "2026-12-30T15:00:32.231Z",
-    "currentViewers": 24,
+    "asOf": "2026-12-30T16:00:31.544Z",
+    "currentViewers": 25,
     "currentViewersStatus": "live",
     "currentViewersSource": "twitch.helix.streams",
-    "currentViewersObservedAt": "2026-12-30T15:00:32.231Z",
+    "currentViewersObservedAt": "2026-12-30T16:00:31.544Z",
     "followers": 274,
     "followersStatus": "available",
     "followersSource": "koa.gf_ttv_followers_count",
@@ -41,17 +41,17 @@
   "periods": {
     "total": {
       "ledger": {
-        "rows": 780099,
-        "earned": 99185392,
-        "spent": 75107976,
-        "net": 24077416
+        "rows": 780201,
+        "earned": 99191766,
+        "spent": 75108104,
+        "net": 24083662
       },
       "bySource": {
         "art": {
-          "count": 85299,
-          "earned": 13803318,
+          "count": 85307,
+          "earned": 13804538,
           "spent": 0,
-          "net": 13803318,
+          "net": 13804538,
           "uniqueUsers": 87
         },
         "bits": {
@@ -62,10 +62,10 @@
           "uniqueUsers": 7
         },
         "bootLoop": {
-          "count": 152840,
-          "earned": 9727774,
+          "count": 152872,
+          "earned": 9729939,
           "spent": 0,
-          "net": 9727774,
+          "net": 9729939,
           "uniqueUsers": 65
         },
         "discoReact": {
@@ -76,10 +76,10 @@
           "uniqueUsers": 82
         },
         "gauntlet": {
-          "count": 68320,
-          "earned": 6482806,
+          "count": 68328,
+          "earned": 6483763,
           "spent": 0,
-          "net": 6482806,
+          "net": 6483763,
           "uniqueUsers": 75
         },
         "keyVault": {
@@ -125,10 +125,10 @@
           "uniqueUsers": 6
         },
         "steamChevos": {
-          "count": 4295,
-          "earned": 62568,
-          "spent": 219628,
-          "net": -157060,
+          "count": 4299,
+          "earned": 62633,
+          "spent": 219756,
+          "net": -157123,
           "uniqueUsers": 1
         },
         "sub": {
@@ -146,10 +146,10 @@
           "uniqueUsers": 9
         },
         "vodVote": {
-          "count": 448529,
-          "earned": 24003962,
+          "count": 448579,
+          "earned": 24005929,
           "spent": 0,
-          "net": 24003962,
+          "net": 24005929,
           "uniqueUsers": 109
         },
         "voucher": {
@@ -174,8 +174,8 @@
             "amount": 504537
           },
           "votes": {
-            "count": 122456,
-            "amount": 5740846
+            "count": 122484,
+            "amount": 5742105
           },
           "overtime": {
             "count": 117870,
@@ -187,18 +187,18 @@
           }
         },
         "pixelPower": {
-          "words": 85299,
-          "amount": 13803318,
+          "words": 85307,
+          "amount": 13804538,
           "average": 162
         },
         "gauntlet": {
-          "votes": 68320,
-          "amount": 6482806,
+          "votes": 68328,
+          "amount": 6483763,
           "uniqueUsers": 75
         },
         "bootLoop": {
-          "phases": 150442,
-          "phaseAmount": 9498586,
+          "phases": 150474,
+          "phaseAmount": 9500751,
           "boots": 2397,
           "bootAmount": 229143
         },
@@ -1109,17 +1109,17 @@
     },
     "thisMonth": {
       "ledger": {
-        "rows": 76636,
-        "earned": 8569555,
-        "spent": 5511712,
-        "net": 3057843
+        "rows": 76738,
+        "earned": 8575929,
+        "spent": 5511840,
+        "net": 3064089
       },
       "bySource": {
         "art": {
-          "count": 6598,
-          "earned": 1074402,
+          "count": 6606,
+          "earned": 1075622,
           "spent": 0,
-          "net": 1074402,
+          "net": 1075622,
           "uniqueUsers": 45
         },
         "bits": {
@@ -1130,10 +1130,10 @@
           "uniqueUsers": 1
         },
         "bootLoop": {
-          "count": 23696,
-          "earned": 1544681,
+          "count": 23728,
+          "earned": 1546846,
           "spent": 0,
-          "net": 1544681,
+          "net": 1546846,
           "uniqueUsers": 53
         },
         "discoReact": {
@@ -1144,10 +1144,10 @@
           "uniqueUsers": 40
         },
         "gauntlet": {
-          "count": 6410,
-          "earned": 807840,
+          "count": 6418,
+          "earned": 808797,
           "spent": 0,
-          "net": 807840,
+          "net": 808797,
           "uniqueUsers": 52
         },
         "keyVault": {
@@ -1186,10 +1186,10 @@
           "uniqueUsers": 5
         },
         "steamChevos": {
-          "count": 455,
-          "earned": 3563,
-          "spent": 22144,
-          "net": -18581,
+          "count": 459,
+          "earned": 3628,
+          "spent": 22272,
+          "net": -18644,
           "uniqueUsers": 1
         },
         "sub": {
@@ -1200,10 +1200,10 @@
           "uniqueUsers": 8
         },
         "vodVote": {
-          "count": 38103,
-          "earned": 1582652,
+          "count": 38153,
+          "earned": 1584619,
           "spent": 0,
-          "net": 1582652,
+          "net": 1584619,
           "uniqueUsers": 56
         },
         "voucher": {
@@ -1221,8 +1221,8 @@
             "amount": 0
           },
           "votes": {
-            "count": 21385,
-            "amount": 1037562
+            "count": 21413,
+            "amount": 1038821
           },
           "overtime": {
             "count": 1732,
@@ -1234,18 +1234,18 @@
           }
         },
         "pixelPower": {
-          "words": 6598,
-          "amount": 1074402,
+          "words": 6606,
+          "amount": 1075622,
           "average": 163
         },
         "gauntlet": {
-          "votes": 6410,
-          "amount": 807840,
+          "votes": 6418,
+          "amount": 808797,
           "uniqueUsers": 52
         },
         "bootLoop": {
-          "phases": 23344,
-          "phaseAmount": 1509725,
+          "phases": 23376,
+          "phaseAmount": 1511890,
           "boots": 352,
           "bootAmount": 34956
         },
@@ -5595,17 +5595,17 @@
     },
     "2026-12": {
       "ledger": {
-        "rows": 76636,
-        "earned": 8569555,
-        "spent": 5511712,
-        "net": 3057843
+        "rows": 76738,
+        "earned": 8575929,
+        "spent": 5511840,
+        "net": 3064089
       },
       "bySource": {
         "art": {
-          "count": 6598,
-          "earned": 1074402,
+          "count": 6606,
+          "earned": 1075622,
           "spent": 0,
-          "net": 1074402,
+          "net": 1075622,
           "uniqueUsers": 45
         },
         "bits": {
@@ -5616,10 +5616,10 @@
           "uniqueUsers": 1
         },
         "bootLoop": {
-          "count": 23696,
-          "earned": 1544681,
+          "count": 23728,
+          "earned": 1546846,
           "spent": 0,
-          "net": 1544681,
+          "net": 1546846,
           "uniqueUsers": 53
         },
         "discoReact": {
@@ -5630,10 +5630,10 @@
           "uniqueUsers": 40
         },
         "gauntlet": {
-          "count": 6410,
-          "earned": 807840,
+          "count": 6418,
+          "earned": 808797,
           "spent": 0,
-          "net": 807840,
+          "net": 808797,
           "uniqueUsers": 52
         },
         "keyVault": {
@@ -5672,10 +5672,10 @@
           "uniqueUsers": 5
         },
         "steamChevos": {
-          "count": 455,
-          "earned": 3563,
-          "spent": 22144,
-          "net": -18581,
+          "count": 459,
+          "earned": 3628,
+          "spent": 22272,
+          "net": -18644,
           "uniqueUsers": 1
         },
         "sub": {
@@ -5686,10 +5686,10 @@
           "uniqueUsers": 8
         },
         "vodVote": {
-          "count": 38103,
-          "earned": 1582652,
+          "count": 38153,
+          "earned": 1584619,
           "spent": 0,
-          "net": 1582652,
+          "net": 1584619,
           "uniqueUsers": 56
         },
         "voucher": {
@@ -5707,8 +5707,8 @@
             "amount": 0
           },
           "votes": {
-            "count": 21385,
-            "amount": 1037562
+            "count": 21413,
+            "amount": 1038821
           },
           "overtime": {
             "count": 1732,
@@ -5720,18 +5720,18 @@
           }
         },
         "pixelPower": {
-          "words": 6598,
-          "amount": 1074402,
+          "words": 6606,
+          "amount": 1075622,
           "average": 163
         },
         "gauntlet": {
-          "votes": 6410,
-          "amount": 807840,
+          "votes": 6418,
+          "amount": 808797,
           "uniqueUsers": 52
         },
         "bootLoop": {
-          "phases": 23344,
-          "phaseAmount": 1509725,
+          "phases": 23376,
+          "phaseAmount": 1511890,
           "boots": 352,
           "bootAmount": 34956
         },
@@ -6663,12 +6663,12 @@
   },
   "youtube": {
     "source": "ytVods",
-    "asOf": "2026-12-30T15:00:32.231Z",
+    "asOf": "2026-12-30T16:00:31.544Z",
     "timeZone": "America/New_York",
     "total": {
       "games": 290,
-      "episodes": 943,
-      "durationSeconds": 3848647
+      "episodes": 944,
+      "durationSeconds": 3849902
     },
     "months": {
       "2025-09": {
@@ -6742,12 +6742,21 @@
         "durationSeconds": 200128
       },
       "2026-12": {
-        "games": 53,
-        "episodes": 81,
-        "durationSeconds": 244145
+        "games": 54,
+        "episodes": 82,
+        "durationSeconds": 245400
       }
     },
     "last5Games": [
+      {
+        "name": "Returnal™",
+        "steamId": "1649240",
+        "episodes": 33,
+        "durationSeconds": 88222,
+        "latestDate": "2026-12-30T15:34:56.000Z",
+        "latestVideoId": "eepgjWJiCDE",
+        "playlist": "letsPlay:Returnal™"
+      },
       {
         "name": "FINAL FANTASY VII REBIRTH",
         "steamId": "2909400",
@@ -6783,18 +6792,18 @@
         "latestDate": "2026-12-29T19:51:34.000Z",
         "latestVideoId": "AmoisGL_THQ",
         "playlist": "letsPlay:Stick Life: The Daily Grind"
-      },
-      {
-        "name": "Devolution Duel",
-        "steamId": "4745100",
-        "episodes": 4,
-        "durationSeconds": 8086,
-        "latestDate": "2026-12-29T17:46:39.000Z",
-        "latestVideoId": "dEZC07q2Q2s",
-        "playlist": "letsPlay:Devolution Duel"
       }
     ],
     "last10Games": [
+      {
+        "name": "Returnal™",
+        "steamId": "1649240",
+        "episodes": 33,
+        "durationSeconds": 88222,
+        "latestDate": "2026-12-30T15:34:56.000Z",
+        "latestVideoId": "eepgjWJiCDE",
+        "playlist": "letsPlay:Returnal™"
+      },
       {
         "name": "FINAL FANTASY VII REBIRTH",
         "steamId": "2909400",
@@ -6875,15 +6884,6 @@
         "latestDate": "2026-12-26T21:14:01.000Z",
         "latestVideoId": "fQH2I7gR5Cc",
         "playlist": "letsPlay:Palworld"
-      },
-      {
-        "name": "Puzzle Realms",
-        "steamId": "5404700",
-        "episodes": 1,
-        "durationSeconds": 1513,
-        "latestDate": "2026-12-24T19:06:35.000Z",
-        "latestVideoId": "UBtET8sEs10",
-        "playlist": "letsPlay:Puzzle Realms"
       }
     ],
     "byAppId": {
@@ -7358,9 +7358,9 @@
         "lastPlayed": 1777077366
       },
       "1649240": {
-        "episodes": 32,
+        "episodes": 33,
         "firstVideoId": "ob5lFlTlHg0",
-        "lastPlayed": 1786296174
+        "lastPlayed": 1798644896
       },
       "1657630": {
         "episodes": 1,
@@ -8341,7 +8341,7 @@
   },
   "badges": {
     "source": "badge archive CSV",
-    "asOf": "2026-12-30T15:00:32.231Z",
+    "asOf": "2026-12-30T16:00:31.544Z",
     "users": {
       "madagascaradam": {
         "earned": [
@@ -8945,126 +8945,680 @@
           }
         ]
       },
-      "ivanpetrov32": {
+      "skillfielder": {
         "earned": [
           {
-            "id": "z6sw7mmuls0WM5fRd6nW",
-            "threshold": 3000000,
-            "rank": 7,
-            "label": "3M",
-            "image": "m9-3m.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/ivanpetrov32_m9-3m_1796310262586.png",
-            "achievedAt": 1796310261262
-          },
-          {
-            "id": "SIoSruRNu4x8TN9z3iqb",
-            "threshold": 2000000,
-            "rank": 7,
-            "label": "2M",
-            "image": "m8-2m.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/ivanpetrov32_m8-2m_1787636210312.png",
-            "achievedAt": 1787636209063
-          },
-          {
-            "id": "la1DMtRpDfhjPa49cNjV",
-            "threshold": 1000000,
-            "rank": 5,
-            "label": "1M",
-            "image": "m7-1m.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/ivanpetrov32_m7-1m_1775764332582.png",
-            "achievedAt": 1775764331511
-          },
-          {
-            "id": "vnzCgRf3h0FlafyksOJU",
-            "threshold": 750000,
-            "rank": 4,
-            "label": "750K",
-            "image": "m6-750k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/ivanpetrov32_m6-750k_1773776599306.png",
-            "achievedAt": 1773776598162
-          },
-          {
-            "id": "zwM8zafUiQOPXOZY2u3X",
-            "threshold": 500000,
-            "rank": 6,
-            "label": "500K",
-            "image": "m5-500k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/ivanpetrov32_m5-500k_1772023739800.png",
-            "achievedAt": 1772023738930
-          },
-          {
-            "id": "6Bn8gT8fykYMZkiWG7bJ",
-            "threshold": 400000,
-            "rank": 7,
-            "label": "400K",
-            "image": "m4-400k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/ivanpetrov32_m4-400k_1771245335094.png",
-            "achievedAt": 1771245334280
-          },
-          {
-            "id": "5qCBzAKIafDG634UolZY",
+            "id": "GMIvnHBsnQXDkUFN2wgg",
             "threshold": 300000,
-            "rank": 9,
+            "rank": 8,
             "label": "300K",
             "image": "m3-300k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/ivanpetrov32_m3-300k_1770538730880.png",
-            "achievedAt": 1770538730018
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/skillfielder_m3-300k_1770502252991.png",
+            "achievedAt": 1770502247693
           },
           {
-            "id": "ZTfwOKINsLWQ3SBr1cbl",
+            "id": "q1xFWF0EsiljwMyDPoXm",
             "threshold": 200000,
-            "rank": 12,
+            "rank": 15,
             "label": "200K",
             "image": "m2-200k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/ivanpetrov32_m2-200k_1770046111508.png",
-            "achievedAt": 1770046110225
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/skillfielder_m2-200k_1770502249051.png",
+            "achievedAt": 1770502247351
           },
           {
-            "id": "mf73odyq8sGNWFfGyznV",
+            "id": "54DhYbbTze2V1CAueX72",
             "threshold": 100000,
-            "rank": 18,
+            "rank": 7,
             "label": "100K",
             "image": "m1-100k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/ivanpetrov32_m1-100k_1769164068354.png",
-            "achievedAt": 1769164067386
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/skillfielder_m1-100k_1767293166939.png",
+            "achievedAt": 1767293165821
           }
         ],
         "spent": [
           {
-            "id": "hxW0Dn0gY9zP38YefGji",
-            "threshold": 1600000,
-            "rank": 6,
-            "label": "1600k",
-            "image": "spent-template.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/ivanpetrov32_spent-1600k_1786165367874.png",
-            "achievedAt": 1786165366161
-          },
-          {
-            "id": "3UiVUzCu6jpYdug6rfUw",
-            "threshold": 800000,
-            "rank": 4,
-            "label": "800k",
-            "image": "spent-template.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/ivanpetrov32_spent-800k_1775720622959.png",
-            "achievedAt": 1775720621731
-          },
-          {
-            "id": "6xKKZYd8kE5LP9dkO6PO",
-            "threshold": 400000,
-            "rank": 3,
-            "label": "400k",
-            "image": "spent-template.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/ivanpetrov32_spent-400k_1771749467168.png",
-            "achievedAt": 1771749465931
-          },
-          {
-            "id": "wAJQlkMTsnJkzmUT2lLt",
+            "id": "lOa3ZcYV2PJz4NqdSZWm",
             "threshold": 200000,
-            "rank": 8,
+            "rank": 33,
             "label": "200k",
             "image": "spent-template.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/ivanpetrov32_spent-200k_1770324674474.png",
-            "achievedAt": 1770324672969
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/skillfielder_spent-200k_1778853323288.png",
+            "achievedAt": 1778853321975
+          }
+        ]
+      },
+      "calypso_ba": {
+        "earned": [
+          {
+            "id": "2xUZlDVuO9PQXFhSq09b",
+            "threshold": 1000000,
+            "rank": 21,
+            "label": "1M",
+            "image": "m7-1m.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/calypso_ba_m7-1m_1786718081675.png",
+            "achievedAt": 1786718079928
+          },
+          {
+            "id": "oknfQEttSo56XyhDMPKS",
+            "threshold": 750000,
+            "rank": 18,
+            "label": "750K",
+            "image": "m6-750k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/calypso_ba_m6-750k_1778668838850.png",
+            "achievedAt": 1778668837602
+          },
+          {
+            "id": "5zMBvP8D3OpYOhQ0xR91",
+            "threshold": 500000,
+            "rank": 19,
+            "label": "500K",
+            "image": "m5-500k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/calypso_ba_m5-500k_1775117618370.png",
+            "achievedAt": 1775117617377
+          },
+          {
+            "id": "iy3qZmAyx1nBBb1dq7jh",
+            "threshold": 400000,
+            "rank": 14,
+            "label": "400K",
+            "image": "m4-400k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/calypso_ba_m4-400k_1772736159663.png",
+            "achievedAt": 1772736158655
+          },
+          {
+            "id": "2ODb2gWSbOh5NFN90WCj",
+            "threshold": 300000,
+            "rank": 12,
+            "label": "300K",
+            "image": "m3-300k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/calypso_ba_m3-300k_1770910038459.png",
+            "achievedAt": 1770910037484
+          },
+          {
+            "id": "cksaQMs41TEntargyNu1",
+            "threshold": 200000,
+            "rank": 5,
+            "label": "200K",
+            "image": "m2-200k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/calypso_ba_m2-200k_1768835533221.png",
+            "achievedAt": 1768835531598
+          },
+          {
+            "id": "iP7X5oqSLTSralGzvVcX",
+            "threshold": 100000,
+            "rank": 8,
+            "label": "100K",
+            "image": "m1-100k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/calypso_ba_m1-100k_1767542534902.png",
+            "achievedAt": 1767542533660
+          }
+        ],
+        "spent": [
+          {
+            "id": "UBNY0b7TdiEUESHt78su",
+            "threshold": 800000,
+            "rank": 13,
+            "label": "800k",
+            "image": "spent-template.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/calypso_ba_spent-800k_1780081959692.png",
+            "achievedAt": 1780081958236
+          },
+          {
+            "id": "2AKyMULtx7shSKWHvkoz",
+            "threshold": 400000,
+            "rank": 20,
+            "label": "400k",
+            "image": "spent-template.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/calypso_ba_spent-400k_1777470781783.png",
+            "achievedAt": 1777470780579
+          },
+          {
+            "id": "kJHc45kwd75UI5FEoZf0",
+            "threshold": 200000,
+            "rank": 10,
+            "label": "200k",
+            "image": "spent-template.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/calypso_ba_spent-200k_1770552755265.png",
+            "achievedAt": 1770552754086
+          }
+        ]
+      },
+      "wolfmaron999": {
+        "earned": [
+          {
+            "id": "ioEb0NIWAPGDKdXXdLxd",
+            "threshold": 1000000,
+            "rank": 2,
+            "label": "1M",
+            "image": "m7-1m.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/wolfmaron999_m7-1m_1773760445270.png",
+            "achievedAt": 1773760444299
+          },
+          {
+            "id": "Q6zSotO1i2cV20lVXcWc",
+            "threshold": 750000,
+            "rank": 3,
+            "label": "750K",
+            "image": "m6-750k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/wolfmaron999_m6-750k_1773335537793.png",
+            "achievedAt": 1773335536749
+          },
+          {
+            "id": "uovi1aYB9D4mcuyuHn9t",
+            "threshold": 500000,
+            "rank": 3,
+            "label": "500K",
+            "image": "m5-500k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/wolfmaron999_m5-500k_1771339000784.png",
+            "achievedAt": 1771338999162
+          },
+          {
+            "id": "lhDUwKI5iPEonWsC2pvV",
+            "threshold": 400000,
+            "rank": 3,
+            "label": "400K",
+            "image": "m4-400k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/wolfmaron999_m4-400k_1770371857992.png",
+            "achievedAt": 1770371856649
+          },
+          {
+            "id": "12IRPV2qnkAzTY9pk1Un",
+            "threshold": 300000,
+            "rank": 4,
+            "label": "300K",
+            "image": "m3-300k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/wolfmaron999_m3-300k_1769520190295.png",
+            "achievedAt": 1769520188949
+          },
+          {
+            "id": "r3PXXqgfDup71TLE22rU",
+            "threshold": 200000,
+            "rank": 4,
+            "label": "200K",
+            "image": "m2-200k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/wolfmaron999_m2-200k_1768706129380.png",
+            "achievedAt": 1768706127978
+          },
+          {
+            "id": "QvFPKnDga9FJRin8b9AM",
+            "threshold": 100000,
+            "rank": 9,
+            "label": "100K",
+            "image": "m1-100k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/wolfmaron999_m1-100k_1767621105874.png",
+            "achievedAt": 1767621104637
+          }
+        ],
+        "spent": [
+          {
+            "id": "46nnePXTKyGNrAg1S9Ei",
+            "threshold": 800000,
+            "rank": 19,
+            "label": "800k",
+            "image": "spent-template.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/wolfmaron999_spent-800k_1786556147692.png",
+            "achievedAt": 1786556145952
+          },
+          {
+            "id": "rmt1xcO5MPJd5tprUm8T",
+            "threshold": 400000,
+            "rank": 31,
+            "label": "400k",
+            "image": "spent-template.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/wolfmaron999_spent-400k_1785431388260.png",
+            "achievedAt": 1785431386853
+          },
+          {
+            "id": "ACUjyaAF5k4XhOrUmpuK",
+            "threshold": 200000,
+            "rank": 42,
+            "label": "200k",
+            "image": "spent-template.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/wolfmaron999_spent-200k_1785145707165.png",
+            "achievedAt": 1785145705865
+          }
+        ]
+      },
+      "cerebralx1": {
+        "earned": [
+          {
+            "id": "yfHbc3ipE1HwnqH21Yu9",
+            "threshold": 2000000,
+            "rank": 16,
+            "label": "2M",
+            "image": "m8-2m.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/cerebralx1_m8-2m_1793548340933.png",
+            "achievedAt": 1793548339767
+          },
+          {
+            "id": "tM0kX2AzqDuJ1edovDLl",
+            "threshold": 1000000,
+            "rank": 14,
+            "label": "1M",
+            "image": "m7-1m.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/cerebralx1_m7-1m_1779909893031.png",
+            "achievedAt": 1779909891313
+          },
+          {
+            "id": "aVHrXbW7fABo9hvOT9oD",
+            "threshold": 750000,
+            "rank": 14,
+            "label": "750K",
+            "image": "m6-750k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/cerebralx1_m6-750k_1776417604156.png",
+            "achievedAt": 1776417603131
+          },
+          {
+            "id": "7jZmePrVyKSSRhIXgbNB",
+            "threshold": 500000,
+            "rank": 14,
+            "label": "500K",
+            "image": "m5-500k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/cerebralx1_m5-500k_1774386256203.png",
+            "achievedAt": 1774386255095
+          },
+          {
+            "id": "VE4CTRtN39KfVEAuJ2XV",
+            "threshold": 400000,
+            "rank": 20,
+            "label": "400K",
+            "image": "m4-400k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/cerebralx1_m4-400k_1774297945744.png",
+            "achievedAt": 1774297944630
+          },
+          {
+            "id": "5XVH8Ddu1O8ZSIlbUgPd",
+            "threshold": 300000,
+            "rank": 17,
+            "label": "300K",
+            "image": "m3-300k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/cerebralx1_m3-300k_1772406467084.png",
+            "achievedAt": 1772406466111
+          },
+          {
+            "id": "E2RSsoHvyvO3ROFjw4Hc",
+            "threshold": 200000,
+            "rank": 18,
+            "label": "200K",
+            "image": "m2-200k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/cerebralx1_m2-200k_1770815971236.png",
+            "achievedAt": 1770815970534
+          },
+          {
+            "id": "W26qX2y8R5HViuzsGsks",
+            "threshold": 100000,
+            "rank": 10,
+            "label": "100K",
+            "image": "m1-100k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/cerebralx1_m1-100k_1767809969739.png",
+            "achievedAt": 1767809968718
+          }
+        ],
+        "spent": [
+          {
+            "id": "8e0m0Dc6QrZ8NFl69esC",
+            "threshold": 1600000,
+            "rank": 11,
+            "label": "1600k",
+            "image": "spent-template.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/cerebralx1_spent-1600k_1789823355062.png",
+            "achievedAt": 1789823353567
+          },
+          {
+            "id": "A1yjw4qjhzYSKPPG4R6f",
+            "threshold": 800000,
+            "rank": 14,
+            "label": "800k",
+            "image": "spent-template.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/cerebralx1_spent-800k_1781207199561.png",
+            "achievedAt": 1781207198300
+          },
+          {
+            "id": "w3uev3xgA18ub7B5ppJV",
+            "threshold": 400000,
+            "rank": 13,
+            "label": "400k",
+            "image": "spent-template.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/cerebralx1_spent-400k_1774727729849.png",
+            "achievedAt": 1774727728404
+          },
+          {
+            "id": "pv0nSEbIPGBxUzrHapYe",
+            "threshold": 200000,
+            "rank": 25,
+            "label": "200k",
+            "image": "spent-template.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/cerebralx1_spent-200k_1774386143187.png",
+            "achievedAt": 1774386141629
+          }
+        ]
+      },
+      "slay_da_b": {
+        "earned": [
+          {
+            "id": "snT79kaSLcdFjXD6IZ6d",
+            "threshold": 2000000,
+            "rank": 11,
+            "label": "2M",
+            "image": "m8-2m.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/slay_da_b_m8-2m_1791115993883.png",
+            "achievedAt": 1791115992626
+          },
+          {
+            "id": "R4WpIwyicqykogmM86Vf",
+            "threshold": 1000000,
+            "rank": 9,
+            "label": "1M",
+            "image": "m7-1m.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/slay_da_b_m7-1m_1777949485292.png",
+            "achievedAt": 1777949484071
+          },
+          {
+            "id": "YojHOqwitsapkE4qKPg1",
+            "threshold": 750000,
+            "rank": 10,
+            "label": "750K",
+            "image": "m6-750k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/slay_da_b_m6-750k_1775229624417.png",
+            "achievedAt": 1775229623201
+          },
+          {
+            "id": "YnVuWKvqkYCceav4SypT",
+            "threshold": 500000,
+            "rank": 9,
+            "label": "500K",
+            "image": "m5-500k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/slay_da_b_m5-500k_1772537174072.png",
+            "achievedAt": 1772537173229
+          },
+          {
+            "id": "tBNRoROqubasc0DYJMjO",
+            "threshold": 400000,
+            "rank": 8,
+            "label": "400K",
+            "image": "m4-400k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/slay_da_b_m4-400k_1771473581984.png",
+            "achievedAt": 1771473581029
+          },
+          {
+            "id": "5TErxzE85MSGPlyGMYO4",
+            "threshold": 300000,
+            "rank": 6,
+            "label": "300K",
+            "image": "m3-300k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/slay_da_b_m3-300k_1770287132576.png",
+            "achievedAt": 1770287131589
+          },
+          {
+            "id": "GElW99FDA8IntkMmmaEj",
+            "threshold": 200000,
+            "rank": 6,
+            "label": "200K",
+            "image": "m2-200k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/slay_da_b_m2-200k_1769057012745.png",
+            "achievedAt": 1769057011679
+          },
+          {
+            "id": "UCzxAIUOIuGatOYXaLcC",
+            "threshold": 100000,
+            "rank": 11,
+            "label": "100K",
+            "image": "m1-100k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/slay_da_b_m1-100k_1767851149132.png",
+            "achievedAt": 1767851148173
+          }
+        ],
+        "spent": [
+          {
+            "id": "native_spending_1600000",
+            "threshold": 1600000,
+            "rank": 16,
+            "label": "1600k",
+            "image": "spent-template.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/slay_da_b_spent-1600k_1796357226639.png",
+            "achievedAt": 1796357225184
+          },
+          {
+            "id": "1fSeyz3TDTFLlWDBnuSJ",
+            "threshold": 800000,
+            "rank": 6,
+            "label": "800k",
+            "image": "spent-template.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/slay_da_b_spent-800k_1776358624766.png",
+            "achievedAt": 1776358623339
+          },
+          {
+            "id": "g240fVC8gvQXnnVBHxB0",
+            "threshold": 400000,
+            "rank": 4,
+            "label": "400k",
+            "image": "spent-template.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/slay_da_b_spent-400k_1772021638291.png",
+            "achievedAt": 1772021636917
+          },
+          {
+            "id": "0X8fGARuI3fZIJB1TaJn",
+            "threshold": 200000,
+            "rank": 4,
+            "label": "200k",
+            "image": "spent-template.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/slay_da_b_spent-200k_1769493036362.png",
+            "achievedAt": 1769493034788
+          }
+        ]
+      },
+      "valase": {
+        "earned": [
+          {
+            "id": "FM8a0Q4NpUSoqLuEKEsR",
+            "threshold": 2000000,
+            "rank": 8,
+            "label": "2M",
+            "image": "m8-2m.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/valase_m8-2m_1788422583419.png",
+            "achievedAt": 1788422581834
+          },
+          {
+            "id": "8DIjbDGKBZoCrcOjfLne",
+            "threshold": 1000000,
+            "rank": 4,
+            "label": "1M",
+            "image": "m7-1m.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/valase_m7-1m_1774801147191.png",
+            "achievedAt": 1774801146366
+          },
+          {
+            "id": "g7a54IZz8wvVod8ug1nS",
+            "threshold": 750000,
+            "rank": 5,
+            "label": "750K",
+            "image": "m6-750k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/valase_m6-750k_1773967421925.png",
+            "achievedAt": 1773967420718
+          },
+          {
+            "id": "6JHjJhqqoYe12YDhWwRi",
+            "threshold": 500000,
+            "rank": 8,
+            "label": "500K",
+            "image": "m5-500k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/valase_m5-500k_1772512482566.png",
+            "achievedAt": 1772512481560
+          },
+          {
+            "id": "hN4zisKLDbVNYVsTMRKi",
+            "threshold": 400000,
+            "rank": 9,
+            "label": "400K",
+            "image": "m4-400k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/valase_m4-400k_1771758626380.png",
+            "achievedAt": 1771758625279
+          },
+          {
+            "id": "YfMrZCUPBBMgNsl0Lygx",
+            "threshold": 300000,
+            "rank": 10,
+            "label": "300K",
+            "image": "m3-300k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/valase_m3-300k_1770753655016.png",
+            "achievedAt": 1770753653736
+          },
+          {
+            "id": "TW9tiudusn4yxrPwfpTP",
+            "threshold": 200000,
+            "rank": 10,
+            "label": "200K",
+            "image": "m2-200k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/valase_m2-200k_1769298354274.png",
+            "achievedAt": 1769298353168
+          },
+          {
+            "id": "90vTJyVBdXdtDtu5k1cc",
+            "threshold": 100000,
+            "rank": 12,
+            "label": "100K",
+            "image": "m1-100k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/valase_m1-100k_1768072569872.png",
+            "achievedAt": 1768072568457
+          }
+        ],
+        "spent": [
+          {
+            "id": "ZFn6LdA4V06gValYLtiL",
+            "threshold": 1600000,
+            "rank": 8,
+            "label": "1600k",
+            "image": "spent-template.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/valase_spent-1600k_1787753901473.png",
+            "achievedAt": 1787753899949
+          },
+          {
+            "id": "Iy2yTzZlbGn8GzyP5Pnp",
+            "threshold": 800000,
+            "rank": 12,
+            "label": "800k",
+            "image": "spent-template.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/valase_spent-800k_1779713183257.png",
+            "achievedAt": 1779713182118
+          },
+          {
+            "id": "NPSBnU3iraVeu1U1u16q",
+            "threshold": 400000,
+            "rank": 25,
+            "label": "400k",
+            "image": "spent-template.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/valase_spent-400k_1779406197988.png",
+            "achievedAt": 1779406196659
+          },
+          {
+            "id": "fmUaPLHfeldliiUkP7Sw",
+            "threshold": 200000,
+            "rank": 20,
+            "label": "200k",
+            "image": "spent-template.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/valase_spent-200k_1774101525731.png",
+            "achievedAt": 1774101524257
+          }
+        ]
+      },
+      "johnic1983": {
+        "earned": [
+          {
+            "id": "rqu4aQ4D39A4UODS6DbV",
+            "threshold": 100000,
+            "rank": 13,
+            "label": "100K",
+            "image": "m1-100k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/johnic1983_m1-100k_1768087923055.png",
+            "achievedAt": 1768087921929
+          }
+        ],
+        "spent": []
+      },
+      "johnnymnemonics": {
+        "earned": [
+          {
+            "id": "Ao8vO6Zd9ENakRtw0vJK",
+            "threshold": 1000000,
+            "rank": 22,
+            "label": "1M",
+            "image": "m7-1m.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/johnnymnemonics_m7-1m_1787762731572.png",
+            "achievedAt": 1787762729824
+          },
+          {
+            "id": "kFGDfi9mwizyd6zNquT6",
+            "threshold": 750000,
+            "rank": 19,
+            "label": "750K",
+            "image": "m6-750k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/johnnymnemonics_m6-750k_1780700301675.png",
+            "achievedAt": 1780700300390
+          },
+          {
+            "id": "5lEeqJMNaikp3IHIUcH1",
+            "threshold": 500000,
+            "rank": 21,
+            "label": "500K",
+            "image": "m5-500k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/johnnymnemonics_m5-500k_1775439812022.png",
+            "achievedAt": 1775439810875
+          },
+          {
+            "id": "nlkyAEFyZgrD6AmQFxEY",
+            "threshold": 400000,
+            "rank": 18,
+            "label": "400K",
+            "image": "m4-400k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/johnnymnemonics_m4-400k_1773756368600.png",
+            "achievedAt": 1773756366997
+          },
+          {
+            "id": "kW8RpxARZ4rBPZ4B950u",
+            "threshold": 300000,
+            "rank": 16,
+            "label": "300K",
+            "image": "m3-300k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/johnnymnemonics_m3-300k_1772215826643.png",
+            "achievedAt": 1772215825460
+          },
+          {
+            "id": "WGvwZ6O4sU6MgRkZYsi7",
+            "threshold": 200000,
+            "rank": 9,
+            "label": "200K",
+            "image": "m2-200k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/johnnymnemonics_m2-200k_1769232960351.png",
+            "achievedAt": 1769232959366
+          },
+          {
+            "id": "7tB09U8nAhDnnh2gaGYT",
+            "threshold": 100000,
+            "rank": 14,
+            "label": "100K",
+            "image": "m1-100k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/johnnymnemonics_m1-100k_1768318319847.png",
+            "achievedAt": 1768318318605
+          }
+        ],
+        "spent": [
+          {
+            "id": "l5kvH0z5BDTcivpyezFj",
+            "threshold": 400000,
+            "rank": 34,
+            "label": "400k",
+            "image": "spent-template.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/johnnymnemonics_spent-400k_1789666551761.png",
+            "achievedAt": 1789666544164
+          },
+          {
+            "id": "cbTvBOYAC1E1BAlNjxFE",
+            "threshold": 200000,
+            "rank": 45,
+            "label": "200k",
+            "image": "spent-template.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/johnnymnemonics_spent-200k_1789666545944.png",
+            "achievedAt": 1789666543668
           }
         ]
       },
@@ -9305,213 +9859,383 @@
           }
         ]
       },
-      "slay_da_b": {
+      "smogracing": {
         "earned": [
           {
-            "id": "snT79kaSLcdFjXD6IZ6d",
-            "threshold": 2000000,
-            "rank": 11,
-            "label": "2M",
-            "image": "m8-2m.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/slay_da_b_m8-2m_1791115993883.png",
-            "achievedAt": 1791115992626
-          },
-          {
-            "id": "R4WpIwyicqykogmM86Vf",
-            "threshold": 1000000,
-            "rank": 9,
-            "label": "1M",
-            "image": "m7-1m.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/slay_da_b_m7-1m_1777949485292.png",
-            "achievedAt": 1777949484071
-          },
-          {
-            "id": "YojHOqwitsapkE4qKPg1",
+            "id": "v4Xl6T7TxZTUuBsU6pOc",
             "threshold": 750000,
-            "rank": 10,
+            "rank": 21,
             "label": "750K",
             "image": "m6-750k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/slay_da_b_m6-750k_1775229624417.png",
-            "achievedAt": 1775229623201
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/smogracing_m6-750k_1781180466221.png",
+            "achievedAt": 1781180464961
           },
           {
-            "id": "YnVuWKvqkYCceav4SypT",
+            "id": "wrmCrw3iXvEFNAjf1fqj",
             "threshold": 500000,
-            "rank": 9,
+            "rank": 17,
             "label": "500K",
             "image": "m5-500k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/slay_da_b_m5-500k_1772537174072.png",
-            "achievedAt": 1772537173229
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/smogracing_m5-500k_1774693339190.png",
+            "achievedAt": 1774693338105
           },
           {
-            "id": "tBNRoROqubasc0DYJMjO",
+            "id": "0Cg1ppc8V7lnw2k4kRz9",
             "threshold": 400000,
-            "rank": 8,
+            "rank": 17,
             "label": "400K",
             "image": "m4-400k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/slay_da_b_m4-400k_1771473581984.png",
-            "achievedAt": 1771473581029
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/smogracing_m4-400k_1773637107170.png",
+            "achievedAt": 1773637106223
           },
           {
-            "id": "5TErxzE85MSGPlyGMYO4",
+            "id": "YI5E4aJvgb3wIflFfkuf",
             "threshold": 300000,
-            "rank": 6,
+            "rank": 21,
             "label": "300K",
             "image": "m3-300k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/slay_da_b_m3-300k_1770287132576.png",
-            "achievedAt": 1770287131589
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/smogracing_m3-300k_1772841696426.png",
+            "achievedAt": 1772841695429
           },
           {
-            "id": "GElW99FDA8IntkMmmaEj",
+            "id": "X0dUjpw5k36tLZ3wAkIP",
             "threshold": 200000,
-            "rank": 6,
+            "rank": 19,
             "label": "200K",
             "image": "m2-200k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/slay_da_b_m2-200k_1769057012745.png",
-            "achievedAt": 1769057011679
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/smogracing_m2-200k_1770836928040.png",
+            "achievedAt": 1770836927119
           },
           {
-            "id": "UCzxAIUOIuGatOYXaLcC",
+            "id": "3QIF02UtD4Ty8SFscLP2",
             "threshold": 100000,
-            "rank": 11,
+            "rank": 17,
             "label": "100K",
             "image": "m1-100k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/slay_da_b_m1-100k_1767851149132.png",
-            "achievedAt": 1767851148173
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/smogracing_m1-100k_1769116317393.png",
+            "achievedAt": 1769116316548
           }
         ],
         "spent": [
           {
-            "id": "native_spending_1600000",
-            "threshold": 1600000,
-            "rank": 16,
-            "label": "1600k",
-            "image": "spent-template.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/slay_da_b_spent-1600k_1796357226639.png",
-            "achievedAt": 1796357225184
-          },
-          {
-            "id": "1fSeyz3TDTFLlWDBnuSJ",
-            "threshold": 800000,
-            "rank": 6,
-            "label": "800k",
-            "image": "spent-template.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/slay_da_b_spent-800k_1776358624766.png",
-            "achievedAt": 1776358623339
-          },
-          {
-            "id": "g240fVC8gvQXnnVBHxB0",
+            "id": "k8XgPsI3rHguzkZJO6Bw",
             "threshold": 400000,
-            "rank": 4,
+            "rank": 14,
             "label": "400k",
             "image": "spent-template.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/slay_da_b_spent-400k_1772021638291.png",
-            "achievedAt": 1772021636917
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/smogracing_spent-400k_1775249638890.png",
+            "achievedAt": 1775249637697
           },
           {
-            "id": "0X8fGARuI3fZIJB1TaJn",
+            "id": "AMVufCNmGCfsiT8OTKRL",
             "threshold": 200000,
-            "rank": 4,
+            "rank": 11,
             "label": "200k",
             "image": "spent-template.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/slay_da_b_spent-200k_1769493036362.png",
-            "achievedAt": 1769493034788
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/smogracing_spent-200k_1770907341195.png",
+            "achievedAt": 1770907339478
           }
         ]
       },
-      "wolfmaron999": {
+      "ivanpetrov32": {
         "earned": [
           {
-            "id": "ioEb0NIWAPGDKdXXdLxd",
+            "id": "z6sw7mmuls0WM5fRd6nW",
+            "threshold": 3000000,
+            "rank": 7,
+            "label": "3M",
+            "image": "m9-3m.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/ivanpetrov32_m9-3m_1796310262586.png",
+            "achievedAt": 1796310261262
+          },
+          {
+            "id": "SIoSruRNu4x8TN9z3iqb",
+            "threshold": 2000000,
+            "rank": 7,
+            "label": "2M",
+            "image": "m8-2m.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/ivanpetrov32_m8-2m_1787636210312.png",
+            "achievedAt": 1787636209063
+          },
+          {
+            "id": "la1DMtRpDfhjPa49cNjV",
             "threshold": 1000000,
-            "rank": 2,
+            "rank": 5,
             "label": "1M",
             "image": "m7-1m.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/wolfmaron999_m7-1m_1773760445270.png",
-            "achievedAt": 1773760444299
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/ivanpetrov32_m7-1m_1775764332582.png",
+            "achievedAt": 1775764331511
           },
           {
-            "id": "Q6zSotO1i2cV20lVXcWc",
+            "id": "vnzCgRf3h0FlafyksOJU",
             "threshold": 750000,
-            "rank": 3,
+            "rank": 4,
             "label": "750K",
             "image": "m6-750k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/wolfmaron999_m6-750k_1773335537793.png",
-            "achievedAt": 1773335536749
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/ivanpetrov32_m6-750k_1773776599306.png",
+            "achievedAt": 1773776598162
           },
           {
-            "id": "uovi1aYB9D4mcuyuHn9t",
+            "id": "zwM8zafUiQOPXOZY2u3X",
             "threshold": 500000,
-            "rank": 3,
+            "rank": 6,
             "label": "500K",
             "image": "m5-500k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/wolfmaron999_m5-500k_1771339000784.png",
-            "achievedAt": 1771338999162
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/ivanpetrov32_m5-500k_1772023739800.png",
+            "achievedAt": 1772023738930
           },
           {
-            "id": "lhDUwKI5iPEonWsC2pvV",
+            "id": "6Bn8gT8fykYMZkiWG7bJ",
             "threshold": 400000,
-            "rank": 3,
+            "rank": 7,
             "label": "400K",
             "image": "m4-400k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/wolfmaron999_m4-400k_1770371857992.png",
-            "achievedAt": 1770371856649
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/ivanpetrov32_m4-400k_1771245335094.png",
+            "achievedAt": 1771245334280
           },
           {
-            "id": "12IRPV2qnkAzTY9pk1Un",
+            "id": "5qCBzAKIafDG634UolZY",
             "threshold": 300000,
-            "rank": 4,
+            "rank": 9,
             "label": "300K",
             "image": "m3-300k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/wolfmaron999_m3-300k_1769520190295.png",
-            "achievedAt": 1769520188949
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/ivanpetrov32_m3-300k_1770538730880.png",
+            "achievedAt": 1770538730018
           },
           {
-            "id": "r3PXXqgfDup71TLE22rU",
+            "id": "ZTfwOKINsLWQ3SBr1cbl",
             "threshold": 200000,
-            "rank": 4,
+            "rank": 12,
             "label": "200K",
             "image": "m2-200k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/wolfmaron999_m2-200k_1768706129380.png",
-            "achievedAt": 1768706127978
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/ivanpetrov32_m2-200k_1770046111508.png",
+            "achievedAt": 1770046110225
           },
           {
-            "id": "QvFPKnDga9FJRin8b9AM",
+            "id": "mf73odyq8sGNWFfGyznV",
             "threshold": 100000,
-            "rank": 9,
+            "rank": 18,
             "label": "100K",
             "image": "m1-100k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/wolfmaron999_m1-100k_1767621105874.png",
-            "achievedAt": 1767621104637
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/ivanpetrov32_m1-100k_1769164068354.png",
+            "achievedAt": 1769164067386
           }
         ],
         "spent": [
           {
-            "id": "46nnePXTKyGNrAg1S9Ei",
+            "id": "hxW0Dn0gY9zP38YefGji",
+            "threshold": 1600000,
+            "rank": 6,
+            "label": "1600k",
+            "image": "spent-template.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/ivanpetrov32_spent-1600k_1786165367874.png",
+            "achievedAt": 1786165366161
+          },
+          {
+            "id": "3UiVUzCu6jpYdug6rfUw",
             "threshold": 800000,
-            "rank": 19,
+            "rank": 4,
             "label": "800k",
             "image": "spent-template.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/wolfmaron999_spent-800k_1786556147692.png",
-            "achievedAt": 1786556145952
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/ivanpetrov32_spent-800k_1775720622959.png",
+            "achievedAt": 1775720621731
           },
           {
-            "id": "rmt1xcO5MPJd5tprUm8T",
+            "id": "6xKKZYd8kE5LP9dkO6PO",
             "threshold": 400000,
-            "rank": 31,
+            "rank": 3,
             "label": "400k",
             "image": "spent-template.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/wolfmaron999_spent-400k_1785431388260.png",
-            "achievedAt": 1785431386853
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/ivanpetrov32_spent-400k_1771749467168.png",
+            "achievedAt": 1771749465931
           },
           {
-            "id": "ACUjyaAF5k4XhOrUmpuK",
+            "id": "wAJQlkMTsnJkzmUT2lLt",
             "threshold": 200000,
-            "rank": 42,
+            "rank": 8,
             "label": "200k",
             "image": "spent-template.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/wolfmaron999_spent-200k_1785145707165.png",
-            "achievedAt": 1785145705865
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/ivanpetrov32_spent-200k_1770324674474.png",
+            "achievedAt": 1770324672969
+          }
+        ]
+      },
+      "ekymu52": {
+        "earned": [
+          {
+            "id": "9GSaXwuRMUZfkaxspieA",
+            "threshold": 100000,
+            "rank": 19,
+            "label": "100K",
+            "image": "m1-100k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/ekymu52_m1-100k_1769446903921.png",
+            "achievedAt": 1769446902922
+          }
+        ],
+        "spent": []
+      },
+      "cliffelee": {
+        "earned": [
+          {
+            "id": "1npnFCBmN8pj6jF8dp0l",
+            "threshold": 500000,
+            "rank": 22,
+            "label": "500K",
+            "image": "m5-500k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/cliffelee_m5-500k_1777089836514.png",
+            "achievedAt": 1777089835273
+          },
+          {
+            "id": "IGam545AUrDf38NBjIdD",
+            "threshold": 400000,
+            "rank": 22,
+            "label": "400K",
+            "image": "m4-400k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/cliffelee_m4-400k_1775087958149.png",
+            "achievedAt": 1775087957237
+          },
+          {
+            "id": "qQVJNoBbyEVdC0LCiQNz",
+            "threshold": 300000,
+            "rank": 25,
+            "label": "300K",
+            "image": "m3-300k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/cliffelee_m3-300k_1773876794779.png",
+            "achievedAt": 1773876793669
+          },
+          {
+            "id": "XujUHNHYMsjhm9lrlF00",
+            "threshold": 200000,
+            "rank": 21,
+            "label": "200K",
+            "image": "m2-200k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/cliffelee_m2-200k_1771382129819.png",
+            "achievedAt": 1771382128720
+          },
+          {
+            "id": "kcUOyYGOhwvHQWuHDGYY",
+            "threshold": 100000,
+            "rank": 20,
+            "label": "100K",
+            "image": "m1-100k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/cliffelee_m1-100k_1769448253221.png",
+            "achievedAt": 1769448252352
+          }
+        ],
+        "spent": [
+          {
+            "id": "AZSi3NWNbbHWcVeFXENf",
+            "threshold": 400000,
+            "rank": 18,
+            "label": "400k",
+            "image": "spent-template.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/cliffelee_spent-400k_1776511139500.png",
+            "achievedAt": 1776511138562
+          },
+          {
+            "id": "Mh7RRxqEQdQyjDQyh9Kw",
+            "threshold": 200000,
+            "rank": 23,
+            "label": "200k",
+            "image": "spent-template.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/cliffelee_spent-200k_1774269354178.png",
+            "achievedAt": 1774269352953
+          }
+        ]
+      },
+      "yurigiu": {
+        "earned": [
+          {
+            "id": "rDPWvnELKFss2brrpUAl",
+            "threshold": 1000000,
+            "rank": 18,
+            "label": "1M",
+            "image": "m7-1m.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/yurigiu_m7-1m_1785071206926.png",
+            "achievedAt": 1785071205647
+          },
+          {
+            "id": "CLwryr2qVkAzKZpzUYOI",
+            "threshold": 750000,
+            "rank": 16,
+            "label": "750K",
+            "image": "m6-750k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/yurigiu_m6-750k_1777559248263.png",
+            "achievedAt": 1777559247285
+          },
+          {
+            "id": "nlqXu2lTxEXkJJrlg70P",
+            "threshold": 500000,
+            "rank": 12,
+            "label": "500K",
+            "image": "m5-500k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/yurigiu_m5-500k_1773234416469.png",
+            "achievedAt": 1773234415447
+          },
+          {
+            "id": "oQmNU4w2jabhesJGOLgu",
+            "threshold": 400000,
+            "rank": 12,
+            "label": "400K",
+            "image": "m4-400k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/yurigiu_m4-400k_1772534857356.png",
+            "achievedAt": 1772534852095
+          },
+          {
+            "id": "5FqOZyPKgBItDzfprNV5",
+            "threshold": 300000,
+            "rank": 19,
+            "label": "300K",
+            "image": "m3-300k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/yurigiu_m3-300k_1772534853184.png",
+            "achievedAt": 1772534851688
+          },
+          {
+            "id": "oWgnrh4qNQUvvMnEu1UX",
+            "threshold": 200000,
+            "rank": 25,
+            "label": "200K",
+            "image": "m2-200k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/yurigiu_m2-200k_1772114070610.png",
+            "achievedAt": 1772114069757
+          },
+          {
+            "id": "ZRo3Vhepab5X9nuwmhHN",
+            "threshold": 100000,
+            "rank": 21,
+            "label": "100K",
+            "image": "m1-100k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/yurigiu_m1-100k_1769719086542.png",
+            "achievedAt": 1769719085348
+          }
+        ],
+        "spent": [
+          {
+            "id": "ptx3oboOTZN4yrfoTxTm",
+            "threshold": 800000,
+            "rank": 23,
+            "label": "800k",
+            "image": "spent-template.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/yurigiu_spent-800k_1788114115058.png",
+            "achievedAt": 1788114113685
+          },
+          {
+            "id": "HwSMy1Sg8S8bkydLltqh",
+            "threshold": 400000,
+            "rank": 16,
+            "label": "400k",
+            "image": "spent-template.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/yurigiu_spent-400k_1775722786623.png",
+            "achievedAt": 1775722785487
+          },
+          {
+            "id": "wMZQh4Setisym6f6FFCt",
+            "threshold": 200000,
+            "rank": 26,
+            "label": "200k",
+            "image": "spent-template.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/yurigiu_spent-200k_1775466455771.png",
+            "achievedAt": 1775466454681
           }
         ]
       },
@@ -9647,144 +10371,6 @@
           }
         ]
       },
-      "skillfielder": {
-        "earned": [
-          {
-            "id": "GMIvnHBsnQXDkUFN2wgg",
-            "threshold": 300000,
-            "rank": 8,
-            "label": "300K",
-            "image": "m3-300k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/skillfielder_m3-300k_1770502252991.png",
-            "achievedAt": 1770502247693
-          },
-          {
-            "id": "q1xFWF0EsiljwMyDPoXm",
-            "threshold": 200000,
-            "rank": 15,
-            "label": "200K",
-            "image": "m2-200k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/skillfielder_m2-200k_1770502249051.png",
-            "achievedAt": 1770502247351
-          },
-          {
-            "id": "54DhYbbTze2V1CAueX72",
-            "threshold": 100000,
-            "rank": 7,
-            "label": "100K",
-            "image": "m1-100k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/skillfielder_m1-100k_1767293166939.png",
-            "achievedAt": 1767293165821
-          }
-        ],
-        "spent": [
-          {
-            "id": "lOa3ZcYV2PJz4NqdSZWm",
-            "threshold": 200000,
-            "rank": 33,
-            "label": "200k",
-            "image": "spent-template.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/skillfielder_spent-200k_1778853323288.png",
-            "achievedAt": 1778853321975
-          }
-        ]
-      },
-      "calypso_ba": {
-        "earned": [
-          {
-            "id": "2xUZlDVuO9PQXFhSq09b",
-            "threshold": 1000000,
-            "rank": 21,
-            "label": "1M",
-            "image": "m7-1m.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/calypso_ba_m7-1m_1786718081675.png",
-            "achievedAt": 1786718079928
-          },
-          {
-            "id": "oknfQEttSo56XyhDMPKS",
-            "threshold": 750000,
-            "rank": 18,
-            "label": "750K",
-            "image": "m6-750k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/calypso_ba_m6-750k_1778668838850.png",
-            "achievedAt": 1778668837602
-          },
-          {
-            "id": "5zMBvP8D3OpYOhQ0xR91",
-            "threshold": 500000,
-            "rank": 19,
-            "label": "500K",
-            "image": "m5-500k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/calypso_ba_m5-500k_1775117618370.png",
-            "achievedAt": 1775117617377
-          },
-          {
-            "id": "iy3qZmAyx1nBBb1dq7jh",
-            "threshold": 400000,
-            "rank": 14,
-            "label": "400K",
-            "image": "m4-400k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/calypso_ba_m4-400k_1772736159663.png",
-            "achievedAt": 1772736158655
-          },
-          {
-            "id": "2ODb2gWSbOh5NFN90WCj",
-            "threshold": 300000,
-            "rank": 12,
-            "label": "300K",
-            "image": "m3-300k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/calypso_ba_m3-300k_1770910038459.png",
-            "achievedAt": 1770910037484
-          },
-          {
-            "id": "cksaQMs41TEntargyNu1",
-            "threshold": 200000,
-            "rank": 5,
-            "label": "200K",
-            "image": "m2-200k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/calypso_ba_m2-200k_1768835533221.png",
-            "achievedAt": 1768835531598
-          },
-          {
-            "id": "iP7X5oqSLTSralGzvVcX",
-            "threshold": 100000,
-            "rank": 8,
-            "label": "100K",
-            "image": "m1-100k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/calypso_ba_m1-100k_1767542534902.png",
-            "achievedAt": 1767542533660
-          }
-        ],
-        "spent": [
-          {
-            "id": "UBNY0b7TdiEUESHt78su",
-            "threshold": 800000,
-            "rank": 13,
-            "label": "800k",
-            "image": "spent-template.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/calypso_ba_spent-800k_1780081959692.png",
-            "achievedAt": 1780081958236
-          },
-          {
-            "id": "2AKyMULtx7shSKWHvkoz",
-            "threshold": 400000,
-            "rank": 20,
-            "label": "400k",
-            "image": "spent-template.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/calypso_ba_spent-400k_1777470781783.png",
-            "achievedAt": 1777470780579
-          },
-          {
-            "id": "kJHc45kwd75UI5FEoZf0",
-            "threshold": 200000,
-            "rank": 10,
-            "label": "200k",
-            "image": "spent-template.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/calypso_ba_spent-200k_1770552755265.png",
-            "achievedAt": 1770552754086
-          }
-        ]
-      },
       "rzvlover": {
         "earned": [
           {
@@ -9869,120 +10455,6 @@
             "image": "spent-template.png",
             "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/rzvlover_spent-200k_1771929122641.png",
             "achievedAt": 1771929121176
-          }
-        ]
-      },
-      "valase": {
-        "earned": [
-          {
-            "id": "FM8a0Q4NpUSoqLuEKEsR",
-            "threshold": 2000000,
-            "rank": 8,
-            "label": "2M",
-            "image": "m8-2m.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/valase_m8-2m_1788422583419.png",
-            "achievedAt": 1788422581834
-          },
-          {
-            "id": "8DIjbDGKBZoCrcOjfLne",
-            "threshold": 1000000,
-            "rank": 4,
-            "label": "1M",
-            "image": "m7-1m.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/valase_m7-1m_1774801147191.png",
-            "achievedAt": 1774801146366
-          },
-          {
-            "id": "g7a54IZz8wvVod8ug1nS",
-            "threshold": 750000,
-            "rank": 5,
-            "label": "750K",
-            "image": "m6-750k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/valase_m6-750k_1773967421925.png",
-            "achievedAt": 1773967420718
-          },
-          {
-            "id": "6JHjJhqqoYe12YDhWwRi",
-            "threshold": 500000,
-            "rank": 8,
-            "label": "500K",
-            "image": "m5-500k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/valase_m5-500k_1772512482566.png",
-            "achievedAt": 1772512481560
-          },
-          {
-            "id": "hN4zisKLDbVNYVsTMRKi",
-            "threshold": 400000,
-            "rank": 9,
-            "label": "400K",
-            "image": "m4-400k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/valase_m4-400k_1771758626380.png",
-            "achievedAt": 1771758625279
-          },
-          {
-            "id": "YfMrZCUPBBMgNsl0Lygx",
-            "threshold": 300000,
-            "rank": 10,
-            "label": "300K",
-            "image": "m3-300k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/valase_m3-300k_1770753655016.png",
-            "achievedAt": 1770753653736
-          },
-          {
-            "id": "TW9tiudusn4yxrPwfpTP",
-            "threshold": 200000,
-            "rank": 10,
-            "label": "200K",
-            "image": "m2-200k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/valase_m2-200k_1769298354274.png",
-            "achievedAt": 1769298353168
-          },
-          {
-            "id": "90vTJyVBdXdtDtu5k1cc",
-            "threshold": 100000,
-            "rank": 12,
-            "label": "100K",
-            "image": "m1-100k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/valase_m1-100k_1768072569872.png",
-            "achievedAt": 1768072568457
-          }
-        ],
-        "spent": [
-          {
-            "id": "ZFn6LdA4V06gValYLtiL",
-            "threshold": 1600000,
-            "rank": 8,
-            "label": "1600k",
-            "image": "spent-template.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/valase_spent-1600k_1787753901473.png",
-            "achievedAt": 1787753899949
-          },
-          {
-            "id": "Iy2yTzZlbGn8GzyP5Pnp",
-            "threshold": 800000,
-            "rank": 12,
-            "label": "800k",
-            "image": "spent-template.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/valase_spent-800k_1779713183257.png",
-            "achievedAt": 1779713182118
-          },
-          {
-            "id": "NPSBnU3iraVeu1U1u16q",
-            "threshold": 400000,
-            "rank": 25,
-            "label": "400k",
-            "image": "spent-template.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/valase_spent-400k_1779406197988.png",
-            "achievedAt": 1779406196659
-          },
-          {
-            "id": "fmUaPLHfeldliiUkP7Sw",
-            "threshold": 200000,
-            "rank": 20,
-            "label": "200k",
-            "image": "spent-template.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/valase_spent-200k_1774101525731.png",
-            "achievedAt": 1774101524257
           }
         ]
       },
@@ -10077,198 +10549,6 @@
           }
         ],
         "spent": []
-      },
-      "cerebralx1": {
-        "earned": [
-          {
-            "id": "yfHbc3ipE1HwnqH21Yu9",
-            "threshold": 2000000,
-            "rank": 16,
-            "label": "2M",
-            "image": "m8-2m.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/cerebralx1_m8-2m_1793548340933.png",
-            "achievedAt": 1793548339767
-          },
-          {
-            "id": "tM0kX2AzqDuJ1edovDLl",
-            "threshold": 1000000,
-            "rank": 14,
-            "label": "1M",
-            "image": "m7-1m.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/cerebralx1_m7-1m_1779909893031.png",
-            "achievedAt": 1779909891313
-          },
-          {
-            "id": "aVHrXbW7fABo9hvOT9oD",
-            "threshold": 750000,
-            "rank": 14,
-            "label": "750K",
-            "image": "m6-750k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/cerebralx1_m6-750k_1776417604156.png",
-            "achievedAt": 1776417603131
-          },
-          {
-            "id": "7jZmePrVyKSSRhIXgbNB",
-            "threshold": 500000,
-            "rank": 14,
-            "label": "500K",
-            "image": "m5-500k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/cerebralx1_m5-500k_1774386256203.png",
-            "achievedAt": 1774386255095
-          },
-          {
-            "id": "VE4CTRtN39KfVEAuJ2XV",
-            "threshold": 400000,
-            "rank": 20,
-            "label": "400K",
-            "image": "m4-400k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/cerebralx1_m4-400k_1774297945744.png",
-            "achievedAt": 1774297944630
-          },
-          {
-            "id": "5XVH8Ddu1O8ZSIlbUgPd",
-            "threshold": 300000,
-            "rank": 17,
-            "label": "300K",
-            "image": "m3-300k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/cerebralx1_m3-300k_1772406467084.png",
-            "achievedAt": 1772406466111
-          },
-          {
-            "id": "E2RSsoHvyvO3ROFjw4Hc",
-            "threshold": 200000,
-            "rank": 18,
-            "label": "200K",
-            "image": "m2-200k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/cerebralx1_m2-200k_1770815971236.png",
-            "achievedAt": 1770815970534
-          },
-          {
-            "id": "W26qX2y8R5HViuzsGsks",
-            "threshold": 100000,
-            "rank": 10,
-            "label": "100K",
-            "image": "m1-100k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/cerebralx1_m1-100k_1767809969739.png",
-            "achievedAt": 1767809968718
-          }
-        ],
-        "spent": [
-          {
-            "id": "8e0m0Dc6QrZ8NFl69esC",
-            "threshold": 1600000,
-            "rank": 11,
-            "label": "1600k",
-            "image": "spent-template.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/cerebralx1_spent-1600k_1789823355062.png",
-            "achievedAt": 1789823353567
-          },
-          {
-            "id": "A1yjw4qjhzYSKPPG4R6f",
-            "threshold": 800000,
-            "rank": 14,
-            "label": "800k",
-            "image": "spent-template.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/cerebralx1_spent-800k_1781207199561.png",
-            "achievedAt": 1781207198300
-          },
-          {
-            "id": "w3uev3xgA18ub7B5ppJV",
-            "threshold": 400000,
-            "rank": 13,
-            "label": "400k",
-            "image": "spent-template.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/cerebralx1_spent-400k_1774727729849.png",
-            "achievedAt": 1774727728404
-          },
-          {
-            "id": "pv0nSEbIPGBxUzrHapYe",
-            "threshold": 200000,
-            "rank": 25,
-            "label": "200k",
-            "image": "spent-template.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/cerebralx1_spent-200k_1774386143187.png",
-            "achievedAt": 1774386141629
-          }
-        ]
-      },
-      "smogracing": {
-        "earned": [
-          {
-            "id": "v4Xl6T7TxZTUuBsU6pOc",
-            "threshold": 750000,
-            "rank": 21,
-            "label": "750K",
-            "image": "m6-750k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/smogracing_m6-750k_1781180466221.png",
-            "achievedAt": 1781180464961
-          },
-          {
-            "id": "wrmCrw3iXvEFNAjf1fqj",
-            "threshold": 500000,
-            "rank": 17,
-            "label": "500K",
-            "image": "m5-500k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/smogracing_m5-500k_1774693339190.png",
-            "achievedAt": 1774693338105
-          },
-          {
-            "id": "0Cg1ppc8V7lnw2k4kRz9",
-            "threshold": 400000,
-            "rank": 17,
-            "label": "400K",
-            "image": "m4-400k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/smogracing_m4-400k_1773637107170.png",
-            "achievedAt": 1773637106223
-          },
-          {
-            "id": "YI5E4aJvgb3wIflFfkuf",
-            "threshold": 300000,
-            "rank": 21,
-            "label": "300K",
-            "image": "m3-300k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/smogracing_m3-300k_1772841696426.png",
-            "achievedAt": 1772841695429
-          },
-          {
-            "id": "X0dUjpw5k36tLZ3wAkIP",
-            "threshold": 200000,
-            "rank": 19,
-            "label": "200K",
-            "image": "m2-200k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/smogracing_m2-200k_1770836928040.png",
-            "achievedAt": 1770836927119
-          },
-          {
-            "id": "3QIF02UtD4Ty8SFscLP2",
-            "threshold": 100000,
-            "rank": 17,
-            "label": "100K",
-            "image": "m1-100k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/smogracing_m1-100k_1769116317393.png",
-            "achievedAt": 1769116316548
-          }
-        ],
-        "spent": [
-          {
-            "id": "k8XgPsI3rHguzkZJO6Bw",
-            "threshold": 400000,
-            "rank": 14,
-            "label": "400k",
-            "image": "spent-template.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/smogracing_spent-400k_1775249638890.png",
-            "achievedAt": 1775249637697
-          },
-          {
-            "id": "AMVufCNmGCfsiT8OTKRL",
-            "threshold": 200000,
-            "rank": 11,
-            "label": "200k",
-            "image": "spent-template.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/smogracing_spent-200k_1770907341195.png",
-            "achievedAt": 1770907339478
-          }
-        ]
       },
       "pika_gamy": {
         "earned": [
@@ -10846,75 +11126,6 @@
           }
         ],
         "spent": []
-      },
-      "cliffelee": {
-        "earned": [
-          {
-            "id": "1npnFCBmN8pj6jF8dp0l",
-            "threshold": 500000,
-            "rank": 22,
-            "label": "500K",
-            "image": "m5-500k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/cliffelee_m5-500k_1777089836514.png",
-            "achievedAt": 1777089835273
-          },
-          {
-            "id": "IGam545AUrDf38NBjIdD",
-            "threshold": 400000,
-            "rank": 22,
-            "label": "400K",
-            "image": "m4-400k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/cliffelee_m4-400k_1775087958149.png",
-            "achievedAt": 1775087957237
-          },
-          {
-            "id": "qQVJNoBbyEVdC0LCiQNz",
-            "threshold": 300000,
-            "rank": 25,
-            "label": "300K",
-            "image": "m3-300k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/cliffelee_m3-300k_1773876794779.png",
-            "achievedAt": 1773876793669
-          },
-          {
-            "id": "XujUHNHYMsjhm9lrlF00",
-            "threshold": 200000,
-            "rank": 21,
-            "label": "200K",
-            "image": "m2-200k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/cliffelee_m2-200k_1771382129819.png",
-            "achievedAt": 1771382128720
-          },
-          {
-            "id": "kcUOyYGOhwvHQWuHDGYY",
-            "threshold": 100000,
-            "rank": 20,
-            "label": "100K",
-            "image": "m1-100k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/cliffelee_m1-100k_1769448253221.png",
-            "achievedAt": 1769448252352
-          }
-        ],
-        "spent": [
-          {
-            "id": "AZSi3NWNbbHWcVeFXENf",
-            "threshold": 400000,
-            "rank": 18,
-            "label": "400k",
-            "image": "spent-template.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/cliffelee_spent-400k_1776511139500.png",
-            "achievedAt": 1776511138562
-          },
-          {
-            "id": "Mh7RRxqEQdQyjDQyh9Kw",
-            "threshold": 200000,
-            "rank": 23,
-            "label": "200k",
-            "image": "spent-template.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/cliffelee_spent-200k_1774269354178.png",
-            "achievedAt": 1774269352953
-          }
-        ]
       },
       "chestersz": {
         "earned": [
@@ -11544,189 +11755,6 @@
           }
         ]
       },
-      "yurigiu": {
-        "earned": [
-          {
-            "id": "rDPWvnELKFss2brrpUAl",
-            "threshold": 1000000,
-            "rank": 18,
-            "label": "1M",
-            "image": "m7-1m.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/yurigiu_m7-1m_1785071206926.png",
-            "achievedAt": 1785071205647
-          },
-          {
-            "id": "CLwryr2qVkAzKZpzUYOI",
-            "threshold": 750000,
-            "rank": 16,
-            "label": "750K",
-            "image": "m6-750k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/yurigiu_m6-750k_1777559248263.png",
-            "achievedAt": 1777559247285
-          },
-          {
-            "id": "nlqXu2lTxEXkJJrlg70P",
-            "threshold": 500000,
-            "rank": 12,
-            "label": "500K",
-            "image": "m5-500k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/yurigiu_m5-500k_1773234416469.png",
-            "achievedAt": 1773234415447
-          },
-          {
-            "id": "oQmNU4w2jabhesJGOLgu",
-            "threshold": 400000,
-            "rank": 12,
-            "label": "400K",
-            "image": "m4-400k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/yurigiu_m4-400k_1772534857356.png",
-            "achievedAt": 1772534852095
-          },
-          {
-            "id": "5FqOZyPKgBItDzfprNV5",
-            "threshold": 300000,
-            "rank": 19,
-            "label": "300K",
-            "image": "m3-300k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/yurigiu_m3-300k_1772534853184.png",
-            "achievedAt": 1772534851688
-          },
-          {
-            "id": "oWgnrh4qNQUvvMnEu1UX",
-            "threshold": 200000,
-            "rank": 25,
-            "label": "200K",
-            "image": "m2-200k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/yurigiu_m2-200k_1772114070610.png",
-            "achievedAt": 1772114069757
-          },
-          {
-            "id": "ZRo3Vhepab5X9nuwmhHN",
-            "threshold": 100000,
-            "rank": 21,
-            "label": "100K",
-            "image": "m1-100k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/yurigiu_m1-100k_1769719086542.png",
-            "achievedAt": 1769719085348
-          }
-        ],
-        "spent": [
-          {
-            "id": "ptx3oboOTZN4yrfoTxTm",
-            "threshold": 800000,
-            "rank": 23,
-            "label": "800k",
-            "image": "spent-template.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/yurigiu_spent-800k_1788114115058.png",
-            "achievedAt": 1788114113685
-          },
-          {
-            "id": "HwSMy1Sg8S8bkydLltqh",
-            "threshold": 400000,
-            "rank": 16,
-            "label": "400k",
-            "image": "spent-template.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/yurigiu_spent-400k_1775722786623.png",
-            "achievedAt": 1775722785487
-          },
-          {
-            "id": "wMZQh4Setisym6f6FFCt",
-            "threshold": 200000,
-            "rank": 26,
-            "label": "200k",
-            "image": "spent-template.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/yurigiu_spent-200k_1775466455771.png",
-            "achievedAt": 1775466454681
-          }
-        ]
-      },
-      "johnnymnemonics": {
-        "earned": [
-          {
-            "id": "Ao8vO6Zd9ENakRtw0vJK",
-            "threshold": 1000000,
-            "rank": 22,
-            "label": "1M",
-            "image": "m7-1m.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/johnnymnemonics_m7-1m_1787762731572.png",
-            "achievedAt": 1787762729824
-          },
-          {
-            "id": "kFGDfi9mwizyd6zNquT6",
-            "threshold": 750000,
-            "rank": 19,
-            "label": "750K",
-            "image": "m6-750k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/johnnymnemonics_m6-750k_1780700301675.png",
-            "achievedAt": 1780700300390
-          },
-          {
-            "id": "5lEeqJMNaikp3IHIUcH1",
-            "threshold": 500000,
-            "rank": 21,
-            "label": "500K",
-            "image": "m5-500k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/johnnymnemonics_m5-500k_1775439812022.png",
-            "achievedAt": 1775439810875
-          },
-          {
-            "id": "nlkyAEFyZgrD6AmQFxEY",
-            "threshold": 400000,
-            "rank": 18,
-            "label": "400K",
-            "image": "m4-400k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/johnnymnemonics_m4-400k_1773756368600.png",
-            "achievedAt": 1773756366997
-          },
-          {
-            "id": "kW8RpxARZ4rBPZ4B950u",
-            "threshold": 300000,
-            "rank": 16,
-            "label": "300K",
-            "image": "m3-300k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/johnnymnemonics_m3-300k_1772215826643.png",
-            "achievedAt": 1772215825460
-          },
-          {
-            "id": "WGvwZ6O4sU6MgRkZYsi7",
-            "threshold": 200000,
-            "rank": 9,
-            "label": "200K",
-            "image": "m2-200k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/johnnymnemonics_m2-200k_1769232960351.png",
-            "achievedAt": 1769232959366
-          },
-          {
-            "id": "7tB09U8nAhDnnh2gaGYT",
-            "threshold": 100000,
-            "rank": 14,
-            "label": "100K",
-            "image": "m1-100k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/johnnymnemonics_m1-100k_1768318319847.png",
-            "achievedAt": 1768318318605
-          }
-        ],
-        "spent": [
-          {
-            "id": "l5kvH0z5BDTcivpyezFj",
-            "threshold": 400000,
-            "rank": 34,
-            "label": "400k",
-            "image": "spent-template.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/johnnymnemonics_spent-400k_1789666551761.png",
-            "achievedAt": 1789666544164
-          },
-          {
-            "id": "cbTvBOYAC1E1BAlNjxFE",
-            "threshold": 200000,
-            "rank": 45,
-            "label": "200k",
-            "image": "spent-template.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/johnnymnemonics_spent-200k_1789666545944.png",
-            "achievedAt": 1789666543668
-          }
-        ]
-      },
       "ragnar175": {
         "earned": [
           {
@@ -12242,34 +12270,6 @@
         ],
         "spent": []
       },
-      "johnic1983": {
-        "earned": [
-          {
-            "id": "rqu4aQ4D39A4UODS6DbV",
-            "threshold": 100000,
-            "rank": 13,
-            "label": "100K",
-            "image": "m1-100k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/johnic1983_m1-100k_1768087923055.png",
-            "achievedAt": 1768087921929
-          }
-        ],
-        "spent": []
-      },
-      "ekymu52": {
-        "earned": [
-          {
-            "id": "9GSaXwuRMUZfkaxspieA",
-            "threshold": 100000,
-            "rank": 19,
-            "label": "100K",
-            "image": "m1-100k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/ekymu52_m1-100k_1769446903921.png",
-            "achievedAt": 1769446902922
-          }
-        ],
-        "spent": []
-      },
       "alburldador": {
         "earned": [
           {
@@ -12737,6 +12737,84 @@
         ],
         "spent": []
       },
+      "puphik": {
+        "earned": [
+          {
+            "id": "kafQAxm17BiIWOy7qXXH",
+            "threshold": 750000,
+            "rank": 37,
+            "label": "750K",
+            "image": "m6-750k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/puphik_m6-750k_1795000680094.png",
+            "achievedAt": 1795000678865
+          },
+          {
+            "id": "FDKdBaLDzcpQb4Vue5pZ",
+            "threshold": 500000,
+            "rank": 39,
+            "label": "500K",
+            "image": "m5-500k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/puphik_m5-500k_1787909490089.png",
+            "achievedAt": 1787909488796
+          },
+          {
+            "id": "3lkhPAHmGcMxxuliUQn6",
+            "threshold": 400000,
+            "rank": 41,
+            "label": "400K",
+            "image": "m4-400k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/puphik_m4-400k_1785525389532.png",
+            "achievedAt": 1785525388419
+          },
+          {
+            "id": "MBnG9l0n8GTEsVkrnJf3",
+            "threshold": 300000,
+            "rank": 43,
+            "label": "300K",
+            "image": "m3-300k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/puphik_m3-300k_1783270238562.png",
+            "achievedAt": 1783270237453
+          },
+          {
+            "id": "pTQS6lryh4Hnd0a4CcS2",
+            "threshold": 200000,
+            "rank": 51,
+            "label": "200K",
+            "image": "m2-200k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/puphik_m2-200k_1780822744766.png",
+            "achievedAt": 1780822743673
+          },
+          {
+            "id": "A6qas19eLFb7BGLRuqlQ",
+            "threshold": 100000,
+            "rank": 65,
+            "label": "100K",
+            "image": "m1-100k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/puphik_m1-100k_1778697345069.png",
+            "achievedAt": 1778697343854
+          }
+        ],
+        "spent": [
+          {
+            "id": "vC12vKG0Sg2MVvy4DGhG",
+            "threshold": 400000,
+            "rank": 35,
+            "label": "400k",
+            "image": "spent-template.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/puphik_spent-400k_1790627340146.png",
+            "achievedAt": 1790627338652
+          },
+          {
+            "id": "dwbGoXq9O6JC6WFbV9lJ",
+            "threshold": 200000,
+            "rank": 41,
+            "label": "200k",
+            "image": "spent-template.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/puphik_spent-200k_1784830542291.png",
+            "achievedAt": 1784830541025
+          }
+        ]
+      },
       "alexwifi42": {
         "earned": [
           {
@@ -12832,268 +12910,6 @@
             "achievedAt": 1780830403987
           }
         ]
-      },
-      "naoka_ueno": {
-        "earned": [
-          {
-            "id": "HQ3fkt5afwMrTI1gmNrY",
-            "threshold": 500000,
-            "rank": 46,
-            "label": "500K",
-            "image": "m5-500k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/naoka_ueno_m5-500k_1795942484004.png",
-            "achievedAt": 1795942482568
-          },
-          {
-            "id": "EI7O9LgNR617AVPkI3Nt",
-            "threshold": 400000,
-            "rank": 48,
-            "label": "400K",
-            "image": "m4-400k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/naoka_ueno_m4-400k_1793806757618.png",
-            "achievedAt": 1793806756496
-          },
-          {
-            "id": "d1Mr103WWyVDIY7ceNmu",
-            "threshold": 300000,
-            "rank": 54,
-            "label": "300K",
-            "image": "m3-300k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/naoka_ueno_m3-300k_1791466281779.png",
-            "achievedAt": 1791466280718
-          },
-          {
-            "id": "FPG5sTMRUNxP32P3BWGl",
-            "threshold": 200000,
-            "rank": 55,
-            "label": "200K",
-            "image": "m2-200k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/naoka_ueno_m2-200k_1782377291775.png",
-            "achievedAt": 1782377290250
-          },
-          {
-            "id": "hZPgdFtQdP3Lrd027LUD",
-            "threshold": 100000,
-            "rank": 64,
-            "label": "100K",
-            "image": "m1-100k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/naoka_ueno_m1-100k_1778579365211.png",
-            "achievedAt": 1778579363972
-          }
-        ],
-        "spent": [
-          {
-            "id": "native_spending_400000",
-            "threshold": 400000,
-            "rank": 40,
-            "label": "400k",
-            "image": "spent-template.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/naoka_ueno_spent-400k_1796447761936.png",
-            "achievedAt": 1796447760322
-          },
-          {
-            "id": "QhPO5QEA4ws8XoqAFDul",
-            "threshold": 200000,
-            "rank": 49,
-            "label": "200k",
-            "image": "spent-template.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/naoka_ueno_spent-200k_1792837218880.png",
-            "achievedAt": 1792837216931
-          }
-        ]
-      },
-      "puphik": {
-        "earned": [
-          {
-            "id": "kafQAxm17BiIWOy7qXXH",
-            "threshold": 750000,
-            "rank": 37,
-            "label": "750K",
-            "image": "m6-750k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/puphik_m6-750k_1795000680094.png",
-            "achievedAt": 1795000678865
-          },
-          {
-            "id": "FDKdBaLDzcpQb4Vue5pZ",
-            "threshold": 500000,
-            "rank": 39,
-            "label": "500K",
-            "image": "m5-500k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/puphik_m5-500k_1787909490089.png",
-            "achievedAt": 1787909488796
-          },
-          {
-            "id": "3lkhPAHmGcMxxuliUQn6",
-            "threshold": 400000,
-            "rank": 41,
-            "label": "400K",
-            "image": "m4-400k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/puphik_m4-400k_1785525389532.png",
-            "achievedAt": 1785525388419
-          },
-          {
-            "id": "MBnG9l0n8GTEsVkrnJf3",
-            "threshold": 300000,
-            "rank": 43,
-            "label": "300K",
-            "image": "m3-300k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/puphik_m3-300k_1783270238562.png",
-            "achievedAt": 1783270237453
-          },
-          {
-            "id": "pTQS6lryh4Hnd0a4CcS2",
-            "threshold": 200000,
-            "rank": 51,
-            "label": "200K",
-            "image": "m2-200k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/puphik_m2-200k_1780822744766.png",
-            "achievedAt": 1780822743673
-          },
-          {
-            "id": "A6qas19eLFb7BGLRuqlQ",
-            "threshold": 100000,
-            "rank": 65,
-            "label": "100K",
-            "image": "m1-100k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/puphik_m1-100k_1778697345069.png",
-            "achievedAt": 1778697343854
-          }
-        ],
-        "spent": [
-          {
-            "id": "vC12vKG0Sg2MVvy4DGhG",
-            "threshold": 400000,
-            "rank": 35,
-            "label": "400k",
-            "image": "spent-template.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/puphik_spent-400k_1790627340146.png",
-            "achievedAt": 1790627338652
-          },
-          {
-            "id": "dwbGoXq9O6JC6WFbV9lJ",
-            "threshold": 200000,
-            "rank": 41,
-            "label": "200k",
-            "image": "spent-template.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/puphik_spent-200k_1784830542291.png",
-            "achievedAt": 1784830541025
-          }
-        ]
-      },
-      "sasha5889": {
-        "earned": [
-          {
-            "id": "DiXi9cMM1tzUJ7XsY5gn",
-            "threshold": 200000,
-            "rank": 61,
-            "label": "200K",
-            "image": "m2-200k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/sasha5889_m2-200k_1795785191875.png",
-            "achievedAt": 1795785190464
-          },
-          {
-            "id": "ZzRCNYH8cpljlT3vWyoS",
-            "threshold": 100000,
-            "rank": 66,
-            "label": "100K",
-            "image": "m1-100k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/sasha5889_m1-100k_1779297085121.png",
-            "achievedAt": 1779297084241
-          }
-        ],
-        "spent": []
-      },
-      "ura3535": {
-        "earned": [
-          {
-            "id": "7uiHxMdpNqATxpndfr1s",
-            "threshold": 500000,
-            "rank": 47,
-            "label": "500K",
-            "image": "m5-500k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/ura3535_m5-500k_1796591383122.png",
-            "achievedAt": 1796591382089
-          },
-          {
-            "id": "7blXOW0Pdg5a5HbLlFAs",
-            "threshold": 400000,
-            "rank": 47,
-            "label": "400K",
-            "image": "m4-400k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/ura3535_m4-400k_1793652047279.png",
-            "achievedAt": 1793652046195
-          },
-          {
-            "id": "8h1AmvQa6eD7gLlaTQdD",
-            "threshold": 300000,
-            "rank": 51,
-            "label": "300K",
-            "image": "m3-300k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/ura3535_m3-300k_1791123503323.png",
-            "achievedAt": 1791123502131
-          },
-          {
-            "id": "qefjngHq7EMtvSEaBan2",
-            "threshold": 200000,
-            "rank": 57,
-            "label": "200K",
-            "image": "m2-200k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/ura3535_m2-200k_1784580303677.png",
-            "achievedAt": 1784580302170
-          },
-          {
-            "id": "h5ng8xsAYrAjB57G33Uq",
-            "threshold": 100000,
-            "rank": 67,
-            "label": "100K",
-            "image": "m1-100k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/ura3535_m1-100k_1779479433330.png",
-            "achievedAt": 1779479432476
-          }
-        ],
-        "spent": [
-          {
-            "id": "X7QVJnbZ4Vvmz1E6AdQ8",
-            "threshold": 200000,
-            "rank": 46,
-            "label": "200k",
-            "image": "spent-template.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/ura3535_spent-200k_1790375067571.png",
-            "achievedAt": 1790375066067
-          }
-        ]
-      },
-      "whitepai": {
-        "earned": [
-          {
-            "id": "hBv1BQLteiRC4w4mwlE3",
-            "threshold": 300000,
-            "rank": 49,
-            "label": "300K",
-            "image": "m3-300k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/whitepai_m3-300k_1790067896466.png",
-            "achievedAt": 1790067895223
-          },
-          {
-            "id": "TN4Qa8nbQXzH84mGwnGG",
-            "threshold": 200000,
-            "rank": 58,
-            "label": "200K",
-            "image": "m2-200k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/whitepai_m2-200k_1784930245989.png",
-            "achievedAt": 1784930244870
-          },
-          {
-            "id": "wYpHZK0k661JQeA3hMHE",
-            "threshold": 100000,
-            "rank": 68,
-            "label": "100K",
-            "image": "m1-100k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/whitepai_m1-100k_1780045752387.png",
-            "achievedAt": 1780045751198
-          }
-        ],
-        "spent": []
       },
       "xiaoxiao9313": {
         "earned": [
@@ -13200,6 +13016,167 @@
           }
         ]
       },
+      "4gazmin4": {
+        "earned": [
+          {
+            "id": "ZTMntUBXNQFymzG2WBpi",
+            "threshold": 500000,
+            "rank": 44,
+            "label": "500K",
+            "image": "m5-500k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/4gazmin4_m5-500k_1792945694461.png",
+            "achievedAt": 1792945693463
+          },
+          {
+            "id": "drPLnCUGe9Cp63buT8r9",
+            "threshold": 400000,
+            "rank": 45,
+            "label": "400K",
+            "image": "m4-400k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/4gazmin4_m4-400k_1789727954492.png",
+            "achievedAt": 1789727953160
+          },
+          {
+            "id": "YEx4Je1QLOVj9naUjfa5",
+            "threshold": 300000,
+            "rank": 48,
+            "label": "300K",
+            "image": "m3-300k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/4gazmin4_m3-300k_1786891258535.png",
+            "achievedAt": 1786891257150
+          },
+          {
+            "id": "k0WRAGIXXuErql2Wp2va",
+            "threshold": 200000,
+            "rank": 56,
+            "label": "200K",
+            "image": "m2-200k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/4gazmin4_m2-200k_1784461579398.png",
+            "achievedAt": 1784461578138
+          },
+          {
+            "id": "f2yYWjmgtywAqftbY1X6",
+            "threshold": 100000,
+            "rank": 70,
+            "label": "100K",
+            "image": "m1-100k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/4gazmin4_m1-100k_1782006340714.png",
+            "achievedAt": 1782006339567
+          }
+        ],
+        "spent": [
+          {
+            "id": "native_spending_400000",
+            "threshold": 400000,
+            "rank": 41,
+            "label": "400k",
+            "image": "spent-template.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/4gazmin4_spent-400k_1796767705807.png",
+            "achievedAt": 1796767702664
+          },
+          {
+            "id": "RcBfWICby8tgoGFIG2x7",
+            "threshold": 200000,
+            "rank": 43,
+            "label": "200k",
+            "image": "spent-template.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/4gazmin4_spent-200k_1785674407738.png",
+            "achievedAt": 1785674406512
+          }
+        ]
+      },
+      "ura3535": {
+        "earned": [
+          {
+            "id": "7uiHxMdpNqATxpndfr1s",
+            "threshold": 500000,
+            "rank": 47,
+            "label": "500K",
+            "image": "m5-500k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/ura3535_m5-500k_1796591383122.png",
+            "achievedAt": 1796591382089
+          },
+          {
+            "id": "7blXOW0Pdg5a5HbLlFAs",
+            "threshold": 400000,
+            "rank": 47,
+            "label": "400K",
+            "image": "m4-400k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/ura3535_m4-400k_1793652047279.png",
+            "achievedAt": 1793652046195
+          },
+          {
+            "id": "8h1AmvQa6eD7gLlaTQdD",
+            "threshold": 300000,
+            "rank": 51,
+            "label": "300K",
+            "image": "m3-300k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/ura3535_m3-300k_1791123503323.png",
+            "achievedAt": 1791123502131
+          },
+          {
+            "id": "qefjngHq7EMtvSEaBan2",
+            "threshold": 200000,
+            "rank": 57,
+            "label": "200K",
+            "image": "m2-200k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/ura3535_m2-200k_1784580303677.png",
+            "achievedAt": 1784580302170
+          },
+          {
+            "id": "h5ng8xsAYrAjB57G33Uq",
+            "threshold": 100000,
+            "rank": 67,
+            "label": "100K",
+            "image": "m1-100k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/ura3535_m1-100k_1779479433330.png",
+            "achievedAt": 1779479432476
+          }
+        ],
+        "spent": [
+          {
+            "id": "X7QVJnbZ4Vvmz1E6AdQ8",
+            "threshold": 200000,
+            "rank": 46,
+            "label": "200k",
+            "image": "spent-template.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/ura3535_spent-200k_1790375067571.png",
+            "achievedAt": 1790375066067
+          }
+        ]
+      },
+      "whitepai": {
+        "earned": [
+          {
+            "id": "hBv1BQLteiRC4w4mwlE3",
+            "threshold": 300000,
+            "rank": 49,
+            "label": "300K",
+            "image": "m3-300k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/whitepai_m3-300k_1790067896466.png",
+            "achievedAt": 1790067895223
+          },
+          {
+            "id": "TN4Qa8nbQXzH84mGwnGG",
+            "threshold": 200000,
+            "rank": 58,
+            "label": "200K",
+            "image": "m2-200k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/whitepai_m2-200k_1784930245989.png",
+            "achievedAt": 1784930244870
+          },
+          {
+            "id": "wYpHZK0k661JQeA3hMHE",
+            "threshold": 100000,
+            "rank": 68,
+            "label": "100K",
+            "image": "m1-100k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/whitepai_m1-100k_1780045752387.png",
+            "achievedAt": 1780045751198
+          }
+        ],
+        "spent": []
+      },
       "lmbs00": {
         "earned": [
           {
@@ -13296,125 +13273,6 @@
           }
         ]
       },
-      "hopelessss_": {
-        "earned": [
-          {
-            "id": "GEzp15ppm1fmxGc9nD9o",
-            "threshold": 500000,
-            "rank": 45,
-            "label": "500K",
-            "image": "m5-500k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/hopelessss__m5-500k_1793596211096.png",
-            "achievedAt": 1793596209803
-          },
-          {
-            "id": "Y6P2oXZmpO1FMborG2Zf",
-            "threshold": 400000,
-            "rank": 46,
-            "label": "400K",
-            "image": "m4-400k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/hopelessss__m4-400k_1792529641202.png",
-            "achievedAt": 1792529639866
-          },
-          {
-            "id": "BNzAdPCR9hjOI9op2p4y",
-            "threshold": 300000,
-            "rank": 52,
-            "label": "300K",
-            "image": "m3-300k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/hopelessss__m3-300k_1791425697274.png",
-            "achievedAt": 1791425696104
-          },
-          {
-            "id": "M4853hgO9ag47Fh2k5Q6",
-            "threshold": 200000,
-            "rank": 60,
-            "label": "200K",
-            "image": "m2-200k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/hopelessss__m2-200k_1790388107320.png",
-            "achievedAt": 1790388106190
-          },
-          {
-            "id": "gUDHAPDRhh7y9fIVT5r1",
-            "threshold": 100000,
-            "rank": 73,
-            "label": "100K",
-            "image": "m1-100k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/hopelessss__m1-100k_1789632850975.png",
-            "achievedAt": 1789632849775
-          }
-        ],
-        "spent": []
-      },
-      "4gazmin4": {
-        "earned": [
-          {
-            "id": "ZTMntUBXNQFymzG2WBpi",
-            "threshold": 500000,
-            "rank": 44,
-            "label": "500K",
-            "image": "m5-500k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/4gazmin4_m5-500k_1792945694461.png",
-            "achievedAt": 1792945693463
-          },
-          {
-            "id": "drPLnCUGe9Cp63buT8r9",
-            "threshold": 400000,
-            "rank": 45,
-            "label": "400K",
-            "image": "m4-400k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/4gazmin4_m4-400k_1789727954492.png",
-            "achievedAt": 1789727953160
-          },
-          {
-            "id": "YEx4Je1QLOVj9naUjfa5",
-            "threshold": 300000,
-            "rank": 48,
-            "label": "300K",
-            "image": "m3-300k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/4gazmin4_m3-300k_1786891258535.png",
-            "achievedAt": 1786891257150
-          },
-          {
-            "id": "k0WRAGIXXuErql2Wp2va",
-            "threshold": 200000,
-            "rank": 56,
-            "label": "200K",
-            "image": "m2-200k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/4gazmin4_m2-200k_1784461579398.png",
-            "achievedAt": 1784461578138
-          },
-          {
-            "id": "f2yYWjmgtywAqftbY1X6",
-            "threshold": 100000,
-            "rank": 70,
-            "label": "100K",
-            "image": "m1-100k.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/4gazmin4_m1-100k_1782006340714.png",
-            "achievedAt": 1782006339567
-          }
-        ],
-        "spent": [
-          {
-            "id": "native_spending_400000",
-            "threshold": 400000,
-            "rank": 41,
-            "label": "400k",
-            "image": "spent-template.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/4gazmin4_spent-400k_1796767705807.png",
-            "achievedAt": 1796767702664
-          },
-          {
-            "id": "RcBfWICby8tgoGFIG2x7",
-            "threshold": 200000,
-            "rank": 43,
-            "label": "200k",
-            "image": "spent-template.png",
-            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/4gazmin4_spent-200k_1785674407738.png",
-            "achievedAt": 1785674406512
-          }
-        ]
-      },
       "sassdrake": {
         "earned": [
           {
@@ -13502,6 +13360,125 @@
           }
         ]
       },
+      "naoka_ueno": {
+        "earned": [
+          {
+            "id": "HQ3fkt5afwMrTI1gmNrY",
+            "threshold": 500000,
+            "rank": 46,
+            "label": "500K",
+            "image": "m5-500k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/naoka_ueno_m5-500k_1795942484004.png",
+            "achievedAt": 1795942482568
+          },
+          {
+            "id": "EI7O9LgNR617AVPkI3Nt",
+            "threshold": 400000,
+            "rank": 48,
+            "label": "400K",
+            "image": "m4-400k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/naoka_ueno_m4-400k_1793806757618.png",
+            "achievedAt": 1793806756496
+          },
+          {
+            "id": "d1Mr103WWyVDIY7ceNmu",
+            "threshold": 300000,
+            "rank": 54,
+            "label": "300K",
+            "image": "m3-300k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/naoka_ueno_m3-300k_1791466281779.png",
+            "achievedAt": 1791466280718
+          },
+          {
+            "id": "FPG5sTMRUNxP32P3BWGl",
+            "threshold": 200000,
+            "rank": 55,
+            "label": "200K",
+            "image": "m2-200k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/naoka_ueno_m2-200k_1782377291775.png",
+            "achievedAt": 1782377290250
+          },
+          {
+            "id": "hZPgdFtQdP3Lrd027LUD",
+            "threshold": 100000,
+            "rank": 64,
+            "label": "100K",
+            "image": "m1-100k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/naoka_ueno_m1-100k_1778579365211.png",
+            "achievedAt": 1778579363972
+          }
+        ],
+        "spent": [
+          {
+            "id": "native_spending_400000",
+            "threshold": 400000,
+            "rank": 40,
+            "label": "400k",
+            "image": "spent-template.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/naoka_ueno_spent-400k_1796447761936.png",
+            "achievedAt": 1796447760322
+          },
+          {
+            "id": "QhPO5QEA4ws8XoqAFDul",
+            "threshold": 200000,
+            "rank": 49,
+            "label": "200k",
+            "image": "spent-template.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/naoka_ueno_spent-200k_1792837218880.png",
+            "achievedAt": 1792837216931
+          }
+        ]
+      },
+      "hopelessss_": {
+        "earned": [
+          {
+            "id": "GEzp15ppm1fmxGc9nD9o",
+            "threshold": 500000,
+            "rank": 45,
+            "label": "500K",
+            "image": "m5-500k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/hopelessss__m5-500k_1793596211096.png",
+            "achievedAt": 1793596209803
+          },
+          {
+            "id": "Y6P2oXZmpO1FMborG2Zf",
+            "threshold": 400000,
+            "rank": 46,
+            "label": "400K",
+            "image": "m4-400k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/hopelessss__m4-400k_1792529641202.png",
+            "achievedAt": 1792529639866
+          },
+          {
+            "id": "BNzAdPCR9hjOI9op2p4y",
+            "threshold": 300000,
+            "rank": 52,
+            "label": "300K",
+            "image": "m3-300k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/hopelessss__m3-300k_1791425697274.png",
+            "achievedAt": 1791425696104
+          },
+          {
+            "id": "M4853hgO9ag47Fh2k5Q6",
+            "threshold": 200000,
+            "rank": 60,
+            "label": "200K",
+            "image": "m2-200k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/hopelessss__m2-200k_1790388107320.png",
+            "achievedAt": 1790388106190
+          },
+          {
+            "id": "gUDHAPDRhh7y9fIVT5r1",
+            "threshold": 100000,
+            "rank": 73,
+            "label": "100K",
+            "image": "m1-100k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/hopelessss__m1-100k_1789632850975.png",
+            "achievedAt": 1789632849775
+          }
+        ],
+        "spent": []
+      },
       "steambattle000": {
         "earned": [
           {
@@ -13512,6 +13489,29 @@
             "image": "m1-100k.png",
             "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/steambattle000_m1-100k_1795728741507.png",
             "achievedAt": 1795728740424
+          }
+        ],
+        "spent": []
+      },
+      "sasha5889": {
+        "earned": [
+          {
+            "id": "DiXi9cMM1tzUJ7XsY5gn",
+            "threshold": 200000,
+            "rank": 61,
+            "label": "200K",
+            "image": "m2-200k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/sasha5889_m2-200k_1795785191875.png",
+            "achievedAt": 1795785190464
+          },
+          {
+            "id": "ZzRCNYH8cpljlT3vWyoS",
+            "threshold": 100000,
+            "rank": 66,
+            "label": "100K",
+            "image": "m1-100k.png",
+            "imageUrl": "https://raw.githubusercontent.com/zosky/zoskyCube-archive/main/achivmentBadges/sasha5889_m1-100k_1779297085121.png",
+            "achievedAt": 1779297084241
           }
         ],
         "spent": []
@@ -13534,7 +13534,7 @@
   },
   "reviewGames": {
     "source": "invested",
-    "asOf": "2026-12-30T15:00:32.231Z",
+    "asOf": "2026-12-30T16:00:31.544Z",
     "games": [
       {
         "appID": "3629200",
@@ -13976,8 +13976,8 @@
   },
   "achievements": {
     "source": "achievementsLog",
-    "asOf": "2026-12-30T15:00:32.231Z",
-    "total": 1443,
+    "asOf": "2026-12-30T16:00:31.544Z",
+    "total": 1445,
     "byAppId": {
       "105600": {
         "count": 78,
@@ -15641,8 +15641,14 @@
         ]
       },
       "4745100": {
-        "count": 29,
+        "count": 30,
         "recent": [
+          {
+            "achievementApiName": "ACH_GOES_TO_11",
+            "displayName": "It goes to 11",
+            "iconUrl": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/4745100/1d78582d2797c7c49b05370df849f45bb8d19f50.jpg",
+            "timestamp": 1798645399000
+          },
           {
             "achievementApiName": "ACH_UNLOCK_ACHILLES",
             "displayName": "Achilles",
@@ -15672,12 +15678,6 @@
             "displayName": "Sticky feet",
             "iconUrl": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/4745100/918996ab2a10fce8a5750091a31609fb24d51e87.jpg",
             "timestamp": 1798420124000
-          },
-          {
-            "achievementApiName": "ACH_UNLOCK_SPINNING_EYES",
-            "displayName": "Spinning eyes",
-            "iconUrl": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/4745100/692ab1dd8529943eca9454388e1373e1bb29cff0.jpg",
-            "timestamp": 1798419768000
           }
         ]
       },
@@ -15958,6 +15958,22 @@
       }
     },
     "recent": [
+      {
+        "appId": "4745100",
+        "gameName": "Devolution Duel",
+        "achievementApiName": "ACH_GOES_TO_11",
+        "displayName": "It goes to 11",
+        "iconUrl": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/4745100/1d78582d2797c7c49b05370df849f45bb8d19f50.jpg",
+        "timestamp": 1798645399000
+      },
+      {
+        "appId": "1649240",
+        "gameName": "Returnal™",
+        "achievementApiName": "FinishMural",
+        "displayName": "Visions of the Past",
+        "iconUrl": "https://shared.fastly.steamstatic.com/community_assets/images/apps/1649240/d58479400831b5b60c475476126833ce53a892ce.jpg",
+        "timestamp": 1798643566000
+      },
       {
         "appId": "2909400",
         "gameName": "FINAL FANTASY VII REBIRTH",
@@ -16261,22 +16277,6 @@
         "displayName": "Pump it up",
         "iconUrl": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/4745100/c2a917ac9ec88800bae98c85c669b3fd556ba78f.jpg",
         "timestamp": 1798391476000
-      },
-      {
-        "appId": "4745100",
-        "gameName": "Devolution Duel",
-        "achievementApiName": "ACH_UNLOCK_BACKWARDS_SHOOTER",
-        "displayName": "Backwards shooter",
-        "iconUrl": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/4745100/d516f38a89cde42e72388a03065ef2a064e5c09c.jpg",
-        "timestamp": 1798391181000
-      },
-      {
-        "appId": "4745100",
-        "gameName": "Devolution Duel",
-        "achievementApiName": "ACH_MYTHICAL_WIN",
-        "displayName": "Mythical win",
-        "iconUrl": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/4745100/12b88db55b60cbff988c871fede1488523dfe9aa.jpg",
-        "timestamp": 1798391160000
       }
     ]
   },
@@ -17450,7 +17450,7 @@
     },
     "streamersConnected": {
       "source": "invested+ytVods",
-      "asOf": "2026-12-30T15:00:32.231Z",
+      "asOf": "2026-12-30T16:00:31.544Z",
       "games": [
         {
           "appId": "2406680",
@@ -17727,7 +17727,7 @@
   },
   "uptime": {
     "source": "TtvVods",
-    "asOf": "2026-12-30T15:00:32.231Z",
+    "asOf": "2026-12-30T16:00:31.544Z",
     "timeZone": "America/New_York",
     "smoothCutSeconds": 10,
     "since": "2026-08-22T16:00:32.000Z",
